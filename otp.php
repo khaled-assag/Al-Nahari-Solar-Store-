@@ -14,16 +14,16 @@ if (isset($_POST['verify_otp']))
 	}
 	else
 	{ ?>
-		<div style="text-align: center; color: red; padding-top:10px;">"Enter OTP is not match..! Kindly enter OTP which is sent to your registered mail ID...."</div>
+		<div style="text-align: center; color: red; padding-top:10px;">"أدخل رمز التحقق (OTP) is not match..! Kindly enter OTP which is sent to your registered mail ID...."</div>
 	<?php }
 }
 
  ?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-	<title>Home</title>
+	<title>الرئيسية</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <!--===============================================================================================-->	
@@ -55,6 +55,7 @@ if (isset($_POST['verify_otp']))
 <!--===============================================================================================-->
 	<link rel="stylesheet" type="text/css" href="css/util.css">
 	<link rel="stylesheet" type="text/css" href="css/main_css.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/rtl-style.css">
 <!--===============================================================================================-->
 
 </head>
@@ -79,7 +80,7 @@ if (isset($_POST['verify_otp']))
 	</div>					
 								
 
-	<!-- Shoping Cart -->
+	<!-- سلة التسوق -->
 <form method="post">	
 	<div class="bg0 p-t-50">
 		<div class="container">
@@ -93,7 +94,7 @@ if (isset($_POST['verify_otp']))
 
 						<div class="col-sm-12 p-b-5 button_login_flex">
 							<button class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-b-10" name="verify_otp">
-								Verify OTP
+								التحقق من رمز OTP
 							</button>
 						</div>
 
@@ -101,7 +102,7 @@ if (isset($_POST['verify_otp']))
 						
 						<div class="login_flex">
 							<small style="font-size: 13px">Wants to back to login ? </small>
-							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">Back to Login</a> 
+							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">العودة لتسجيل الدخول</a>
 						</div>	
 
 

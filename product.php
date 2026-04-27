@@ -110,7 +110,7 @@ if(isset($_GET['search_product']))
 
  ?>
 
-<!-- Product -->
+<!-- المنتج -->
 	<div class="bg0 m-t-23 p-b-140">
 		<div class="container">
 			<div class="flex-w flex-sb-m p-b-52">
@@ -121,15 +121,15 @@ if(isset($_GET['search_product']))
 					</button>
 
 					<a href="women-product.php" class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5">
-						Women-Products
+						منتجات نسائية
 					</a>
 
 					<a href="men-product.php" class="stext-106 stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5">
-						Men-Products
+						منتجات رجالية
 					</a>
 
 					<a href="accessories-product.php" class="stext-106 stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5">
-						Fashion Accessories
+						إكسسوارات الموضة
 					</a>
 
 					<!-- <button class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".Men">
@@ -158,7 +158,7 @@ if(isset($_GET['search_product']))
 							<i class="zmdi zmdi-search"></i>
 						</button>
 					<form method="get">
-						<input class="mtext-107 cl2 size-114 plh2 p-r-15 search-product" type="text" name="search_product" placeholder="Search" id="search_product_text">
+						<input class="mtext-107 cl2 size-114 plh2 p-r-15 search-product" type="text" name="search_product" placeholder="بحث" id="search_product_text">
 					</form>
 					</div>
 					
@@ -170,7 +170,7 @@ if(isset($_GET['search_product']))
 					<div class="wrap-filter flex-w bg6 w-full p-lr-40 p-t-27 p-lr-15-sm">
 						<div class="filter-col1 p-r-15 p-b-27">
 							<div class="mtext-102 cl2 p-b-15">
-								Sort By
+								ترتيب حسب
 							</div>
 
 							<ul>
@@ -215,13 +215,13 @@ if(isset($_GET['search_product']))
 									if(isset($_GET['search_product']))
 									{ ?>
 										<a href="javascript:void(0)" attr_id="short" attr_id_s="<?php echo $search_pro; ?>" id="low_high_s" class="filter-link stext-106 trans-04 low_high_active">
-											Price: Low to High
+											السعر: من الأقل إلى الأعلى
 										</a>
 									<?php }
 									else
 									{ ?>
 										<a href="javascript:void(0)" attr_id="short" id="low_high" class="filter-link stext-106 trans-04 low_high_active">
-											Price: Low to High
+											السعر: من الأقل إلى الأعلى
 										</a>
 									<?php }
 									 ?>
@@ -232,13 +232,13 @@ if(isset($_GET['search_product']))
 									if(isset($_GET['search_product']))
 									{ ?>
 										<a href="javascript:void(0)" attr_id="short" attr_id_s=<?php echo $search_pro; ?> id="high_low_s" class="filter-link stext-106 trans-04">
-											Price: High to Low
+											السعر: من الأعلى إلى الأقل
 										</a>
 									<?php }
 									else
 									{ ?>
 										<a href="javascript:void(0)" attr_id="short" id="high_low" class="filter-link stext-106 trans-04">
-											Price: High to Low
+											السعر: من الأعلى إلى الأقل
 										</a>
 									<?php }
 									 ?>
@@ -277,7 +277,7 @@ if(isset($_GET['search_product']))
 								</a>
 
 								<span class="stext-105 cl3">
-									Rs.<?php echo $row['price']; ?>
+									SAR <?php echo $row['price']; ?>
 								</span>
 							</div>
 

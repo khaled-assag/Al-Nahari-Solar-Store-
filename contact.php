@@ -34,21 +34,21 @@ if (isset($_POST['submit_msg']))
 				<div class="size-210 bor10 p-lr-70 p-t-55 p-b-70 p-lr-15-lg w-full-md">
 					<form method="post">
 						<h4 class="mtext-105 cl2 txt-center p-b-30">
-							Send Us A Message
+							أرسل لنا رسالة
 						</h4>
 
 						<div class="bor8 m-b-20 how-pos4-parent">
-							<input class="stext-111 cl2 plh3 size-116 p-l-62 p-r-30" type="text" name="name" placeholder="Your Name" required maxlength="20">
+							<input class="stext-111 cl2 plh3 size-116 p-l-62 p-r-30" type="text" name="name" placeholder="اسمك" required maxlength="20">
 							<img class="how-pos4 pointer-none" src="images/icons/icon-heart-01.png" alt="ICON">
 						</div>
 
 						<div class="bor8 m-b-20 how-pos4-parent">
-							<input class="stext-111 cl2 plh3 size-116 p-l-62 p-r-30" type="email" name="email" placeholder="Your Email Address" required maxlength="25">
+							<input class="stext-111 cl2 plh3 size-116 p-l-62 p-r-30" type="email" name="email" placeholder="بريدك الإلكتروني" required maxlength="25">
 							<img class="how-pos4 pointer-none" src="images/icons/icon-email.png" alt="ICON">
 						</div>
 
 						<div class="bor8 m-b-30">
-							<textarea class="stext-111 cl2 plh3 size-120 p-lr-28 p-tb-25" name="msg" placeholder="How Can We Help?" required maxlength="500"></textarea>
+							<textarea class="stext-111 cl2 plh3 size-120 p-lr-28 p-tb-25" name="msg" placeholder="كيف يمكننا مساعدتك؟" required maxlength="500"></textarea>
 						</div>
 
 						<button class="flex-c-m stext-101 cl0 size-121 bg3 bor1 hov-btn3 p-lr-15 trans-04 pointer" name="submit_msg">
@@ -83,7 +83,7 @@ if (isset($_POST['submit_msg']))
 
 						<div class="size-212 p-t-2">
 							<span class="mtext-110 cl2">
-								Lets Talk
+								دعنا نتحدث
 							</span>
 
 							<p class="stext-115 cl1 size-213 p-t-18">
@@ -99,7 +99,7 @@ if (isset($_POST['submit_msg']))
 
 						<div class="size-212 p-t-2">
 							<span class="mtext-110 cl2">
-								Sale Support
+								دعم المبيعات
 							</span>
 
 							<p class="stext-115 cl1 size-213 p-t-18">

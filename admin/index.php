@@ -1,7 +1,7 @@
 <?php include_once 'connection.php'; 
 
 
-/* we got this only after POST-Sign In, Else is return to Login page */
+/* we got this only after POST-تسجيل الدخول, Else is return to Login page */
 if (isset($_SESSION['login_id']))
 {
       header('location:dashboard.php');
@@ -59,7 +59,7 @@ if (isset($_POST['signin']))
 
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -73,6 +73,7 @@ if (isset($_POST['signin']))
   <link rel="stylesheet" href="plugins/icheck-bootstrap/icheck-bootstrap.min.css">
   <!-- Theme style -->
   <link rel="stylesheet" href="dist/css/adminlte.min.css">
+  <link rel="stylesheet" href="../assets/css/rtl-style.css">
 </head>
 <body class="hold-transition login-page">
 <div class="login-box">
@@ -82,11 +83,11 @@ if (isset($_POST['signin']))
   <!-- /.login-logo -->
   <div class="card">
     <div class="card-body login-card-body">
-      <p class="login-box-msg">Sign in to start your session</p>
+      <p class="login-box-msg">سجل الدخول لبدء جلستك</p>
 
       <form action="index.php" method="post">
         <div class="input-group mb-3">
-          <input type="email" class="form-control" placeholder="Email" name="email">
+          <input type="email" class="form-control" placeholder="البريد الإلكتروني" name="email">
           <div class="input-group-append">
             <div class="input-group-text">
               <span class="fas fa-envelope"></span>
@@ -94,7 +95,7 @@ if (isset($_POST['signin']))
           </div>
         </div>
         <div class="input-group mb-3">
-          <input type="password" class="form-control" placeholder="Password" name="password">
+          <input type="password" class="form-control" placeholder="كلمة المرور" name="password">
           <div class="input-group-append">
             <div class="input-group-text">
               <span class="fas fa-lock"></span>
@@ -103,7 +104,7 @@ if (isset($_POST['signin']))
         </div>
         <div class="row">
           <div class="col-6">
-            <button type="submit" class="btn btn-primary btn-block" name="signin">Sign In</button>
+            <button type="submit" class="btn btn-primary btn-block" name="signin">تسجيل الدخول</button>
           </div>
           <div class="col-6">
             <div class="icheck-primary">

@@ -50,7 +50,7 @@ if (isset($_POST['submit_slider']))
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
               <li class="breadcrumb-item active">General Form</li>
             </ol>
           </div>

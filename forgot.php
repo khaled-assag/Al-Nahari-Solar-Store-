@@ -27,9 +27,9 @@ if (isset($_POST['send_otp']))
  ?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-	<title>Home</title>
+	<title>الرئيسية</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <!--===============================================================================================-->	
@@ -61,6 +61,7 @@ if (isset($_POST['send_otp']))
 <!--===============================================================================================-->
 	<link rel="stylesheet" type="text/css" href="css/util.css">
 	<link rel="stylesheet" type="text/css" href="css/main_css.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/rtl-style.css">
 <!--===============================================================================================-->
 
 </head>
@@ -85,7 +86,7 @@ if (isset($_POST['send_otp']))
 	</div>					
 								
 
-	<!-- Shoping Cart -->
+	<!-- سلة التسوق -->
 <form method="post">	
 	<div class="bg0 p-t-50">
 		<div class="container">
@@ -107,7 +108,7 @@ if (isset($_POST['send_otp']))
 						
 						<div class="login_flex">
 							<small style="font-size: 13px">Wants to back to login ? </small>
-							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">Back to Login</a> 
+							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">العودة لتسجيل الدخول</a>
 						</div>	
 
 

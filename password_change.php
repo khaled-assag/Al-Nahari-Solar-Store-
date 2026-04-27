@@ -22,7 +22,7 @@ if (isset($_POST['submit']))
 			mysqli_query($conn,$sql_update);
 
 			{ ?>
-				<div style="text-align: center; color: green; padding-top:10px;">"Password has been changed sucessfully, Kindly <b>Back to Login</b> now...."</div>
+				<div style="text-align: center; color: green; padding-top:10px;">"Password has been changed sucessfully, Kindly <b>العودة لتسجيل الدخول</b> now...."</div>
 			<?php }
 		}
 		else
@@ -41,9 +41,9 @@ if (isset($_POST['submit']))
  ?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-	<title>Home</title>
+	<title>الرئيسية</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <!--===============================================================================================-->	
@@ -75,6 +75,7 @@ if (isset($_POST['submit']))
 <!--===============================================================================================-->
 	<link rel="stylesheet" type="text/css" href="css/util.css">
 	<link rel="stylesheet" type="text/css" href="css/main_css.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/rtl-style.css">
 <!--===============================================================================================-->
 
 </head>
@@ -99,7 +100,7 @@ if (isset($_POST['submit']))
 	</div>					
 								
 
-	<!-- Shoping Cart -->
+	<!-- سلة التسوق -->
 <form method="post">	
 	<div class="bg0 p-t-50">
 		<div class="container">
@@ -118,7 +119,7 @@ if (isset($_POST['submit']))
 
 						<div class="col-sm-12 p-b-5 button_login_flex">
 							<button class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-b-10" name="submit">
-								Change Password Submit
+								تغيير كلمة المرور Submit
 							</button>
 						</div>
 
@@ -126,7 +127,7 @@ if (isset($_POST['submit']))
 						
 						<div class="login_flex">
 							<small style="font-size: 13px">Password has been changed ? </small>
-							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">Back to Login</a> 
+							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">العودة لتسجيل الدخول</a>
 						</div>
 				</div>
 			</div>
