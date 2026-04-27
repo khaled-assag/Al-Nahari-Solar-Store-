@@ -119,7 +119,7 @@ if (isset($_GET['search_mans_product']))
 								</a>
 
 								<span class="stext-105 cl3">
-									Rs.<?php echo $row['price']; ?>
+									SAR <?php echo $row['price']; ?>
 								</span>
 							</div>
 

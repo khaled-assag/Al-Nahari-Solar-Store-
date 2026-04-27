@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+
+body, h1, h2, h3, h4, h5, h6, p, a, span, button, input, select, textarea {
+    font-family: 'Cairo', sans-serif !important;
+}
+
+/* General RTL adjustments */
+body {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Reverse standard bootstrap layout for RTL */
+.ml-auto {
+    margin-right: auto !important;
+    margin-left: 0 !important;
+}
+
+.mr-auto {
+    margin-left: auto !important;
+    margin-right: 0 !important;
+}
+
+.text-right {
+    text-align: left !important;
+}
+
+.text-left {
+    text-align: right !important;
+}
+
+.float-right {
+    float: left !important;
+}
+
+.float-left {
+    float: right !important;
+}
+
+/* AdminLTE Specific RTL Fixes */
+[dir="rtl"] .main-sidebar {
+    right: 0;
+    left: auto !important;
+}
+
+[dir="rtl"] .content-wrapper,
+[dir="rtl"] .main-footer,
+[dir="rtl"] .main-header {
+    margin-right: 250px;
+    margin-left: 0 !important;
+}
+
+@media (max-width: 991.98px) {
+    [dir="rtl"] .content-wrapper,
+    [dir="rtl"] .main-footer,
+    [dir="rtl"] .main-header {
+        margin-right: 0 !important;
+    }
+}
+
+[dir="rtl"] .nav-sidebar .nav-link > p > .right {
+    left: 1rem;
+    right: auto !important;
+    transform: rotate(180deg);
+}
+
+/* Icons that need flipping */
+.fa-angle-right, .fa-chevron-right, .zmdi-chevron-right, .fa-arrow-circle-right {
+    transform: scaleX(-1);
+}
+
+.fa-angle-left, .fa-chevron-left, .zmdi-chevron-left {
+    transform: scaleX(-1);
+}
+
+/* Coza Store specific fixes */
+.container-menu-desktop {
+    direction: rtl;
+}
+
+.top-bar .left-top-bar {
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    border-right: none;
+}
+
+.how-pos4 {
+    left: auto !important;
+    right: 25px !important;
+}
+
+.p-l-62 {
+    padding-right: 62px !important;
+    padding-left: 30px !important;
+}
+
+/* Flexbox reversals */
+.flex-w {
+    flex-direction: row-reverse;
+}
+
+.flex-sb-m {
+    justify-content: space-between;
+}
+
+.flex-r-m {
+    justify-content: flex-start;
+}
+
+.m-r-15 {
+    margin-left: 15px !important;
+    margin-right: 0 !important;
+}
+
+.p-l-22 {
+    padding-right: 22px !important;
+    padding-left: 0 !important;
+}
+
+.p-r-11 {
+    padding-left: 11px !important;
+    padding-right: 0 !important;
+}
+
+/* Ensure dropdowns and absolute elements stay correct */
+.sub-menu, .profile-sub-menu {
+    right: 0;
+    left: auto;
+    text-align: right;
+}
+
+.main-menu > li {
+    float: right;
+}

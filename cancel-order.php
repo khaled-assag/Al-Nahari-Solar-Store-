@@ -69,9 +69,9 @@ else
 
  ?>
 
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-	<title>Home</title>
+	<title>الرئيسية</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <!--===============================================================================================-->	
@@ -103,6 +103,7 @@ else
 <!--===============================================================================================-->
 	<link rel="stylesheet" type="text/css" href="css/util.css">
 	<link rel="stylesheet" type="text/css" href="css/main_css.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/rtl-style.css">
 <!--===============================================================================================-->
 
 </head>
@@ -128,7 +129,7 @@ else
 						</a>
 
 						<a href="#" class="flex-c-m trans-04 p-lr-25">
-							INR
+							SAR
 						</a>
 
 						<?php if (isset($_SESSION['login']))
@@ -138,7 +139,7 @@ else
 								<ul class="profile-sub-menu">
 									<li><h5><?php echo $row_login['name']; ?></h5></li>
 									<li><a href="my_profile.php">My Profile</a></li>
-									<li><a href="order-list.php">Order List</a></li>
+									<li><a href="order-list.php">قائمة الطلبات</a></li>
 									<li><a href="shoping-cart.php">My Cart</a></li>
 									<li><a href="logouts.php">Logout</a></li>
 								</ul>
@@ -172,7 +173,7 @@ else
 					<!-- <div class="menu-desktop">
 						<ul class="main-menu">
 							<li class="active-menu">
-								<a href="index.php">Home</a>
+								<a href="index.php">الرئيسية</a>
 								<ul class="sub-menu">
 									<li><a href="index.php">Homepage 1</a></li>
 									<li><a href="index.php">Homepage 2</a></li>
@@ -181,23 +182,23 @@ else
 							</li>
 
 							<li>
-								<a href="product.php">Shop</a>
+								<a href="product.php">المتجر</a>
 							</li>
 
 							<li class="label1" data-label1="hot">
-								<a href="shoping-cart.php">Shopping Cart</a>
+								<a href="shoping-cart.php">سلة التسوق</a>
 							</li>
 
 							<li>
-								<a href="blog.php">Blog</a>
+								<a href="blog.php">المدونة</a>
 							</li>
 
 							<li>
-								<a href="about.php">About</a>
+								<a href="about.php">من نحن</a>
 							</li>
 
 							<li>
-								<a href="contact.php">Contact</a>
+								<a href="contact.php">اتصل بنا</a>
 							</li>
 						</ul>
 					</div> -->	
@@ -272,7 +273,7 @@ else
 						</a>
 
 						<a href="#" class="flex-c-m p-lr-13 trans-04">
-							INR
+							SAR
 						</a>
 
 						<?php if (isset($_SESSION['login']))
@@ -282,7 +283,7 @@ else
 								<ul class="profile-sub-menu-m">
 									<li><h5><?php echo $row_login['name']; ?></h5></li>
 									<li><a href="index.php" class="right-top-bar-2">My Profile</a></li>
-									<li><a href="index.php">Order List</a></li>
+									<li><a href="index.php">قائمة الطلبات</a></li>
 									<li><a href="shoping-cart.php">My Cart</a></li>
 									<li><a href="logout.php">Logout</a></li>
 								</ul>
@@ -306,7 +307,7 @@ else
 
 			<!-- <ul class="main-menu-m">
 				<li>
-					<a href="index.php">Home</a>
+					<a href="index.php">الرئيسية</a>
 					<ul class="sub-menu-m">
 						<li><a href="index.php">Homepage 1</a></li>
 						<li><a href="home-02.php">Homepage 2</a></li>
@@ -318,23 +319,23 @@ else
 				</li>
 
 				<li>
-					<a href="product.php">Shop</a>
+					<a href="product.php">المتجر</a>
 				</li>
 
 				<li>
-					<a href="shoping-cart.php" class="label1 rs1" data-label1="hot">Shopping Cart</a>
+					<a href="shoping-cart.php" class="label1 rs1" data-label1="hot">سلة التسوق</a>
 				</li>
 
 				<li>
-					<a href="blog.php">Blog</a>
+					<a href="blog.php">المدونة</a>
 				</li>
 
 				<li>
-					<a href="about.php">About</a>
+					<a href="about.php">من نحن</a>
 				</li>
 
 				<li>
-					<a href="contact.php">Contact</a>
+					<a href="contact.php">اتصل بنا</a>
 				</li>
 			</ul> -->
 		</div>
@@ -364,7 +365,7 @@ else
 			</a>
 
 			<a href="shoping-cart.php" class="stext-109 cl8 hov-cl1 trans-04">
-				Shoping Cart
+				سلة التسوق
 				<i class="fa fa-angle-right m-l-9 m-r-10" aria-hidden="true"></i>
 			</a>
 
@@ -396,7 +397,7 @@ else
 	</div>
 	</form>
 
-	<!-- Shoping Cart -->
+	<!-- سلة التسوق -->
 <div id="new_number_of_product">
 	<form class="bg0 p-t-45 p-b-85" method="post">
 		<div class="container">
@@ -429,7 +430,7 @@ else
 											<li><b>Color : </b><?php echo $row['color']; ?></li>
 										</ul>	
 									</td>
-									<td class="column-3">Rs.<?php echo $row['price']; ?></td>
+									<td class="column-3">SAR <?php echo $row['price']; ?></td>
 									<td class="column-4" align="center">
 										<span class="num_pro"><?php echo $row['num_product']; ?></span>
 									</td>
@@ -439,7 +440,7 @@ else
 											$total_pro = $row['num_product'];
 											$price = $row['price'];
 
-											echo 'Rs.'.$total_pro*$price;
+											echo 'SAR '.$total_pro*$price;
 										 ?>
 									</td>
 									<td>
@@ -481,10 +482,10 @@ else
 							<div class="size-209">
 								<span class="mtext-110 cl2">
 									<?php if(isset($_SESSION['login'])) { ?>
-										Rs.<?php echo $total_price; ?>
+										SAR <?php echo $total_price; ?>
 									<?php }
 									else {
-										echo "Rs.0";
+										echo "SAR 0";
 									} ?>
 								</span>
 							</div>
@@ -499,7 +500,7 @@ else
 
 							<div class="size-209 p-r-18 p-r-0-sm w-full-ssm">
 								<p class="stext-111 cl6 p-t-2">
-									Rs. 0
+									SAR  0
 								</p>
 							</div>
 						</div>
@@ -514,10 +515,10 @@ else
 							<div class="size-209 p-t-1">
 								<span class="mtext-110 cl2">
 									<?php if(isset($_SESSION['login'])) { ?>
-										Rs.<?php echo $total_price; ?>
+										SAR <?php echo $total_price; ?>
 									<?php }
 									else {
-										echo "Rs.0";
+										echo "SAR 0";
 									} ?>
 								</span>
 							</div>

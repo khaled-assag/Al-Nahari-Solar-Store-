@@ -117,7 +117,7 @@ if (isset($_GET['search']))
 									</span>
 
 									<a href="blog-detail.php?detail_id=<?php echo $row['id']; ?>" class="stext-101 cl2 hov-cl1 trans-04 m-tb-10">
-										Continue Reading
+										استمر في القراءة
 
 										<i class="fa fa-long-arrow-right m-l-9"></i>
 									</a>
@@ -195,7 +195,7 @@ if (isset($_GET['search']))
 					<div class="side-menu">
 						<div class="bor17 of-hidden pos-relative">
 							<form method="get">
-							<input class="stext-103 cl2 plh4 size-116 p-l-28 p-r-55" type="text" name="search" placeholder="Search" id="search_text">
+							<input class="stext-103 cl2 plh4 size-116 p-l-28 p-r-55" type="text" name="search" placeholder="بحث" id="search_text">
 
 							<button class="flex-c-m size-122 ab-t-r fs-18 cl4 hov-cl1 trans-04" id="search">
 								<i class="zmdi zmdi-search"></i>
@@ -205,7 +205,7 @@ if (isset($_GET['search']))
 
 						<div class="p-t-65">
 							<h4 class="mtext-112 cl2 p-b-33">
-								Featured Products
+								المنتجات المميزة
 							</h4>
 
 							<ul>
@@ -222,7 +222,7 @@ if (isset($_GET['search']))
 										</a>
 
 										<span class="stext-116 cl6 p-t-20">
-											Rs.<?php echo $row['price']; ?>
+											SAR <?php echo $row['price']; ?>
 										</span>
 									</div>
 								</li>
@@ -239,7 +239,7 @@ if (isset($_GET['search']))
 
 						<!-- <div class="p-t-50">
 							<h4 class="mtext-112 cl2 p-b-27">
-								Tags
+								الوسوم
 							</h4>
 
 							<div class="flex-w m-r--5">
