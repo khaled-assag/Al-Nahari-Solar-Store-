@@ -25,12 +25,12 @@ if (isset($_POST['edited_thought']))
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>Edit Best Thought</h1>
+            <h1>تعديل الحكمة</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">General Form</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">نموذج عام</li>
             </ol>
           </div>
         </div>
@@ -46,7 +46,7 @@ if (isset($_POST['edited_thought']))
             <!-- general form elements -->
             <div class="card card-primary">
               <div class="card-header">
-                <h3 class="card-title">Edit Best Thought</h3>
+                <h3 class="card-title">تعديل الحكمة</h3>
               </div>
               <!-- /.card-header -->
               <!-- form start -->
@@ -54,22 +54,22 @@ if (isset($_POST['edited_thought']))
             
                 <div class="card-body">
                    <div class="form-group">
-                    <label for="exampleInputPassword1">Thought</label>
-                    <textarea rows="10" type="text" class="form-control" id="exampleInputPassword1" placeholder="Enter Full Details of New Blog" name="thought" maxlength="1500" required><?php echo @$row['best_thought']; ?></textarea>
+                    <label for="exampleInputPassword1">الحكمة/الفكرة</label>
+                    <textarea rows="10" type="text" class="form-control" id="exampleInputPassword1" placeholder="أدخل نص الحكمة" name="thought" maxlength="1500" required><?php echo @$row['best_thought']; ?></textarea>
                   </div>
                   
                   <div class="form-group">
-                    <label for="exampleInputPassword1">Thought by name</label>
-                    <input type="text" class="form-control" id="exampleInputPassword1" maxlength="50" placeholder="Enter Some Details of New Photo" name="thought_by" maxlength="50" required value="<?php echo @$row['thought_by']; ?>">
+                    <label for="exampleInputPassword1">اسم القائل</label>
+                    <input type="text" class="form-control" id="exampleInputPassword1" maxlength="50" placeholder="أدخل اسم القائل" name="thought_by" maxlength="50" required value="<?php echo @$row['thought_by']; ?>">
                   </div>
                 </div>
                 <!-- /.card-body -->
            
                 <div class="card-footer">
-                  <button type="submit" class="btn btn-primary" name="edited_thought">Submit</button>
+                  <button type="submit" class="btn btn-primary" name="edited_thought">إرسال</button>
                 </div>
                 <div class="card-footer">
-                  <a href="manage-about.php" class="btn btn-primary">Back to View-About</a>
+                  <a href="manage-about.php" class="btn btn-primary">العودة لصفحة من نحن</a>
                 </div>
               </form>
             </div>

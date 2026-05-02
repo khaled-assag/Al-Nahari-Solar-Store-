@@ -30,11 +30,11 @@ if (isset($_POST['verify_otp']))
 <div class="m-t-130">
 	<div class="login_text">
 		<h4 class="p-b-15 ltext-108 cl2 trans-04 heading_profile" style="font-size: 25px;">
-			Enter OTP to Verify New Email
+			أدخل رمز OTP للتحقق من البريد الإلكتروني الجديد
 		</h4>
 
 		<p class="stext-117 cl6">
-			Please using Back-to-manage-profile options to go back with existing details...
+			يرجى استخدام خيار العودة لإدارة الملف الشخصي للرجوع بالتفاصيل الموجودة...
 		</p>
 	</div>	
 	<form method="post">
@@ -47,20 +47,20 @@ if (isset($_POST['verify_otp']))
 							<?php echo $msg; ?>
 						</div>
 						<div class="col-12 p-b-35">
-							<label class="stext-102 cl3" for="otp">Enter 6 Digit OTP (which is sent on your new entered mail ID)</label>
+							<label class="stext-102 cl3" for="otp">أدخل رمز OTP المكون من 6 أرقام (الذي تم إرساله إلى بريدك الإلكتروني الجديد)</label>
 							<input class="size-111 bor8 stext-102 cl2 p-lr-20" id="name" type="text" name="enter_opt" maxlength="6" minlength="6" required>
 						</div>
 
 						<div class="col-sm-12 p-b-5 button_login_flex">
 							<button class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-auto" name="verify_otp">
-								Verify OTP
+								تحقق من الرمز
 							</button>
 						</div>
 
-						<label class="stext-102 cl3 login_or" for="email">--- OR ----</label>
+						<label class="stext-102 cl3 login_or" for="email">--- أو ----</label>
 						
 						<div class="login_flex">
-							<a href="my_profile.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">Back to Manage Profile</a> 
+							<a href="my_profile.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">العودة لإدارة الملف الشخصي</a>
 						</div>
 					</div>
 				</div>

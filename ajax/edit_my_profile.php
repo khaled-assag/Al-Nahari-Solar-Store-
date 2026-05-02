@@ -20,7 +20,7 @@ $msg = "";
 
 		if($name==$existing_name && $email==$existing_email && $mobile==$existing_mobile)
 		{
-			$msg = "Data is not edited...! Please edit the data or use 'Back to Manage Profile' option...";
+			$msg = "لم يتم تعديل البيانات...! يرجى تعديل البيانات أو استخدام خيار 'العودة إلى إدارة الملف الشخصي'...";
 		}
 		else if($email==$existing_email)
 		{
@@ -40,7 +40,7 @@ $msg = "";
 				}
 				else
 				{
-					$msg = "Entered Mobile number is already registered...! Kindly use another Mobile number...";
+					$msg = "رقم الهاتف المدخل مسجل بالفعل...! يرجى استخدام رقم هاتف آخر...";
 				}
 			}
 		}
@@ -56,7 +56,7 @@ $msg = "";
 			}
 			else
 			{
-				$msg = 'Entered Email is already registered...! Kindly use another Email...';
+				$msg = 'البريد الإلكتروني المدخل مسجل بالفعل...! يرجى استخدام بريد إلكتروني آخر...';
 			}
 		}
 	}
@@ -75,32 +75,32 @@ $msg = "";
 								<?php echo $msg; ?>
 							</div>
 							<div class="col-12 p-b-35">
-								<label class="stext-102 cl3" for="name_e">Name</label>
+								<label class="stext-102 cl3" for="name_e">الاسم</label>
 								<input type="text" name="name_e" class="size-111 bor8 stext-102 cl2 p-lr-20" required value="<?php echo $name; ?>" readonly>
 							</div>
 
 							<div class="col-12 p-b-35">
-								<label class="stext-102 cl3" for="email_e">Email</label>
+								<label class="stext-102 cl3" for="email_e">البريد الإلكتروني</label>
 								<input type="email" name="email_e" class="size-111 bor8 stext-102 cl2 p-lr-20" required value="<?php echo $email; ?>" readonly>
 							</div>
 
 							<div class="col-12 p-b-35">
-								<label class="stext-102 cl3" for="mobile_e">Mobile Number</label>
+								<label class="stext-102 cl3" for="mobile_e">رقم الهاتف</label>
 								<input type="text" name="mobile_e" class="size-111 bor8 stext-102 cl2 p-lr-20" required value="<?php echo $mobile; ?>" readonly>
 							</div>
 
 							<div class="col-12 p-b-30">
-								<label class="stext-102 cl3" for="password">Enter Your Current Password</label>
+								<label class="stext-102 cl3" for="password">أدخل كلمة المرور الحالية</label>
 								<input type="password" name="password" class="size-111 bor8 stext-102 cl2 p-lr-20" minlength="6" maxlength="10" required>
 							</div>
 
-							<input type="submit" value="Verify" class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-auto" name="verify_data">
+							<input type="submit" value="تحقق" class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-auto" name="verify_data">
 
 
-							<label class="stext-102 cl3 login_or m-t-60" for="email">--- OR ----</label>
+							<label class="stext-102 cl3 login_or m-t-60" for="email">--- أو ----</label>
 								
 							<div class="login_flex">
-								<a href="my_profile.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-50 register" name="review_submit" id="review_count">Back to Manage Profile</a> 
+								<a href="my_profile.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-50 register" name="review_submit" id="review_count">العودة إلى إدارة الملف الشخصي</a>
 							</div>				
 						</div>
 					</div>
@@ -121,27 +121,27 @@ else{ ?>
 									<?php echo $msg; ?>
 								</div>
 								<div class="col-12 p-b-35">
-									<label class="stext-102 cl3" for="name">Name</label>
+									<label class="stext-102 cl3" for="name">الاسم</label>
 									<input type="text" name="name" class="size-111 bor8 stext-102 cl2 p-lr-20" required value="<?php echo @$row['name']; ?>">
 								</div>
 
 								<div class="col-12 p-b-35">
-									<label class="stext-102 cl3" for="email">Email</label>
+									<label class="stext-102 cl3" for="email">البريد الإلكتروني</label>
 									<input type="email" name="email" class="size-111 bor8 stext-102 cl2 p-lr-20" required value="<?php echo @$row['email']; ?>">
 								</div>
 
 								<div class="col-12 p-b-35">
-									<label class="stext-102 cl3" for="mobile">Mobile Number</label>
+									<label class="stext-102 cl3" for="mobile">رقم الهاتف</label>
 									<input type="text" name="mobile" class="size-111 bor8 stext-102 cl2 p-lr-20" required value="<?php echo @$row['mobile_number']; ?>">
 								</div>
 
-								<input type="submit" value="Submit" class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-auto" name="edit_data">
+								<input type="submit" value="إرسال" class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-auto" name="edit_data">
 
 
-								<label class="stext-102 cl3 login_or m-t-60" for="email">--- OR ----</label>
+								<label class="stext-102 cl3 login_or m-t-60" for="email">--- أو ----</label>
 								
 								<div class="login_flex">
-									<a href="my_profile.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-50 register" name="review_submit" id="review_count">Back to Manage Profile</a> 
+									<a href="my_profile.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-50 register" name="review_submit" id="review_count">العودة إلى إدارة الملف الشخصي</a>
 								</div>				
 						</div>
 					</div>

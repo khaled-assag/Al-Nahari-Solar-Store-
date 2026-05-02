@@ -50,12 +50,12 @@ if (isset($_GET['d_id']))
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>View / Manage Data of Blogs</h1>
+            <h1>عرض / إدارة بيانات المدونة</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">DataTables</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">جداول البيانات</li>
             </ol>
           </div>
         </div>
@@ -69,20 +69,20 @@ if (isset($_GET['d_id']))
           <div class="col-12">
             <div class="card">
               <div class="card-header">
-                <h3 class="card-title">View/Manage data of Blogs</h3>
+                <h3 class="card-title">عرض/إدارة بيانات المدونات</h3>
               </div>
               <!-- /.card-header -->
               <div class="card-body">
                 <table id="example2" class="table table-bordered table-hover display_blog_admin_page_change">
                   <thead>
                   <tr>
-                    <th>Titel of Blog</th>
-                    <th>Headline of Blog</th>
-                    <th>Details of Blog</th>
-                    <th>Tags of Blog</th>
-                    <th>Image</th>
-                    <th>Edit Data</th>
-                    <th>Delete Data</th>
+                    <th>عنوان التدوينة</th>
+                    <th>العنوان الفرعي</th>
+                    <th>تفاصيل التدوينة</th>
+                    <th>الوسوم</th>
+                    <th>الصورة</th>
+                    <th>تعديل</th>
+                    <th>حذف</th>
                   </tr>
                   </thead>
                   
@@ -96,8 +96,8 @@ if (isset($_GET['d_id']))
                     <td align="center">
                          <div style="width: 200px; height: 150px;"><img src="image/<?php echo $row['image']; ?>" style="height: 100%; width: 100%; object-fit: cover;"></td></div>
                     </td>
-                    <td><a href="edit-blog.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">Edit</a></td>
-                    <td><a href="view-blog.php?d_id=<?php echo $row['id']; ?>" class="btn btn-primary">Delete</button></td>
+                    <td><a href="edit-blog.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">تعديل</a></td>
+                    <td><a href="view-blog.php?d_id=<?php echo $row['id']; ?>" class="btn btn-primary">حذف</button></td>
                   </tr>
 
                   <?php } ?>

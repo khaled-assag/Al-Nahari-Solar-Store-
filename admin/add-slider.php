@@ -44,12 +44,12 @@ if (isset($_POST['submit_slider']))
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>Add New Slider</h1>
+            <h1>إضافة منزلق جديد</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">General Form</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">نموذج عام</li>
             </ol>
           </div>
         </div>
@@ -65,7 +65,7 @@ if (isset($_POST['submit_slider']))
             <!-- general form elements -->
             <div class="card card-primary">
               <div class="card-header">
-                <h3 class="card-title">Add New Slider</h3>
+                <h3 class="card-title">إضافة منزلق جديد</h3>
               </div>
               <!-- /.card-header -->
               <!-- form start -->
@@ -73,19 +73,19 @@ if (isset($_POST['submit_slider']))
             
                 <div class="card-body">
                   <div class="form-group">
-                    <label for="exampleInputEmail1">Title of New Slider</label>
-                    <input type="text" class="form-control" id="exampleInputEmail1" placeholder="Enter Title of New Slider" name="title" maxlength="20" required>
+                    <label for="exampleInputEmail1">عنوان المنزلق الجديد</label>
+                    <input type="text" class="form-control" id="exampleInputEmail1" placeholder="أدخل عنوان المنزلق" name="title" maxlength="20" required>
                   </div>
                   <div class="form-group">
-                    <label for="exampleInputPassword1">Details of New Slider</label>
-                    <input type="text" class="form-control" id="exampleInputPassword1" placeholder="Enter Some Details of New Slider" name="details" maxlength="50" required>
+                    <label for="exampleInputPassword1">تفاصيل المنزلق الجديد</label>
+                    <input type="text" class="form-control" id="exampleInputPassword1" placeholder="أدخل بعض التفاصيل" name="details" maxlength="50" required>
                   </div>
                   <div class="form-group">
-                    <label for="exampleInputFile">Add Image of New Slider (With White Background)</label>
+                    <label for="exampleInputFile">إضافة صورة للمنزلق (بخلفية بيضاء)</label>
                     <div class="input-group">
                       <div class="custom-file">
                         <input type="file" class="custom-file-input" id="exampleInputFile" name="image" required>
-                        <label class="custom-file-label" for="exampleInputFile">Choose image</label>
+                        <label class="custom-file-label" for="exampleInputFile">اختر الصورة</label>
                       </div>
                     </div> 
                   </div>
@@ -94,7 +94,7 @@ if (isset($_POST['submit_slider']))
                 <!-- /.card-body -->
            
                 <div class="card-footer">
-                  <button type="submit" class="btn btn-primary" name="submit_slider">Submit</button>
+                  <button type="submit" class="btn btn-primary" name="submit_slider">إرسال</button>
                 </div>
               </form>
             </div>

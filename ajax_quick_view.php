@@ -72,7 +72,7 @@ $data_model = mysqli_query($conn,$sql_select_model);
 							</h4>
 
 							<span class="mtext-106 cl2">
-								<?php echo $row['price']; ?>
+								<?php echo $row['price']; ?> ر.س
 							</span>
 
 							<p class="stext-102 cl3 p-t-23">
@@ -83,13 +83,13 @@ $data_model = mysqli_query($conn,$sql_select_model);
 							<div class="p-t-33">
 								<div class="flex-w flex-r-m p-b-10">
 									<div class="size-203 flex-c-m respon6">
-										Size
+										المقاس
 									</div>
 
 									<div class="size-204 respon6-next">
 										<div class="rs1-select2 bor8 bg0">
 											<select class="js-select2" name="time">
-												<option selected disabled>Choose an option</option>
+												<option selected disabled>اختر خياراً</option>
 
 												<?php 
 													$size = explode(',',$row['size']);
@@ -107,13 +107,13 @@ $data_model = mysqli_query($conn,$sql_select_model);
 
 								<div class="flex-w flex-r-m p-b-10">
 									<div class="size-203 flex-c-m respon6">
-										Color
+										اللون
 									</div>
 
 									<div class="size-204 respon6-next">
 										<div class="rs1-select2 bor8 bg0">
 											<select class="js-select2" name="time">
-												<option selected disabled>Choose an option</option>
+												<option selected disabled>اختر خياراً</option>
 
 												<?php 
 													$color = explode(',',$row['color']);
@@ -144,7 +144,7 @@ $data_model = mysqli_query($conn,$sql_select_model);
 										</div>
 
 										<button class="flex-c-m stext-101 cl0 size-101 bg1 bor1 hov-btn1 p-lr-15 trans-04 js-addcart-detail">
-											Add to cart
+											إضافة إلى السلة
 										</button>
 									</div>
 								</div>	
@@ -153,7 +153,7 @@ $data_model = mysqli_query($conn,$sql_select_model);
 							<!--  -->
 							<div class="flex-w flex-m p-l-100 p-t-40 respon7">
 								<div class="flex-m bor9 p-r-10 m-r-11">
-									<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 js-addwish-detail tooltip100" data-tooltip="Add to Wishlist">
+									<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 js-addwish-detail tooltip100" data-tooltip="أضف إلى قائمة الرغبات">
 										<i class="zmdi zmdi-favorite"></i>
 									</a>
 								</div>

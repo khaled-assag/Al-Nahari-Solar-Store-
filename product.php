@@ -117,19 +117,19 @@ if(isset($_GET['search_product']))
 				<div class="flex-w flex-l-m filter-tope-group m-tb-10">
 					
 					<button class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5 how-active1" data-filter="*">
-						All products
+						جميع المنتجات
 					</button>
 
 					<a href="women-product.php" class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5">
-						Women-Products
+						منتجات نسائية
 					</a>
 
 					<a href="men-product.php" class="stext-106 stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5">
-						Men-Products
+						منتجات رجالية
 					</a>
 
 					<a href="accessories-product.php" class="stext-106 stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5">
-						Fashion Accessories
+						إكسسوارات الموضة
 					</a>
 
 					<!-- <button class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".Men">
@@ -145,7 +145,7 @@ if(isset($_GET['search_product']))
 					<div class="flex-c-m stext-106 cl6 size-105 bor4 pointer hov-btn3 trans-04 m-tb-4 js-show-search">
 						<i class="icon-search cl2 m-r-6 fs-15 trans-04 zmdi zmdi-search"></i>
 						<i class="icon-close-search cl2 m-r-6 fs-15 trans-04 zmdi zmdi-close dis-none"></i>
-						Search
+						بحث
 					</div>
 				</div>
 				
@@ -158,7 +158,7 @@ if(isset($_GET['search_product']))
 							<i class="zmdi zmdi-search"></i>
 						</button>
 					<form method="get">
-						<input class="mtext-107 cl2 size-114 plh2 p-r-15 search-product" type="text" name="search_product" placeholder="Search" id="search_product_text">
+						<input class="mtext-107 cl2 size-114 plh2 p-r-15 search-product" type="text" name="search_product" placeholder="بحث" id="search_product_text">
 					</form>
 					</div>
 					
@@ -170,7 +170,7 @@ if(isset($_GET['search_product']))
 					<div class="wrap-filter flex-w bg6 w-full p-lr-40 p-t-27 p-lr-15-sm">
 						<div class="filter-col1 p-r-15 p-b-27">
 							<div class="mtext-102 cl2 p-b-15">
-								Sort By
+								فرز حسب
 							</div>
 
 							<ul>
@@ -180,14 +180,14 @@ if(isset($_GET['search_product']))
 									{ ?>
 										<a href="product.php?search_product=<?php echo $search_pro; ?>" id="default_s" class="filter-link stext-106 trans-04								
 											<?php if($_SESSION['short']=='default'){echo "filter-link-active";} ?>">
-												Default
+												الافتراضي
 										</a>
 									<?php }
 									else
 									{ ?>
 										<a href="product.php" id="default" class="filter-link stext-106 trans-04								
 											<?php if($_SESSION['short']=='default'){echo "filter-link-active";} ?>">
-												Default
+												الافتراضي
 										</a>
 									<?php }
 									 ?>
@@ -198,13 +198,13 @@ if(isset($_GET['search_product']))
 									if(isset($_GET['search_product']))
 									{ ?>
 										<a href="javascript:void(0)" attr_id="short" attr_id_s=<?php echo $search_pro; ?> id="newness_s" class="filter-link stext-106 trans-04">
-										Newness
+										الأحدث
 										</a>
 									<?php }
 									else
 									{ ?>
 										<a href="javascript:void(0)" attr_id="short" id="newness" class="filter-link stext-106 trans-04">
-										Newness
+										الأحدث
 										</a>
 									<?php }
 									 ?>
@@ -215,13 +215,13 @@ if(isset($_GET['search_product']))
 									if(isset($_GET['search_product']))
 									{ ?>
 										<a href="javascript:void(0)" attr_id="short" attr_id_s="<?php echo $search_pro; ?>" id="low_high_s" class="filter-link stext-106 trans-04 low_high_active">
-											Price: Low to High
+											السعر: من الأقل إلى الأعلى
 										</a>
 									<?php }
 									else
 									{ ?>
 										<a href="javascript:void(0)" attr_id="short" id="low_high" class="filter-link stext-106 trans-04 low_high_active">
-											Price: Low to High
+											السعر: من الأقل إلى الأعلى
 										</a>
 									<?php }
 									 ?>
@@ -232,13 +232,13 @@ if(isset($_GET['search_product']))
 									if(isset($_GET['search_product']))
 									{ ?>
 										<a href="javascript:void(0)" attr_id="short" attr_id_s=<?php echo $search_pro; ?> id="high_low_s" class="filter-link stext-106 trans-04">
-											Price: High to Low
+											السعر: من الأعلى إلى الأقل
 										</a>
 									<?php }
 									else
 									{ ?>
 										<a href="javascript:void(0)" attr_id="short" id="high_low" class="filter-link stext-106 trans-04">
-											Price: High to Low
+											السعر: من الأعلى إلى الأقل
 										</a>
 									<?php }
 									 ?>
@@ -277,7 +277,7 @@ if(isset($_GET['search_product']))
 								</a>
 
 								<span class="stext-105 cl3">
-									Rs.<?php echo $row['price']; ?>
+									<?php echo $row['price']; ?> ر.س
 								</span>
 							</div>
 
@@ -301,13 +301,13 @@ if(isset($_GET['search_product']))
 						<?php if (isset($_GET['search_product'])) {
 							if ($page_no>1) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 search_product_page_change" attr_id=<?php echo $previous; ?> style="font-size: 13px;">
-									Pre
+									السابق
 								</a>
 						<?php } }
 						else {
 							if ($page_no>1) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 all_product_page_change" attr_id=<?php echo $previous; ?> style="font-size: 13px;">
-									Pre
+									السابق
 								</a>
 						<?php }
 						} ?>
@@ -369,13 +369,13 @@ if(isset($_GET['search_product']))
 						<?php if (isset($_GET['search_product'])) {
 							if ($page_no<$page_count_s) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 search_product_page_change" attr_id=<?php echo $next; ?> style="font-size: 13px;">
-									Next
+									التالي
 								</a>
 						<?php } }
 						else {
 							if ($page_no<$page_count) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 all_product_page_change" attr_id=<?php echo $next; ?> style="font-size: 13px;">
-									Next
+									التالي
 								</a>
 						<?php }
 						} ?>

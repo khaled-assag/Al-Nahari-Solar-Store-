@@ -83,7 +83,7 @@ if (isset($_GET['search']))
 								<div class="flex-w flex-sb-m p-t-18">
 									<span class="flex-w flex-m stext-111 cl2 p-r-30 m-tb-10">
 										<span>
-											<span class="cl4">By</span> Admin  
+											<span class="cl4">بواسطة</span> المشرف
 											<span class="cl12 m-l-4 m-r-6">|</span>
 										</span>
 
@@ -93,12 +93,12 @@ if (isset($_GET['search']))
 										</span>
 
 										<span>
-											8 Comments
+											8 تعليقات
 										</span>
 									</span>
 
 									<a href="blog-detail.php?detail_id=<?php echo $row['id']; ?>" class="stext-101 cl2 hov-cl1 trans-04 m-tb-10">
-										Continue Reading
+										مواصلة القراءة
 
 										<i class="fa fa-long-arrow-right m-l-9"></i>
 									</a>

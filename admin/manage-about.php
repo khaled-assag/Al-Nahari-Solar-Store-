@@ -19,12 +19,12 @@ $data_thought = mysqli_query($conn,$sql_select_thought);
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>Manage About Us (Story and Mission)</h1>
+            <h1>إدارة صفحة من نحن (قصتنا ومهمتنا)</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">DataTables</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">جداول البيانات</li>
             </ol>
           </div>
         </div>
@@ -38,16 +38,16 @@ $data_thought = mysqli_query($conn,$sql_select_thought);
           <div class="col-12">
             <div class="card">
               <div class="card-header">
-                <h3 class="card-title">Manage About Us</h3>
+                <h3 class="card-title">إدارة صفحة من نحن</h3>
               </div>
               <!-- /.card-header -->
               <div class="card-body">
                 <table id="example2" class="table table-bordered table-hover">
                   <thead>
                   <tr>
-                    <th>Story Detail</th>
-                    <th>Story Image</th>
-                    <th rowspan="3">Edit Our Story</th>
+                    <th>تفاصيل القصة</th>
+                    <th>صورة القصة</th>
+                    <th rowspan="3">تعديل قصتنا</th>
                   </tr>
                   </thead>
                   
@@ -58,7 +58,7 @@ $data_thought = mysqli_query($conn,$sql_select_thought);
                     <td align="center">
                          <div style="width: 200px; height: 150px;"><img src="image/<?php echo $row['story_image']; ?>" style="height: 100%; width: 100%; object-fit: cover;"></td></div>
                     </td>
-                    <td valign="center"><a href="edit-story.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">Edit</a></td>
+                    <td valign="center"><a href="edit-story.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">تعديل</a></td>
                   </tr>
 
                   <?php } ?>
@@ -69,9 +69,9 @@ $data_thought = mysqli_query($conn,$sql_select_thought);
                 <table id="example2" class="table table-bordered table-hover">
                   <thead>
                   <tr>
-                    <th>Mission Detail</th>
-                    <th>Mission Image</th>
-                    <th rowspan="3">Edit Our Mission</th>
+                    <th>تفاصيل المهمة</th>
+                    <th>صورة المهمة</th>
+                    <th rowspan="3">تعديل مهمتنا</th>
                   </tr>
                   </thead>
                   
@@ -82,7 +82,7 @@ $data_thought = mysqli_query($conn,$sql_select_thought);
                     <td align="center">
                          <div style="width: 200px; height: 150px;"><img src="image/<?php echo $row['mission_image']; ?>" style="height: 100%; width: 100%; object-fit: cover;"></td></div>
                     </td>
-                    <td valign="center"><a href="edit-mission.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">Edit</a></td>
+                    <td valign="center"><a href="edit-mission.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">تعديل</a></td>
                   </tr>
 
                   <?php } ?>
@@ -93,9 +93,9 @@ $data_thought = mysqli_query($conn,$sql_select_thought);
                 <table id="example2" class="table table-bordered table-hover">
                   <thead>
                   <tr>
-                    <th>Best Thought</th>
-                    <th>Thought by Name</th>
-                    <th rowspan="3">Edit Datas</th>
+                    <th>أفضل فكرة/حكمة</th>
+                    <th>قائل الحكمة</th>
+                    <th rowspan="3">تعديل البيانات</th>
                   </tr>
                   </thead>
                   
@@ -104,7 +104,7 @@ $data_thought = mysqli_query($conn,$sql_select_thought);
                    <tr>
                     <td>"<?php echo $row['best_thought']; ?>"</td>
                     <td>- <?php echo $row['thought_by']; ?></td>
-                    <td valign="center"><a href="edit-thought.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">Edit</a></td>
+                    <td valign="center"><a href="edit-thought.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">تعديل</a></td>
                   </tr>
 
                   <?php } ?>
