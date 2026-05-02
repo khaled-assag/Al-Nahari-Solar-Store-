@@ -51,7 +51,7 @@ if (isset($_GET['d_id']))
 										<?php echo $row['name']; ?>
 									</span>
 
-									<a href="javascript:void(0)" class="stext-109 cl8 hov-cl1 trans-04 delete_comment" attr_id=<?php echo $row['id']; ?>> Delete Comment </a>
+									<a href="javascript:void(0)" class="stext-109 cl8 hov-cl1 trans-04 delete_comment" attr_id=<?php echo $row['id']; ?>> حذف التعليق </a>
 								</div>
 
 								<p class="stext-102 cl6">

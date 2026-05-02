@@ -60,7 +60,7 @@ if (isset($_GET['search']))
 	<!-- Title page -->
 	<section class="bg-img1 txt-center p-lr-15 p-tb-92" style="background-image: url('images/bg-02.jpg');">
 		<h2 class="ltext-105 cl0 txt-center">
-			Blog
+			المدونة
 		</h2>
 	</section>
 
@@ -102,7 +102,7 @@ if (isset($_GET['search']))
 								<div class="flex-w flex-sb-m p-t-18">
 									<span class="flex-w flex-m stext-111 cl2 p-r-30 m-tb-10">
 										<span>
-											<span class="cl4">By</span> Admin  
+											<span class="cl4">بواسطة</span> المشرف
 											<span class="cl12 m-l-4 m-r-6">|</span>
 										</span>
 
@@ -112,12 +112,12 @@ if (isset($_GET['search']))
 										</span>
 
 										<span>
-											8 Comments
+											8 تعليقات
 										</span>
 									</span>
 
 									<a href="blog-detail.php?detail_id=<?php echo $row['id']; ?>" class="stext-101 cl2 hov-cl1 trans-04 m-tb-10">
-										Continue Reading
+										متابعة القراءة
 
 										<i class="fa fa-long-arrow-right m-l-9"></i>
 									</a>
@@ -195,7 +195,7 @@ if (isset($_GET['search']))
 					<div class="side-menu">
 						<div class="bor17 of-hidden pos-relative">
 							<form method="get">
-							<input class="stext-103 cl2 plh4 size-116 p-l-28 p-r-55" type="text" name="search" placeholder="Search" id="search_text">
+							<input class="stext-103 cl2 plh4 size-116 p-l-28 p-r-55" type="text" name="search" placeholder="بحث" id="search_text">
 
 							<button class="flex-c-m size-122 ab-t-r fs-18 cl4 hov-cl1 trans-04" id="search">
 								<i class="zmdi zmdi-search"></i>
@@ -205,7 +205,7 @@ if (isset($_GET['search']))
 
 						<div class="p-t-65">
 							<h4 class="mtext-112 cl2 p-b-33">
-								Featured Products
+								منتجات مميزة
 							</h4>
 
 							<ul>
@@ -222,7 +222,7 @@ if (isset($_GET['search']))
 										</a>
 
 										<span class="stext-116 cl6 p-t-20">
-											Rs.<?php echo $row['price']; ?>
+											<?php echo $row['price']; ?> ر.س
 										</span>
 									</div>
 								</li>

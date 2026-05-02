@@ -136,7 +136,7 @@ if(isset($_GET['search_product']))
 								</a>
 
 								<span class="stext-105 cl3">
-									Rs.<?php echo $row['price']; ?>
+									<?php echo $row['price']; ?> ر.س
 								</span>
 							</div>
 
@@ -160,13 +160,13 @@ if(isset($_GET['search_product']))
 						<?php if (isset($_GET['search_product'])) {
 							if ($page_no>1) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 search_product_page_change" attr_id=<?php echo $previous; ?> style="font-size: 13px;">
-									Pre
+									السابق
 								</a>
 						<?php } }
 						else {
 							if ($page_no>1) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 all_product_page_change" attr_id=<?php echo $previous; ?> style="font-size: 13px;">
-									Pre
+									السابق
 								</a>
 						<?php }
 						} ?>
@@ -228,13 +228,13 @@ if(isset($_GET['search_product']))
 						<?php if (isset($_GET['search_product'])) {
 							if ($page_no<$page_count_s) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 search_product_page_change" attr_id=<?php echo $next; ?> style="font-size: 13px;">
-									Next
+									التالي
 								</a>
 						<?php } }
 						else {
 							if ($page_no<$page_count) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 all_product_page_change" attr_id=<?php echo $next; ?> style="font-size: 13px;">
-									Next
+									التالي
 								</a>
 						<?php }
 						} ?>

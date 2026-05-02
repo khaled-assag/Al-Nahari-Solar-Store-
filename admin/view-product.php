@@ -34,12 +34,12 @@ $next = $page_no+1;
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>View / Manage Data of Sliders</h1>
+            <h1>عرض / إدارة بيانات المنتجات</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">DataTables</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">جداول البيانات</li>
             </ol>
           </div>
         </div>
@@ -53,21 +53,21 @@ $next = $page_no+1;
           <div class="col-12">
             <div class="card">
               <div class="card-header">
-                <h3 class="card-title">View/Manage data of Products</h3>
+                <h3 class="card-title">عرض/إدارة بيانات المنتجات</h3>
               </div>
               <!-- /.card-header -->
               <div class="card-body">
                 <table id="example2" class="table table-bordered table-hover display_product_admin_page_change">
                   <thead>
                   <tr>
-                    <th>ID</th>
-                    <th>Name of Product</th>
-                    <th>Price of Product</th>
-                    <th>Category of Product</th>
-                    <th>Type of Product</th>
-                    <th>Stock</th>
-                    <th>Image 1 (Main)</th>
-                    <th>View More</th>
+                    <th>المعرف</th>
+                    <th>اسم المنتج</th>
+                    <th>سعر المنتج</th>
+                    <th>فئة المنتج</th>
+                    <th>نوع المنتج</th>
+                    <th>المخزون</th>
+                    <th>الصورة 1 (الرئيسية)</th>
+                    <th>عرض المزيد</th>
                   </tr>
                   </thead>
                   
@@ -83,7 +83,7 @@ $next = $page_no+1;
                     <td align="center">
                          <div style="width: 200px; height: 170px;"><img src="image/<?php echo $row['image1']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;"></td></div>
                     </td>
-                    <td><a href="view-more-product.php?v_id=<?php echo $row['id']; ?>">View More</a></td>
+                    <td><a href="view-more-product.php?v_id=<?php echo $row['id']; ?>">عرض المزيد</a></td>
                   </tr>
 
                   <?php } ?>

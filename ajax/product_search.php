@@ -56,7 +56,7 @@ $next = $page_no+1;
 								</a>
 
 								<span class="stext-105 cl3">
-									Rs.<?php echo $row['price']; ?>
+									<?php echo $row['price']; ?> ر.س
 								</span>
 							</div>
 
@@ -79,7 +79,7 @@ $next = $page_no+1;
 
 						<?php if ($page_no>1) { ?>
 							<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 all_product_page_change" attr_id=<?php echo $previous; ?> style="font-size: 13px;" >
-								Pre
+								السابق
 							</a>
 						<?php } ?>
 
@@ -110,7 +110,7 @@ $next = $page_no+1;
 
 						<?php if($page_no<$page_count) { ?>
 							<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 all_product_page_change" attr_id=<?php echo $next; ?> style="font-size: 12.5px;">
-									Next
+									التالي
 							</a>
 						<?php } ?>
 					</div>

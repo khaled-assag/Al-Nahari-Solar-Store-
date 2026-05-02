@@ -74,7 +74,7 @@ if (isset($_GET['d_id']))
 												</p>
 
 													<span class="fs-18 cl11">
-														<a href="javascript:void(0)" class="stext-109 cl8 hov-cl1 trans-04 delete_review" attr_id=<?php echo $row_comment['id']; ?>> Delete Review </a>
+														<a href="javascript:void(0)" class="stext-109 cl8 hov-cl1 trans-04 delete_review" attr_id=<?php echo $row_comment['id']; ?>> حذف التقييم </a>
 													</span>
 											</div>
 										</div>

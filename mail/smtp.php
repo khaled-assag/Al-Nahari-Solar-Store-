@@ -45,12 +45,12 @@ $mail->addReplyTo('', '');
 //Set who the message is to be sent to
 $mail->addAddress($to_email,$to_name);
 //Set the subject line
-$mail->Subject = 'OTP for password change';
+$mail->Subject = 'رمز التحقق لتغيير كلمة المرور';
 //Read an HTML message body from an external file, convert referenced images to embedded,
 //convert HTML into a basic plain-text alternative body
 
 $otp = rand(111111,999999);
-$mail->msgHTML("Dear Customer,<br><br>Greeting of the day<br><br>Welcome to COZA STORE (PR_Store) <br>Your password change OTP is <b>".$otp."</b>"."<br><br>Thanks for being with us...<br><br>Thanks & Regards,<br>COZA STORE (PR_Store) (Coza Store)<br><br><br>*****************<br><i><b>Note:</b><br> - Please do not share this OTP to anyone...<br>- This is auto generated mail, requesting you kindly do not reply on this mail...<br>- This is not active shopping website, its made for learning purpose...");
+$mail->msgHTML("عزيزي العميل،<br><br>طاب يومك<br><br>مرحباً بك في متجر كوزا (Coza Store) <br>رمز التحقق لتغيير كلمة المرور الخاص بك هو <b>".$otp."</b>"."<br><br>شكراً لتواجدك معنا...<br><br>مع خالص التحية،<br>متجر كوزا (Coza Store)<br><br><br>*****************<br><i><b>ملاحظة:</b><br> - يرجى عدم مشاركة رمز التحقق هذا مع أي شخص...<br>- هذا البريد الإلكتروني تم إنشاؤه تلقائياً، يرجى عدم الرد عليه...<br>- هذا الموقع ليس متجر تسوق نشط، فقد تم إنشاؤه لأغراض التعلم...");
 
 //Replace the plain text body with one created manually
 $mail->AltBody = 'This is a plain-text message body';

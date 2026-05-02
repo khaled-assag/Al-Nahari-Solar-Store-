@@ -59,14 +59,19 @@ if (isset($_POST['signin']))
 
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AdminLTE 3 | Log in</title>
+  <title>لوحة التحكم | تسجيل الدخول</title>
 
-  <!-- Google Font: Source Sans Pro -->
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
+  <!-- Google Font: Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900;1000&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Cairo', sans-serif !important; }
+  </style>
   <!-- Font Awesome -->
   <link rel="stylesheet" href="plugins/fontawesome-free/css/all.min.css">
   <!-- icheck bootstrap -->
@@ -82,11 +87,11 @@ if (isset($_POST['signin']))
   <!-- /.login-logo -->
   <div class="card">
     <div class="card-body login-card-body">
-      <p class="login-box-msg">Sign in to start your session</p>
+      <p class="login-box-msg">سجل دخولك لبدء جلستك</p>
 
       <form action="index.php" method="post">
         <div class="input-group mb-3">
-          <input type="email" class="form-control" placeholder="Email" name="email">
+          <input type="email" class="form-control" placeholder="البريد الإلكتروني" name="email">
           <div class="input-group-append">
             <div class="input-group-text">
               <span class="fas fa-envelope"></span>
@@ -94,7 +99,7 @@ if (isset($_POST['signin']))
           </div>
         </div>
         <div class="input-group mb-3">
-          <input type="password" class="form-control" placeholder="Password" name="password">
+          <input type="password" class="form-control" placeholder="كلمة المرور" name="password">
           <div class="input-group-append">
             <div class="input-group-text">
               <span class="fas fa-lock"></span>
@@ -103,12 +108,12 @@ if (isset($_POST['signin']))
         </div>
         <div class="row">
           <div class="col-6">
-            <button type="submit" class="btn btn-primary btn-block" name="signin">Sign In</button>
+            <button type="submit" class="btn btn-primary btn-block" name="signin">تسجيل الدخول</button>
           </div>
           <div class="col-6">
             <div class="icheck-primary">
               <label for="remember">
-                <a href="forgot.php" style="color: black; font-size: 14px;">Forgot Password ?</a>
+                <a href="forgot.php" style="color: black; font-size: 14px;">نسيت كلمة المرور؟</a>
               </label>
             </div>
           </div>

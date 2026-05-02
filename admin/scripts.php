@@ -1230,14 +1230,14 @@ $(function () {
     },
     messages: {
       email: {
-        required: "Please enter a email address",
-        email: "Please enter a valid email address"
+        required: "يرجى إدخال بريد إلكتروني",
+        email: "يرجى إدخال بريد إلكتروني صحيح"
       },
       password: {
-        required: "Please provide a password",
-        minlength: "Your password must be at least 5 characters long"
+        required: "يرجى تقديم كلمة مرور",
+        minlength: "يجب أن تكون كلمة المرور 5 أحرف على الأقل"
       },
-      terms: "Please accept our terms"
+      terms: "يرجى الموافقة على شروطنا"
     },
     errorElement: 'span',
     errorPlacement: function (error, element) {
