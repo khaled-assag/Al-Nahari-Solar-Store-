@@ -1,7 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-	<title>Home</title>
+	<title>تسجيل الدخول</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <!--===============================================================================================-->	
@@ -33,6 +33,7 @@
 <!--===============================================================================================-->
 	<link rel="stylesheet" type="text/css" href="css/util.css">
 	<link rel="stylesheet" type="text/css" href="css/maina.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/rtl-style.css">
 <!--===============================================================================================-->
 
 	<style>
@@ -104,11 +105,11 @@
 
 	<div class="login_text">
 		<h4 class="p-b-15 ltext-108 cl2 trans-04">
-			LOGIN / REGISTER
+			تسجيل الدخول / الاشتراك
 		</h4>
 
 		<p class="stext-117 cl6">
-			Enjoy a personalised shopping experience
+			استمتع بتجربة تسوق مخصصة
 		</p>
 	</div>					
 								
@@ -123,27 +124,27 @@
 					<form method="post" class="w-full" id="review_submit">
 
 						<div class="col-12 p-b-5">
-							<label class="stext-102 cl3" for="name">User ID</label>
+							<label class="stext-102 cl3" for="name">اسم المستخدم</label>
 							<input class="size-111 bor8 stext-102 cl2 p-lr-20" id="name" type="text" name="user_id">
 						</div>
 
 						<div class="col-12 p-b-5">
-							<label class="stext-102 cl3" for="email">Password</label>
+							<label class="stext-102 cl3" for="email">كلمة المرور</label>
 							<input class="size-111 bor8 stext-102 cl2 p-lr-20" id="email" type="password" name="password">
 						</div>
 											
 						<br>
 
 						<div class="col-sm-12 p-b-5 button_login_flex">
-							<input type="submit" name="login" value="Login" class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-b-10">
-							<a href="#" class="forgot m-b-5">Forgot Password?</a>
+							<input type="submit" name="login" value="تسجيل الدخول" class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-b-10">
+							<a href="#" class="forgot m-b-5">نسيت كلمة المرور؟</a>
 						</div>
 
-						<label class="stext-102 cl3 login_or" for="email">--- OR ----</label>
+						<label class="stext-102 cl3 login_or" for="email">--- أو ----</label>
 						
 						<div class="login_flex">
-							<small style="font-size: 13px">New to CozaStore ? </small>
-							<a href="register.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">Create an account</a> 
+							<small style="font-size: 13px">جديد في CozaStore؟ </small>
+							<a href="register.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">إنشاء حساب</a>
 						</div>
 					</form>
 

@@ -1,0 +1,95 @@
+/* Global Styles */
+body, h1, h2, h3, h4, h5, h6, p, a, span, button, input, select, textarea {
+    font-family: 'Cairo', sans-serif !important;
+}
+
+html[dir="rtl"] body {
+    text-align: right;
+    direction: rtl;
+}
+
+/* Float and Margin/Padding Reversals */
+.float-left {
+    float: right !important;
+}
+.float-right {
+    float: left !important;
+}
+
+.ml-auto, .m-l-auto {
+    margin-right: auto !important;
+    margin-left: unset !important;
+}
+.mr-auto, .m-r-auto {
+    margin-left: auto !important;
+    margin-right: unset !important;
+}
+
+/* Navbar & Menu */
+.main-menu {
+    padding-right: 0;
+}
+.main-menu > li {
+    margin-left: 0;
+    margin-right: 0;
+}
+.sub-menu {
+    right: 0 !important;
+    left: auto !important;
+}
+
+/* Sidebar */
+.main-sidebar {
+    right: 0 !important;
+    left: auto !important;
+}
+.content-wrapper, .main-footer, .control-sidebar {
+    margin-right: 250px !important;
+    margin-left: 0 !important;
+}
+@media (max-width: 768px) {
+    .content-wrapper, .main-footer, .control-sidebar {
+        margin-right: 0 !important;
+    }
+}
+
+/* Data Tables & Tables */
+th {
+    text-align: right !important;
+}
+td {
+    text-align: right !important;
+}
+
+/* Icon Header */
+.wrap-icon-header {
+    padding-left: 0;
+}
+.icon-header-noti::after {
+    left: -7px !important;
+    right: auto !important;
+}
+
+/* Cozastore specific overrides */
+.flex-r-m {
+    justify-content: flex-start !important;
+}
+.flex-col-l {
+    align-items: flex-start !important;
+}
+.p-l-22 { padding-right: 22px !important; padding-left: 0 !important; }
+.p-r-11 { padding-left: 11px !important; padding-right: 0 !important; }
+.p-lr-25 { padding-right: 25px !important; padding-left: 25px !important; }
+.m-r-15 { margin-left: 15px !important; margin-right: 0 !important; }
+
+/* AdminLTE Specific Overrides */
+.nav-sidebar .nav-link > .right {
+    left: 1rem !important;
+    right: auto !important;
+}
+.sidebar-mini.sidebar-collapse .content-wrapper,
+.sidebar-mini.sidebar-collapse .main-footer,
+.sidebar-mini.sidebar-collapse .main-header {
+    margin-right: 4.6rem !important;
+    margin-left: 0 !important;
+}

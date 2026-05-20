@@ -4,25 +4,25 @@
 			<div class="row">
 				<div class="col-sm-6 col-lg-3 p-b-50">
 					<h4 class="stext-301 cl0 p-b-30">
-						Categories
+						الفئات
 					</h4>
 
 					<ul>
 						<li class="p-b-10">
 							<a href="women-product.php" class="stext-107 cl7 hov-cl1 trans-04">
-								Women
+								النساء
 							</a>
 						</li>
 
 						<li class="p-b-10">
 							<a href="men-product.php" class="stext-107 cl7 hov-cl1 trans-04">
-								Men
+								الرجال
 							</a>
 						</li>
 
 						<li class="p-b-10">
 							<a href="accessories-product.php" class="stext-107 cl7 hov-cl1 trans-04">
-								Fashion Accessories
+								الإكسسوارات
 							</a>
 						</li>
 					</ul>
@@ -30,25 +30,25 @@
 
 				<div class="col-sm-6 col-lg-3 p-b-50">
 					<h4 class="stext-301 cl0 p-b-30">
-						Help
+						المساعدة
 					</h4>
 
 					<ul>
 						<li class="p-b-10">
 							<a href="order-list.php" class="stext-107 cl7 hov-cl1 trans-04">
-								Track Order
+								تتبع الطلب
 							</a>
 						</li>
 
 						<li class="p-b-10">
 							<a href="order-list.php" class="stext-107 cl7 hov-cl1 trans-04">
-								Shipping
+								الشحن
 							</a>
 						</li>
 
 						<li class="p-b-10">
 							<a href="#" class="stext-107 cl7 hov-cl1 trans-04">
-								FAQs
+								الأسئلة الشائعة
 							</a>
 						</li>
 					</ul>
@@ -56,11 +56,11 @@
 
 				<div class="col-sm-6 col-lg-3 p-b-50">
 					<h4 class="stext-301 cl0 p-b-30">
-						GET IN TOUCH
+						تواصل معنا
 					</h4>
 
 					<p class="stext-107 cl7 size-201">
-						Any questions? Let us know in store at 8th floor, 379 Hudson St, New York, NY 10018 or call us on (+1) 96 716 6879
+						أي أسئلة؟ أخبرنا في المتجر في الطابق الثامن، 379 شارع هدسون، نيويورك، NY 10018 أو اتصل بنا على (+1) 96 716 6879
 					</p>
 
 					<div class="p-t-27">
@@ -80,7 +80,7 @@
 
 				<div class="col-sm-6 col-lg-3 p-b-50">
 					<h4 class="stext-301 cl0 p-b-30">
-						Newsletter
+						النشرة الإخبارية
 					</h4>
 
 					<form>
@@ -91,7 +91,7 @@
 
 						<div class="p-t-18">
 							<a href="contact.php" class="flex-c-m stext-101 cl0 size-103 bg1 bor1 hov-btn2 p-lr-15 trans-04">
-								Subscribe
+								اشتراك
 							</a>
 						</div>
 					</form>
@@ -123,7 +123,7 @@
 
 				<p class="stext-107 cl6 txt-center">
 					<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This Project is made by <b>Pratik Ginoya</b> using PHP, for learning purpose only...
+حقوق النشر &copy;<script>document.write(new Date().getFullYear());</script> جميع الحقوق محفوظة | تم تنفيذ هذا المشروع بواسطة <b>Pratik Ginoya</b> باستخدام PHP، لغرض التعلم فقط...
 <!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
 
 				</p>
