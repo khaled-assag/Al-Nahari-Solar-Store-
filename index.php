@@ -44,7 +44,7 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 								
 							<div class="layer-slick1 animated visible-false" data-appear="zoomIn" data-delay="1600">
 								<a href="product.php" class="flex-c-m stext-101 cl0 size-101 bg1 bor1 hov-btn1 p-lr-15 trans-04">
-									Shop Now
+									تسوق الآن
 								</a>
 							</div>
 						</div>
@@ -70,17 +70,17 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 						<a href="women-product.php" class="block1-txt ab-t-l s-full flex-col-l-sb p-lr-38 p-tb-34 trans-03 respon3">
 							<div class="block1-txt-child1 flex-col-l">
 								<span class="block1-name ltext-102 trans-04 p-b-8">
-									Women
+									نساء
 								</span>
 
 								<span class="block1-info stext-102 trans-04">
-									Spring 2018
+									ربيع 2018
 								</span>
 							</div>
 
 							<div class="block1-txt-child2 p-b-4 trans-05">
 								<div class="block1-link stext-101 cl0 trans-09">
-									Shop Now
+									تسوق الآن
 								</div>
 							</div>
 						</a>
@@ -95,17 +95,17 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 						<a href="men-product.php" class="block1-txt ab-t-l s-full flex-col-l-sb p-lr-38 p-tb-34 trans-03 respon3">
 							<div class="block1-txt-child1 flex-col-l">
 								<span class="block1-name ltext-102 trans-04 p-b-8">
-									Men
+									رجال
 								</span>
 
 								<span class="block1-info stext-102 trans-04">
-									Spring 2018
+									ربيع 2018
 								</span>
 							</div>
 
 							<div class="block1-txt-child2 p-b-4 trans-05">
 								<div class="block1-link stext-101 cl0 trans-09">
-									Shop Now
+									تسوق الآن
 								</div>
 							</div>
 						</a>
@@ -120,17 +120,17 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 						<a href="accessories-product.php" class="block1-txt ab-t-l s-full flex-col-l-sb p-lr-38 p-tb-34 trans-03 respon3">
 							<div class="block1-txt-child1 flex-col-l">
 								<span class="block1-name ltext-102 trans-04 p-b-8">
-									Accessories
+									إكسسوارات
 								</span>
 
 								<span class="block1-info stext-102 trans-04">
-									New Trend
+									اتجاه جديد
 								</span>
 							</div>
 
 							<div class="block1-txt-child2 p-b-4 trans-05">
 								<div class="block1-link stext-101 cl0 trans-09">
-									Shop Now
+									تسوق الآن
 								</div>
 							</div>
 						</a>
@@ -146,7 +146,7 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 		<div class="container">
 			<div class="p-b-32">
 				<h3 class="ltext-105 cl5 txt-center respon1">
-					Store Overview
+					نظرة عامة على المتجر
 				</h3>
 			</div>
 
@@ -155,19 +155,19 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 				<!-- Nav tabs -->
 				<ul class="nav nav-tabs" role="tablist">
 					<li class="nav-item p-b-10">
-						<a class="nav-link active" data-toggle="tab" href="#Best-seller" role="tab">Best Seller</a>
+						<a class="nav-link active" data-toggle="tab" href="#Best-seller" role="tab">الأكثر مبيعاً</a>
 					</li>
 
 					<li class="nav-item p-b-10">
-						<a class="nav-link" data-toggle="tab" href="#Featured" role="tab">Featured</a>
+						<a class="nav-link" data-toggle="tab" href="#Featured" role="tab">مميز</a>
 					</li>
 
 					<li class="nav-item p-b-10">
-						<a class="nav-link" data-toggle="tab" href="#Sale" role="tab">Sale</a>
+						<a class="nav-link" data-toggle="tab" href="#Sale" role="tab">تخفيضات</a>
 					</li>
 
 					<li class="nav-item p-b-10">
-						<a class="nav-link" data-toggle="tab" href="#Top-rate" role="tab">Top Rate</a>
+						<a class="nav-link" data-toggle="tab" href="#Top-rate" role="tab">الأعلى تقييماً</a>
 					</li>
 				</ul>
 
@@ -200,7 +200,7 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 												</a>
 
 												<span class="stext-105 cl3">
-													Rs.<?php echo $row['price']; ?>
+													<?php echo $row['price']; ?> ر.س
 												</span>
 											</div>
 
@@ -357,7 +357,7 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 		<!-- Load more -->
 			<div class="flex-c-m flex-w w-full p-t-45">
 				<a href="product.php" class="flex-c-m stext-101 cl5 size-103 bg2 bor1 hov-btn1 p-lr-15 trans-04">
-					Load All Products
+					تحميل جميع المنتجات
 				</a>
 			</div>
 	</section>
@@ -367,7 +367,7 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 		<div class="container">
 			<div class="p-b-66">
 				<h3 class="ltext-105 cl5 txt-center respon1">
-					Our Blogs
+					مدوناتنا
 				</h3>
 			</div>
 
@@ -385,17 +385,17 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 							<div class="stext-107 flex-w p-b-14">
 								<span class="m-r-3">
 									<span class="cl4">
-										By
+										بواسطة
 									</span>
 
 									<span class="cl5">
-										Admin
+										المدير
 									</span>
 								</span>
 
 								<span>
 									<span class="cl4">
-										on
+										في
 									</span>
 
 									<span class="cl5">
@@ -430,7 +430,7 @@ $data_blog = mysqli_query($conn,$sql_select_blog);
 		<!-- Load more -->
 			<div class="flex-c-m flex-w w-full p-t-45">
 				<a href="blog.php" class="flex-c-m stext-101 cl5 size-103 bg2 bor1 hov-btn1 p-lr-15 trans-04">
-					Load More Blogs
+					تحميل المزيد من المدونات
 				</a>
 			</div>
 	</section>

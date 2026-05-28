@@ -33,11 +33,11 @@ $diff = $old_datetime->diff(new DateTime($current_time));
 
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AdminLTE 3 | Dashboard</title>
+  <title>لوحة التحكم | الرئيسية</title>
 
   <!-- Google Font: Source Sans Pro -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
@@ -101,6 +101,8 @@ $diff = $old_datetime->diff(new DateTime($current_time));
 
   <!-- flag-icon-css -->
   <link rel="stylesheet" href="plugins/flag-icon-css/css/flag-icon.min.css">
+
+  <link rel="stylesheet" href="../assets/css/rtl-style.css">
 
   <style>
     .color-palette {
@@ -177,10 +179,10 @@ $diff = $old_datetime->diff(new DateTime($current_time));
         <a class="nav-link" data-widget="pushmenu" href="#" role="button"><i class="fas fa-bars"></i></a>
       </li>
       <li class="nav-item d-none d-sm-inline-block">
-        <a href="dashboard.php" class="nav-link">Home</a>
+        <a href="dashboard.php" class="nav-link">الرئيسية</a>
       </li>
       <li class="nav-item d-none d-sm-inline-block">
-        <a href="view-contacts.php" class="nav-link">Contacted Us</a>
+        <a href="view-contacts.php" class="nav-link">اتصل بنا</a>
       </li>
     </ul>
 
@@ -194,7 +196,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
         <div class="navbar-search-block">
           <form class="form-inline">
             <div class="input-group input-group-sm">
-              <input class="form-control form-control-navbar" type="search" placeholder="Search" aria-label="Search">
+              <input class="form-control form-control-navbar" type="search" placeholder="بحث" aria-label="Search">
               <div class="input-group-append">
                 <button class="btn btn-navbar" type="submit">
                   <i class="fas fa-search"></i>
@@ -277,20 +279,20 @@ $diff = $old_datetime->diff(new DateTime($current_time));
         </a>
         <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
           <span class="dropdown-item dropdown-header"> 
-            <?php if($notification>0) { echo $notification." Notification"; } ?>
+            <?php if($notification>0) { echo $notification." إشعارات"; } ?>
           </span>
           <?php if($notification>0){ ?>
           <div class="dropdown-divider"></div>
           <a href="contacted-us.php" class="dropdown-item">
             <i class="fas fa-envelope mr-2"></i> 
             <?php echo @$notification; ?>
-             new messages
+             رسائل جديدة
             <span class="float-right text-muted text-sm">
               <?php 
 
-              if($diff->days != 0){echo $diff->days.' days : &nbsp;';}
-              if($diff->h != 0){echo $diff->h.' hours : &nbsp;';}
-              echo $diff->i.' min';
+              if($diff->days != 0){echo $diff->days.' يوم : &nbsp;';}
+              if($diff->h != 0){echo $diff->h.' ساعة : &nbsp;';}
+              echo $diff->i.' دقيقة';
 
                ?></span>
           </a>
@@ -316,7 +318,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
     <!-- Brand Logo -->
     <a href="index3.php" class="brand-link">
       <img src="dist/img/AdminLTELogo.png" alt="AdminLTE Logo" class="brand-image img-circle elevation-3" style="opacity: .8">
-      <span class="brand-text font-weight-light">AdminLTE 3</span>
+      <span class="brand-text font-weight-light">أدمن LTE 3</span>
     </a>
 
     <!-- Sidebar -->
@@ -327,14 +329,14 @@ $diff = $old_datetime->diff(new DateTime($current_time));
           <img src="../images/01.jpg" class="img-circle elevation-2" alt="User Image">
         </div>
         <div class="info">
-          <a href="#" class="d-block">Pratikkumar Ginoya</a>
+          <a href="#" class="d-block">براتيك جينويا</a>
         </div>
       </div>
 
       <!-- SidebarSearch Form -->
       <div class="form-inline">
         <div class="input-group" data-widget="sidebar-search">
-          <input class="form-control form-control-sidebar" type="search" placeholder="Search" aria-label="Search">
+          <input class="form-control form-control-sidebar" type="search" placeholder="بحث" aria-label="Search">
           <div class="input-group-append">
             <button class="btn btn-sidebar">
               <i class="fas fa-search fa-fw"></i>
@@ -352,7 +354,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
             <a href="dashboard.php" class="nav-link <?php if($url=="/ecommerce_website/admin/dashboard.php") { echo "active"; } ?>">
               <i class="nav-icon fas fa-tachometer-alt"></i>
               <p>
-                Dashboard
+                لوحة التحكم
                 <!-- <i class="right fas fa-angle-left"></i> -->
               </p>
             </a>
@@ -374,7 +376,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
             <a href="#" class="nav-link <?php if($url=="/ecommerce_website/admin/add-slider.php" || $url=="/ecommerce_website/admin/view-slider.php") { echo "active"; } ?>">
               <i class="nav-icon fas fa-tachometer-alt"></i>
               <p>
-                Slider
+                السلايدر
                 <i class="right fas fa-angle-left"></i>
               </p>
             </a>
@@ -382,7 +384,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
               <li class="nav-item">
                 <a href="add-slider.php" class="nav-link <?php if($url=="/ecommerce_website/admin/add-slider.php") { echo "active"; } ?>">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>Add Slider</p>
+                  <p>إضافة سلايدر</p>
                 </a>
               </li>
             </ul>
@@ -390,7 +392,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
               <li class="nav-item">
                 <a href="view-slider.php" class="nav-link <?php if($url=="/ecommerce_website/admin/view-slider.php") { echo "active"; } ?>">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>View/Manage Slider</p>
+                  <p>عرض/إدارة السلايدر</p>
                 </a>
               </li>
             </ul>
@@ -403,7 +405,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
             <a href="#" class="nav-link <?php if($url=="/ecommerce_website/admin/add-product.php" || $url=="/ecommerce_website/admin/view-product.php") { echo "active"; } ?>">
               <i class="nav-icon fas fa-tachometer-alt"></i>
               <p>
-                Products
+                المنتجات
                 <i class="right fas fa-angle-left"></i>
               </p>
             </a>
@@ -411,7 +413,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
               <li class="nav-item">
                 <a href="add-product.php" class="nav-link <?php if($url=="/ecommerce_website/admin/add-product.php") { echo "active"; } ?>">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>Add Product</p>
+                  <p>إضافة منتج</p>
                 </a>
               </li>
             </ul>
@@ -419,7 +421,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
               <li class="nav-item">
                 <a href="view-product.php" class="nav-link <?php if($url=="/ecommerce_website/admin/view-product.php") { echo "active"; } ?>">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>View/Manage Product</p>
+                  <p>عرض/إدارة المنتجات</p>
                 </a>
               </li>
             </ul>
@@ -433,7 +435,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
             <a href="#" class="nav-link <?php if($url=="/ecommerce_website/admin/add-blog.php" || $url=="/ecommerce_website/admin/view-blog.php") { echo "active"; } ?>">
               <i class="nav-icon fas fa-tachometer-alt"></i>
               <p>
-                Blog
+                المدونة
                 <i class="right fas fa-angle-left"></i>
               </p>
             </a>
@@ -441,7 +443,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
               <li class="nav-item">
                 <a href="add-blog.php" class="nav-link <?php if($url=="/ecommerce_website/admin/add-blog.php") { echo "active"; } ?>">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>Add Blog</p>
+                  <p>إضافة تدوينة</p>
                 </a>
               </li>
             </ul>
@@ -449,7 +451,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
               <li class="nav-item">
                 <a href="view-blog.php" class="nav-link <?php if($url=="/ecommerce_website/admin/view-blog.php") { echo "active"; } ?>">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>View/Manage Blog</p>
+                  <p>عرض/إدارة المدونة</p>
                 </a>
               </li>
             </ul>
@@ -463,7 +465,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
             <a href="#" class="nav-link <?php if($url=="/ecommerce_website/admin/manage-about.php") { echo "active"; } ?>">
               <i class="nav-icon fas fa-tachometer-alt"></i>
               <p>
-                About
+                من نحن
                 <i class="right fas fa-angle-left"></i>
               </p>
             </a>
@@ -471,7 +473,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
               <li class="nav-item">
                 <a href="manage-about.php" class="nav-link <?php if($url=="/ecommerce_website/admin/manage-about.php") { echo "active"; } ?>">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>Manage About-Us</p>
+                  <p>إدارة من نحن</p>
                 </a>
               </li>
             </ul>
@@ -484,7 +486,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
             <a href="#" class="nav-link <?php if($url=="/ecommerce_website/admin/contacted-us.php") { echo "active"; } ?>">
               <i class="nav-icon fas fa-tachometer-alt"></i>
               <p>
-                Data of Contacted-Us
+                بيانات اتصل بنا
                 <i class="right fas fa-angle-left"></i>
               </p>
             </a>
@@ -493,7 +495,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
               <li class="nav-item">
                 <a href="contacted-us.php" class="nav-link <?php if($url=="/ecommerce_website/admin/contacted-us.php") { echo "active"; } ?>">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>View Contacted-Us Data</p>
+                  <p>عرض بيانات اتصل بنا</p>
                 </a>
               </li>
             </ul>
@@ -506,7 +508,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
             <a href="#" class="nav-link <?php if($url=="/ecommerce_website/admin/view-received-order.php" || $url=="/ecommerce_website/admin/view-all-orders.php") { echo "active"; } ?>">
               <i class="nav-icon fas fa-tachometer-alt"></i>
               <p>
-                Orders
+                الطلبات
                 <i class="right fas fa-angle-left"></i>
               </p>
             </a>
@@ -515,7 +517,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
               <li class="nav-item">
                 <a href="view-received-order.php" class="nav-link <?php if($url=="/ecommerce_website/admin/view-received-order.php") { echo "active"; } ?>">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>New Received Orders</p>
+                  <p>الطلبات المستلمة الجديدة</p>
                 </a>
               </li>
             </ul>
@@ -523,7 +525,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
               <li class="nav-item">
                 <a href="view-all-orders.php" class="nav-link <?php if($url=="/ecommerce_website/admin/view-all-orders.php") { echo "active"; } ?>">
                   <i class="far fa-circle nav-icon"></i>
-                  <p>View Past Orders Data</p>
+                  <p>عرض بيانات الطلبات السابقة</p>
                 </a>
               </li>
             </ul>
@@ -543,7 +545,7 @@ $diff = $old_datetime->diff(new DateTime($current_time));
             <a href="log-out.php" class="nav-link">
               <i class="nav-icon fas fa-tachometer-alt"></i>
               <p>
-                Log-out
+                تسجيل الخروج
                 <!-- <i class="right fas fa-angle-left"></i> -->
               </p>
             </a>
