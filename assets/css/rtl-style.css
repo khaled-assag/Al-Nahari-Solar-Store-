@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900;1000&display=swap');
+
+* {
+    font-family: 'Cairo', sans-serif !important;
+}
+
+body {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Common RTL adjustments */
+.ml-auto, .mx-auto {
+    margin-left: unset !important;
+    margin-right: auto !important;
+}
+
+.mr-auto {
+    margin-right: unset !important;
+    margin-left: auto !important;
+}
+
+.text-right {
+    text-align: left !important;
+}
+
+.text-left {
+    text-align: right !important;
+}
+
+.float-right {
+    float: left !important;
+}
+
+.float-left {
+    float: right !important;
+}
+
+/* Navbar reversals */
+.main-menu, .main-menu-m {
+    padding-right: 0 !important;
+}
+
+.main-menu li, .main-menu-m li {
+    text-align: right !important;
+}
+
+.limiter-menu-desktop {
+    flex-direction: row-reverse !important;
+}
+
+.wrap-icon-header {
+    margin-right: auto !important;
+    margin-left: unset !important;
+}
+
+/* Sidebar reversals */
+.main-sidebar {
+    right: 0 !important;
+    left: auto !important;
+}
+
+.content-wrapper, .main-footer, .main-header {
+    margin-right: 250px !important;
+    margin-left: 0 !important;
+}
+
+@media (max-width: 991.98px) {
+    .content-wrapper, .main-footer, .main-header {
+        margin-right: 0 !important;
+    }
+}
+
+/* Breadcrumb */
+.breadcrumb-item + .breadcrumb-item::before {
+    float: right !important;
+    padding-left: .5rem !important;
+    padding-right: 0 !important;
+}
+
+/* Data tables */
+th {
+    text-align: right !important;
+}
+
+.ml-auto {
+    margin-left: unset !important;
+    margin-right: auto !important;
+}

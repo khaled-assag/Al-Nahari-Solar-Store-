@@ -31,12 +31,12 @@ $data = mysqli_query($conn,$sql_select);
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>View / Manage Data of Sliders</h1>
+            <h1>عرض / إدارة بيانات الطلبات</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">DataTables</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">جداول البيانات</li>
             </ol>
           </div>
         </div>
@@ -50,21 +50,21 @@ $data = mysqli_query($conn,$sql_select);
           <div class="col-12">
             <div class="card">
               <div class="card-header">
-                <h3 class="card-title">View/Manage data of Products</h3>
+                <h3 class="card-title">عرض/إدارة بيانات الطلبات</h3>
               </div>
               <!-- /.card-header -->
               <div class="card-body">
                 <table id="example2" class="table table-bordered table-hover display_order_admin_page_change">
                   <thead>
                   <tr>
-                    <th>Product ID</th>
-                    <th>Order Date/Time</th>
-                    <th>Name of Product</th>
-                    <th>Number of Items</th>
-                    <th>Image 1 (Main)</th>
-                    <th>Delivery Address</th>
-                    <th>City & Pincode</th>
-                    <th>View More</th>
+                    <th>معرف المنتج</th>
+                    <th>تاريخ/وقت الطلب</th>
+                    <th>اسم المنتج</th>
+                    <th>عدد العناصر</th>
+                    <th>الصورة 1 (الرئيسية)</th>
+                    <th>عنوان التوصيل</th>
+                    <th>المدينة والرمز البريدي</th>
+                    <th>عرض المزيد</th>
                   </tr>
                   </thead>
                   
@@ -80,7 +80,7 @@ $data = mysqli_query($conn,$sql_select);
                     </td>
                     <td><?php echo $row['address']; ?></td>
                     <td><?php echo $row['city']; ?>, <?php echo $row['pincode']; ?></td>                    
-                    <td><a href="view-more-product-order.php?v_id=<?php echo $row['id']; ?>">View More</a></td>
+                    <td><a href="view-more-product-order.php?v_id=<?php echo $row['id']; ?>">عرض المزيد</a></td>
                   </tr>
 
                   <?php } ?>
