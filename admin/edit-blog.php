@@ -71,12 +71,12 @@ if (isset($_POST['edited_blog']))
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>Add New Blog</h1>
+            <h1>تعديل المدونة</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">General Form</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">نموذج عام</li>
             </ol>
           </div>
         </div>
@@ -92,7 +92,7 @@ if (isset($_POST['edited_blog']))
             <!-- general form elements -->
             <div class="card card-primary">
               <div class="card-header">
-                <h3 class="card-title">Add New Blog</h3>
+                <h3 class="card-title">تعديل المدونة</h3>
               </div>
               <!-- /.card-header -->
               <!-- form start -->
@@ -100,19 +100,19 @@ if (isset($_POST['edited_blog']))
             
                 <div class="card-body">
                   <div class="form-group">
-                    <label for="exampleInputEmail1">Title of New Blog</label>
-                    <input type="text" class="form-control" id="exampleInputEmail1" placeholder="Enter Title of New Blog" name="title" maxlength="70" required value="<?php echo $row['title']; ?>">
+                    <label for="exampleInputEmail1">عنوان المدونة</label>
+                    <input type="text" class="form-control" id="exampleInputEmail1" placeholder="أدخل عنوان المدونة" name="title" maxlength="70" required value="<?php echo $row['title']; ?>">
                   </div>
                   <div class="form-group">
-                    <label for="exampleInputPassword1">Short Details of New Blog</label>
-                    <textarea type="text" class="form-control" id="exampleInputPassword1" placeholder="Enter Short Details of New Blog" name="s_details" maxlength="250" required><?php echo $row['short_detail']; ?></textarea>
+                    <label for="exampleInputPassword1">تفاصيل قصيرة للمدونة</label>
+                    <textarea type="text" class="form-control" id="exampleInputPassword1" placeholder="أدخل تفاصيل قصيرة" name="s_details" maxlength="250" required><?php echo $row['short_detail']; ?></textarea>
                   </div>
                    <div class="form-group">
-                    <label for="exampleInputPassword1">Full Details of New Blog</label>
-                    <textarea rows="10" type="text" class="form-control" id="exampleInputPassword1" placeholder="Enter Full Details of New Blog" name="f_details" maxlength="1500" required><?php echo $row['full_detail']; ?></textarea>
+                    <label for="exampleInputPassword1">التفاصيل الكاملة للمدونة</label>
+                    <textarea rows="10" type="text" class="form-control" id="exampleInputPassword1" placeholder="أدخل التفاصيل الكاملة" name="f_details" maxlength="1500" required><?php echo $row['full_detail']; ?></textarea>
                   </div>
                   <div class="form-group">
-                    <label for="exampleInputFile">Tag of Product (As per the offer)</label>
+                    <label for="exampleInputFile">وسم المنتج (حسب العرض)</label>
                       <div>
                         <input type="checkbox" name="tag[]" value="Best-seller"
                         <?php 
@@ -121,7 +121,7 @@ if (isset($_POST['edited_blog']))
                             if($tag[$i]=="Best-seller")
                               {echo "checked";}
                           } 
-                        ?>> Best-seller <br>
+                        ?>> الأكثر مبيعاً <br>
                         <input type="checkbox" name="tag[]" value="Fashion" 
                         <?php 
                         for($i=0; $i<$tag_length; $i++)
@@ -129,7 +129,7 @@ if (isset($_POST['edited_blog']))
                             if($tag[$i]=="Fashion")
                               {echo "checked";}
                           } 
-                        ?>> Fashion <br>
+                        ?>> موضة <br>
                         <input type="checkbox" name="tag[]" value="Streetstyle" 
                         <?php 
                         for($i=0; $i<$tag_length; $i++)
@@ -137,7 +137,7 @@ if (isset($_POST['edited_blog']))
                             if($tag[$i]=="Streetstyle")
                               {echo "checked";}
                           } 
-                        ?>> Streetstyle <br>
+                        ?>> ستريت ستايل <br>
                         <input type="checkbox" name="tag[]" value="Craft" 
                         <?php 
                         for($i=0; $i<$tag_length; $i++)
@@ -145,7 +145,7 @@ if (isset($_POST['edited_blog']))
                             if($tag[$i]=="Craft")
                               {echo "checked";}
                           } 
-                        ?>> Craft <br>
+                        ?>> حرفة <br>
                         <input type="checkbox" name="tag[]" value="Lifestyle" 
                         <?php 
                         for($i=0; $i<$tag_length; $i++)
@@ -153,7 +153,7 @@ if (isset($_POST['edited_blog']))
                             if($tag[$i]=="Lifestyle")
                               {echo "checked";}
                           } 
-                        ?>> Lifestyle <br>
+                        ?>> لايف ستايل <br>
                         <input type="checkbox" name="tag[]" value="Featured" 
                         <?php 
                         for($i=0; $i<$tag_length; $i++)
@@ -161,7 +161,7 @@ if (isset($_POST['edited_blog']))
                             if($tag[$i]=="Featured")
                               {echo "checked";}
                           } 
-                        ?>> Featured <br>
+                        ?>> مميز <br>
                         <input type="checkbox" name="tag[]" value="Sale" 
                         <?php 
                         for($i=0; $i<$tag_length; $i++)
@@ -169,7 +169,7 @@ if (isset($_POST['edited_blog']))
                             if($tag[$i]=="Sale")
                               {echo "checked";}
                           } 
-                        ?>> Sale <br>
+                        ?>> تخفيضات <br>
                         <input type="checkbox" name="tag[]" value="Top-rate" 
                         <?php 
                         for($i=0; $i<$tag_length; $i++)
@@ -177,19 +177,19 @@ if (isset($_POST['edited_blog']))
                             if($tag[$i]=="Top-rate")
                               {echo "checked";}
                           } 
-                        ?>> Top-rate <br>
+                        ?>> الأعلى تقييماً <br>
                      </div>
                   </div>
                   <div class="form-group">
-                    <label for="exampleInputFile">Add Image of New Blog</label>
+                    <label for="exampleInputFile">تعديل صورة المدونة</label>
                     <div class="input-group">
                       <div class="custom-file">
                         <input type="file" class="custom-file-input" id="exampleInputFile" name="image">
-                        <label class="custom-file-label" for="exampleInputFile">Choose image</label>
+                        <label class="custom-file-label" for="exampleInputFile">اختر الصورة</label>
                       </div>
                     </div> 
                   </div>
-                   <label for="exampleInputFile">Current Image-3 of Product</label>
+                   <label for="exampleInputFile">الصورة الحالية للمدونة</label>
                   <div style="width: 200px; height: 200px;">
                       <img src="image/<?php echo $row['image']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;">
                   </div>
@@ -202,7 +202,7 @@ if (isset($_POST['edited_blog']))
                 <!-- /.card-body -->
            
                 <div class="card-footer">
-                  <button type="submit" class="btn btn-primary" name="edited_blog">Submit</button>
+                  <button type="submit" class="btn btn-primary" name="edited_blog">إرسال</button>
                 </div>
               </form>
             </div>

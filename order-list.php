@@ -60,9 +60,9 @@ else
  ?>
 
 <!-- breadcrumb -->
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-	<title>Home</title>
+	<title>الرئيسية</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <!--===============================================================================================-->	
@@ -94,6 +94,7 @@ else
 <!--===============================================================================================-->
 	<link rel="stylesheet" type="text/css" href="css/util.css">
 	<link rel="stylesheet" type="text/css" href="css/main_css.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/rtl-style.css">
 <!--===============================================================================================-->
 
 </head>
@@ -106,45 +107,45 @@ else
 			<div class="top-bar">
 				<div class="content-topbar flex-sb-m h-full container">
 					<div class="left-top-bar">
-						Free shipping for standard order over $100
+						شحن مجاني للطلبات القياسية التي تزيد عن 100 دولار
 					</div>
 
 					<div class="right-top-bar flex-w h-full">
 						<a href="#" class="flex-c-m trans-04 p-lr-25">
-							Help & FAQs
+							المساعدة والأسئلة الشائعة
 						</a>
 
 						<a href="#" class="flex-c-m trans-04 p-lr-25">
-							EN
+							عربي
 						</a>
 
 						<a href="#" class="flex-c-m trans-04 p-lr-25">
-							INR
+							ر.س
 						</a>
 
 						<?php if (isset($_SESSION['login']))
 						{ ?>
 							<div class="profile-main-menu">
-							<a href="#" class="flex-c-m trans-04 p-lr-25" style="border-left: 0">My Account</a>
+							<a href="#" class="flex-c-m trans-04 p-lr-25" style="border-left: 0">حسابي</a>
 								<ul class="profile-sub-menu">
 									<li><h5><?php echo $row_login['name']; ?></h5></li>
-									<li><a href="my_profile.php">My Profile</a></li>
-									<li><a href="order-list.php">Order List</a></li>
-									<li><a href="shoping-cart.php">My Cart</a></li>
-									<li><a href="logouts.php">Logout</a></li>
+									<li><a href="my_profile.php">ملفي الشخصي</a></li>
+									<li><a href="order-list.php">قائمة الطلبات</a></li>
+									<li><a href="shoping-cart.php">عربتي</a></li>
+									<li><a href="logouts.php">تسجيل الخروج</a></li>
 								</ul>
 							</div>
 						<?php }
 						else{ ?>
 							<a href="login_home.php" class="flex-c-m trans-04 p-lr-25">
-								Login / Sign-in
+								تسجيل الدخول
 							</a>
 						<?php } ?>
 
 						<?php if (isset($_SESSION['login']))
 						{ ?>
 							<a style="color: #b2b2b2;" class="flex-c-m trans-04 p-lr-25">
-								Hello...<?php echo $row_login['name']; ?>!
+								مرحباً...<?php echo $row_login['name']; ?>!
 							</a>
 						<?php } ?>
 					</div>
@@ -252,43 +253,43 @@ else
 			<ul class="topbar-mobile">
 				<li>
 					<div class="left-top-bar">
-						Free shipping for standard order over $100
+						شحن مجاني للطلبات القياسية التي تزيد عن 100 دولار
 					</div>
 				</li>
 
 				<li>
 					<div class="right-top-bar flex-w">
 						<a href="#" class="flex-c-m p-lr-13 trans-04">
-							Help & FAQs
+							المساعدة والأسئلة الشائعة
 						</a>
 
 						<a href="#" class="flex-c-m p-lr-13 trans-04">
-							INR
+							ر.س
 						</a>
 
 						<?php if (isset($_SESSION['login']))
 						{ ?>
 							<div class="profile-main-menu-m">
-							<a href="#" class="flex-c-m trans-04 p-lr-25" style="border-left: 0">My Account</a>
+							<a href="#" class="flex-c-m trans-04 p-lr-25" style="border-left: 0">حسابي</a>
 								<ul class="profile-sub-menu-m">
 									<li><h5><?php echo $row_login['name']; ?></h5></li>
-									<li><a href="index.php" class="right-top-bar-2">My Profile</a></li>
-									<li><a href="index.php">Order List</a></li>
-									<li><a href="shoping-cart.php">My Cart</a></li>
-									<li><a href="logout.php">Logout</a></li>
+									<li><a href="index.php" class="right-top-bar-2">ملفي الشخصي</a></li>
+									<li><a href="index.php">قائمة الطلبات</a></li>
+									<li><a href="shoping-cart.php">عربتي</a></li>
+									<li><a href="logout.php">تسجيل الخروج</a></li>
 								</ul>
 							</div>
 						<?php }
 						else{ ?>
 							<a href="login_home.php" class="flex-c-m trans-04 p-lr-25">
-								Login / Sign-in
+								تسجيل الدخول
 							</a>
 						<?php } ?>
 
 						<?php if (isset($_SESSION['login']))
 						{ ?>
 							<a style="color: #b2b2b2;" class="flex-c-m trans-04 p-lr-15">
-								Hello... <?php echo $row_login['name']; ?>!
+								مرحباً... <?php echo $row_login['name']; ?>!
 							</a>
 						<?php } ?>
 					</div>
@@ -350,23 +351,23 @@ else
 	<div class="container">
 		<div class="bread-crumb flex-w p-l-25 p-r-15 p-t-15 p-lr-0-lg">
 			<a href="index.php" class="stext-109 cl8 hov-cl1 trans-04">
-				Home
-				<i class="fa fa-angle-right m-l-9 m-r-10" aria-hidden="true"></i>
+				الرئيسية
+				<i class="fa fa-angle-left m-l-9 m-r-10" aria-hidden="true"></i>
 			</a>
 
 			<a href="shoping-cart.php" class="stext-109 cl8 hov-cl1 trans-04">
-				Shoping Cart
-				<i class="fa fa-angle-right m-l-9 m-r-10" aria-hidden="true"></i>
+				عربة التسوق
+				<i class="fa fa-angle-left m-l-9 m-r-10" aria-hidden="true"></i>
 			</a>
 
 			<span class="stext-109 cl4">
-				Your Order-list
+				قائمة طلباتك
 			</span>
 		</div>
 	</div>
 
 	<div class="order_placed">
-		<h1>Your Orders are Below</h1>
+		<h1>طلباتك أدناه</h1>
 	</div>
 
 	<!-- Shoping Cart -->
@@ -379,12 +380,12 @@ else
 						<div class="wrap-table-shopping-cart">
 							<table class="table-shopping-cart" align="center">
 								<tr class="table_head">
-									<th class="column-1">Product</th>
+									<th class="column-1">المنتج</th>
 									<th class="column-2"></th>
-									<th class="column-3">Price</th>
-									<th class="column-4">Quantity</th>
-									<th class="column-5">Total</th>
-									<th class="column-5 text-center">Delivery Status</th>
+									<th class="column-3">السعر</th>
+									<th class="column-4">الكمية</th>
+									<th class="column-5">الإجمالي</th>
+									<th class="column-5 text-center">حالة التوصيل</th>
 									<th class="column-5"></th>
 								</tr>
 
@@ -400,11 +401,11 @@ else
 									<td class="column-2">
 										<div class="p-b-10"><?php echo $row['name']; ?></div>
 										<ul>
-											<li><b>Size : </b><?php echo $row['size']; ?></li>
-											<li><b>Color : </b><?php echo $row['color']; ?></li>
+											<li><b>المقاس : </b><?php echo $row['size']; ?></li>
+											<li><b>اللون : </b><?php echo $row['color']; ?></li>
 										</ul>	
 									</td>
-									<td class="column-3">Rs.<?php echo $row['price']; ?></td>
+									<td class="column-3"><?php echo $row['price']; ?> ر.س</td>
 									<td class="column-4" align="center">
 										<span class="num_pro"><?php echo $row['num_product']; ?></span>
 									</td>
@@ -414,16 +415,24 @@ else
 											$total_pro = $row['num_product'];
 											$price = $row['price'];
 
-											echo 'Rs.'.$total_pro*$price;
+											echo ($total_pro*$price).' ر.س';
 										 ?>
 									</td>
 									<td class="column-5 text-center">
-										<?php echo $row['status']; ?>
+										<?php
+										$status_map = [
+											'Pending' => 'قيد الانتظار',
+											'Delivered' => 'تم التوصيل',
+											'Cancelled-By-Supplier' => 'ملغى من قبل المورد',
+											'Cancelled-By-Client' => 'ملغى من قبلك'
+										];
+										echo isset($status_map[$row['status']]) ? $status_map[$row['status']] : $row['status'];
+										?>
 									</td>
 
 									<?php if($row['status']=="Pending") { ?>
 									<td class="column-5 text-center">
-										<a href="cancel-order.php?c_id=<?php echo $row['id']; ?>" class="flex-c-m stext-104 cl0 size-107 bg3 bor14 hov-btn3 p-lr-15 m-t-10 m-b-10 trans-04 pointer order_delete" attr_id=<?php echo $row['id']; ?>>Calncel Order</a>
+										<a href="cancel-order.php?c_id=<?php echo $row['id']; ?>" class="flex-c-m stext-104 cl0 size-107 bg3 bor14 hov-btn3 p-lr-15 m-t-10 m-b-10 trans-04 pointer order_delete" attr_id=<?php echo $row['id']; ?>>إلغاء الطلب</a>
 									</td>
 									<?php } ?>
 								</tr>

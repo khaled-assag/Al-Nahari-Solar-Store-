@@ -82,7 +82,7 @@ if (isset($_GET['search_mans_product']))
 								</a>
 
 								<span class="stext-105 cl3">
-									Rs.<?php echo $row['price']; ?>
+									<?php echo $row['price']; ?> ر.س
 								</span>
 							</div>
 

@@ -68,7 +68,7 @@ if (isset($_GET['search_mans_product']))
 			<div class="flex-w flex-sb-m p-b-52">
 				<div class="flex-w flex-l-m filter-tope-group m-tb-10">
 					<span class="stext-106" data-filter=".Men">
-						Men-Products
+						منتجات رجالية
 					</span>
 				</div>
 
@@ -76,7 +76,7 @@ if (isset($_GET['search_mans_product']))
 					<div class="flex-c-m stext-106 cl6 size-105 bor4 pointer hov-btn3 trans-04 m-tb-4 js-show-search">
 						<i class="icon-search cl2 m-r-6 fs-15 trans-04 zmdi zmdi-search"></i>
 						<i class="icon-close-search cl2 m-r-6 fs-15 trans-04 zmdi zmdi-close dis-none"></i>
-						Search
+						بحث
 					</div>
 				</div>
 				
@@ -87,7 +87,7 @@ if (isset($_GET['search_mans_product']))
 							<i class="zmdi zmdi-search"></i>
 						</button>
 					<form method="get">
-						<input class="mtext-107 cl2 size-114 plh2 p-r-15" type="text" name="search_mans_product" placeholder="Search Mens-wear">
+						<input class="mtext-107 cl2 size-114 plh2 p-r-15" type="text" name="search_mans_product" placeholder="بحث في المنتجات الرجالية">
 					</form>
 					</div>	
 				</div>
@@ -119,7 +119,7 @@ if (isset($_GET['search_mans_product']))
 								</a>
 
 								<span class="stext-105 cl3">
-									Rs.<?php echo $row['price']; ?>
+									<?php echo $row['price']; ?> ر.س
 								</span>
 							</div>
 
@@ -144,13 +144,13 @@ if (isset($_GET['search_mans_product']))
 						<?php if (isset($_GET['search_mans_product'])) {
 							if ($page_no>1) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 search_man_product_page_change" attr_id=<?php echo $previous; ?> style="font-size: 13px;" >
-									Pre
+									السابق
 								</a>
 						<?php } }
 						else {
 							if ($page_no>1) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 men_product_page_change" attr_id=<?php echo $previous; ?> style="font-size: 13px;" >
-									Pre
+									السابق
 								</a>
 							<?php }
 						} ?>
@@ -211,13 +211,13 @@ if (isset($_GET['search_mans_product']))
 						<?php if (isset($_GET['search_mans_product'])) {
 							if($page_no<$page_count_s) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 search_man_product_page_change" attr_id=<?php echo $next; ?> style="font-size: 12.5px;">
-									Next
+									التالي
 								</a>
 						<?php } }
 						else {
 							if($page_no<$page_count) { ?>
 								<a href="javascript:void(0)" class="flex-c-m how-pagination1 trans-04 m-all-7 men_product_page_change" attr_id=<?php echo $next; ?> style="font-size: 12.5px;">
-									Next
+									التالي
 								</a>
 							<?php }
 						} ?>
@@ -228,7 +228,7 @@ if (isset($_GET['search_mans_product']))
 			<!-- Load more -->
 			<div class="flex-c-m flex-w w-full p-t-45">
 				<a href="product.php" class="flex-c-m stext-101 cl5 size-103 bg2 bor1 hov-btn1 p-lr-15 trans-04">
-					Loan All Products
+					تحميل جميع المنتجات
 				</a>
 			</div>
 		</div>

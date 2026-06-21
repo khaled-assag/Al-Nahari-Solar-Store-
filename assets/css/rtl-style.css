@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900;1000&display=swap');
+
+body, h1, h2, h3, h4, h5, h6, p, span, a, input, button, textarea, select {
+    font-family: 'Cairo', sans-serif !important;
+}
+
+/* Ensure icon fonts are not overridden */
+.fa, .fas, .far, .fab, .zmdi, .lnr, [class^="fa-"], [class*=" fa-"], [class^="zmdi-"], [class*=" zmdi-"], [class^="lnr-"], [class*=" lnr-"] {
+    font-family: inherit !important; /* This might still be Cairo if inherit. Actually icon fonts should have their own family. */
+}
+
+/* Better way to exclude icon fonts */
+i.fa, i.fas, i.far, i.fab, i.zmdi, i.lnr,
+.fa:before, .fas:before, .far:before, .fab:before, .zmdi:before, .lnr:before {
+    font-family: inherit !important;
+}
+
+/* Actually, the standard way is to NOT use !important on * and instead set it on body and let it cascade,
+   but Cozastore and AdminLTE have many overrides.
+   Let's try a safer approach: */
+
+html, body {
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    direction: rtl;
+    text-align: right;
+}
+
+/* AdminLTE 3 RTL Fixes */
+.main-sidebar {
+    right: 0;
+    left: auto !important;
+}
+
+.content-wrapper,
+.main-footer,
+.main-header {
+    margin-right: 250px;
+    margin-left: 0 !important;
+}
+
+@media (max-width: 991.98px) {
+    .content-wrapper,
+    .main-footer,
+    .main-header {
+        margin-right: 0 !important;
+    }
+}
+
+.nav-sidebar .nav-link > p > .right {
+    left: 1rem;
+    right: auto !important;
+    transform: rotate(180deg);
+}
+
+.nav-sidebar .menu-open > .nav-link i.right {
+    transform: rotate(90deg);
+}
+
+/* Cozastore RTL Fixes */
+.flex-sb-m {
+    justify-content: space-between;
+}
+
+.flex-w {
+    flex-wrap: wrap;
+}
+
+.flex-c-m {
+    justify-content: center;
+    align-items: center;
+}
+
+.p-l-22 { padding-right: 22px !important; padding-left: 0 !important; }
+.p-r-11 { padding-left: 11px !important; padding-right: 0 !important; }
+.p-l-15 { padding-right: 15px !important; padding-left: 0 !important; }
+.p-r-15 { padding-left: 15px !important; padding-right: 0 !important; }
+
+.m-l-auto { margin-right: auto !important; margin-left: 0 !important; }
+.m-r-auto { margin-left: auto !important; margin-right: 0 !important; }
+
+/* Reversing specific elements */
+.logo { margin-left: 20px; margin-right: 0 !important; }
+.menu-desktop { padding-right: 50px; padding-left: 0 !important; }
+.wrap-icon-header { margin-right: auto; margin-left: 0 !important; }
+
+.top-bar .left-top-bar {
+    float: right;
+}
+
+.top-bar .right-top-bar {
+    float: left;
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.main-menu > li {
+    margin-left: 0;
+    margin-right: 15px;
+}
+
+.header-cart {
+    right: auto !important;
+    left: -400px;
+    transition: all 0.4s;
+}
+
+.show-header-cart .header-cart {
+    left: 0;
+}
+
+.header-cart-item-img {
+    margin-right: 0 !important;
+    margin-left: 20px !important;
+}
+
+.header-cart-buttons a {
+    margin-right: 0 !important;
+    margin-left: 8px !important;
+}
+
+.footer-category, .footer-help, .footer-links {
+    text-align: right;
+}
+
+.how-pos4-parent input {
+    padding-left: 30px !important;
+    padding-right: 62px !important;
+}
+
+.how-pos4-parent img {
+    left: auto !important;
+    right: 25px !important;
+}
+
+.bread-crumb i {
+    transform: rotate(180deg);
+}
+
+/* Fix for icons */
+.fa, .fas, .far, .fab, .zmdi, .lnr {
+    font-family: FontAwesome !important; /* Fallback to FA, but zmdi/lnr need their own */
+}
+
+/* Reset for specific icon fonts */
+.zmdi { font-family: 'Material-Design-Iconic-Font' !important; }
+.lnr { font-family: 'Linearicons-Free' !important; }
+.fa, .fas, .far, .fab { font-family: 'FontAwesome' !important; }
+
+
+.fa-angle-right:before {
+    content: "\f104" !important; /* fa-angle-left */
+}
+
+.fa-long-arrow-right:before {
+    content: "\f177" !important; /* fa-long-arrow-left */
+}

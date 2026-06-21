@@ -38,12 +38,12 @@ if (isset($_POST['edited_story']))
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>Edit Our Story</h1>
+            <h1>تعديل قصتنا</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">General Form</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">نموذج عام</li>
             </ol>
           </div>
         </div>
@@ -59,7 +59,7 @@ if (isset($_POST['edited_story']))
             <!-- general form elements -->
             <div class="card card-primary">
               <div class="card-header">
-                <h3 class="card-title">Edit Our Story</h3>
+                <h3 class="card-title">تعديل قصتنا</h3>
               </div>
               <!-- /.card-header -->
               <!-- form start -->
@@ -67,19 +67,19 @@ if (isset($_POST['edited_story']))
             
                 <div class="card-body">
                    <div class="form-group">
-                    <label for="exampleInputPassword1">Details of Story</label>
-                    <textarea rows="10" type="text" class="form-control" id="exampleInputPassword1" placeholder="Enter Full Details of New Blog" name="s_detail" maxlength="1500" required><?php echo $row['story_detail']; ?></textarea>
+                    <label for="exampleInputPassword1">تفاصيل القصة</label>
+                    <textarea rows="10" type="text" class="form-control" id="exampleInputPassword1" placeholder="أدخل تفاصيل القصة" name="s_detail" maxlength="1500" required><?php echo $row['story_detail']; ?></textarea>
                   </div>
                   <div class="form-group">
-                    <label for="exampleInputFile">Add New Image of Story</label>
+                    <label for="exampleInputFile">إضافة صورة جديدة للقصة</label>
                     <div class="input-group">
                       <div class="custom-file">
                         <input type="file" class="custom-file-input" id="exampleInputFile" name="image">
-                        <label class="custom-file-label" for="exampleInputFile">Choose image</label>
+                        <label class="custom-file-label" for="exampleInputFile">اختر الصورة</label>
                       </div>
                     </div> 
                   </div> 
-                  <label for="exampleInputFile">Current Image of Story</label>
+                  <label for="exampleInputFile">الصورة الحالية للقصة</label>
                   <div style="width: 200px; height: 200px;">
                       <img src="image/<?php echo $row['story_image']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;">
                   </div>
@@ -87,10 +87,10 @@ if (isset($_POST['edited_story']))
                 <!-- /.card-body -->
            
                 <div class="card-footer">
-                  <button type="submit" class="btn btn-primary" name="edited_story">Submit</button>
+                  <button type="submit" class="btn btn-primary" name="edited_story">إرسال</button>
                 </div>
                 <div class="card-footer">
-                  <a href="manage-about.php" class="btn btn-primary">Back to View-About</a>
+                  <a href="manage-about.php" class="btn btn-primary">العودة لصفحة من نحن</a>
                 </div>
               </form>
             </div>
