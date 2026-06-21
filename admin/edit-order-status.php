@@ -26,12 +26,12 @@ if (isset($_POST['edited_order']))
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>Details of Product to Deliver</h1>
+            <h1>تفاصيل المنتج المراد توصيله</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">General Form</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">نموذج عام</li>
             </ol>
           </div>
         </div>
@@ -47,7 +47,7 @@ if (isset($_POST['edited_order']))
             <!-- general form elements -->
             <div class="card card-primary">
               <div class="card-header">
-                <h3 class="card-title">Details of Product to Deliver</h3>
+                <h3 class="card-title">تفاصيل المنتج المراد توصيله</h3>
               </div>
               <!-- /.card-header -->
               <!-- form start -->
@@ -56,73 +56,73 @@ if (isset($_POST['edited_order']))
               <table id="example2" class="table table-bordered">
                   
                   <tr>
-                    <th>Current Delivery Status</th>
+                    <th>حالة التوصيل الحالية</th>
                     <td>
                       <select class="form-control" name="status" required>
-                        <option <?php if($row['status']=="Pending"){ echo "selected"; } ?>>Pending</option>
-                        <option <?php if($row['status']=="Delivered"){ echo "selected"; } ?>>Delivered</option>
-                        <option <?php if($row['status']=="Cancelled-By-Supplier"){ echo "selected"; } ?>>Cancelled-By-Supplier</option>
+                        <option value="Pending" <?php if($row['status']=="Pending"){ echo "selected"; } ?>>قيد الانتظار</option>
+                        <option value="Delivered" <?php if($row['status']=="Delivered"){ echo "selected"; } ?>>تم التوصيل</option>
+                        <option value="Cancelled-By-Supplier" <?php if($row['status']=="Cancelled-By-Supplier"){ echo "selected"; } ?>>ملغى من قبل المورد</option>
                       </select>
                     </td>
                   </tr>
                   <tr>
-                    <th>Product ID</th>
+                    <th>معرف المنتج</th>
                     <td><?php echo $row['product_id']; ?></td>
                   </tr>
                   <tr>
-                    <th>Date & Time of Order</th>
+                    <th>تاريخ ووقت الطلب</th>
                     <td><?php echo $row['date_time']; ?></td>
                   </tr>
                   <tr>
-                    <th>Name of Product</th>
+                    <th>اسم المنتج</th>
                     <td><?php echo $row['name']; ?></td>
                   </tr>
                   <tr>
-                    <th>Price of Product per Pic</th>
-                    <td>Rs.<?php echo $row['price']; ?></td>
+                    <th>سعر المنتج للقطعة</th>
+                    <td>ر.س<?php echo $row['price']; ?></td>
                   </tr>
                   <tr>
-                    <th>Number of Product to Deliver</th>
+                    <th>عدد المنتجات المطلوب توصيلها</th>
                     <td><?php echo $row['num_product']; ?></td>
                   </tr>
                   <tr>
-                    <th>Size</th>
+                    <th>المقاس</th>
                     <td><?php echo $row['size']; ?></td>
                   </tr>
                   <tr>
-                    <th>Color</th>
+                    <th>اللون</th>
                     <td><?php echo $row['color']; ?></td>
                   </tr>
                   <tr>
-                    <th>Delivery Address</th>
+                    <th>عنوان التوصيل</th>
                     <td><?php echo $row['address']; ?></td>
                   </tr>
                   <tr>
-                    <th>City</th>
+                    <th>المدينة</th>
                     <td><?php echo $row['city']; ?></td>
                   </tr>
                   <tr>
-                    <th>Pincode</th>
+                    <th>الرمز البريدي</th>
                     <td><?php echo $row['pincode']; ?></td>
                   </tr>
                   <tr>
-                    <th>Customer Name</th>
+                    <th>اسم العميل</th>
                     <td><?php echo $row['cust_name']; ?></td>
                   </tr>
                   <tr>
-                    <th>Customer Mobile Number</th>
+                    <th>رقم جوال العميل</th>
                     <td><?php echo $row['mobile']; ?></td>
                   </tr>
                   <tr>
-                    <th>Customer Email ID</th>
+                    <th>البريد الإلكتروني للعميل</th>
                     <td><?php echo $row['email']; ?></td>
                   </tr>
                   <tr>
-                    <th>Payment Mode</th>
+                    <th>طريقة الدفع</th>
                     <td><?php echo $row['payment']; ?></td>
                   </tr>
                   <tr>
-                    <th>Image-1 (Main)</th>
+                    <th>الصورة الرئيسية</th>
                     <td align="center">
                          <div style="width: 250px; height: 200px;"><img src="image/<?php echo $row['image']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;"></td></div>
                     </td>
@@ -130,7 +130,7 @@ if (isset($_POST['edited_order']))
 
               </table>  
 
-                  <button type="submit" class="btn btn-primary" name="edited_order">Change Current Delivery Status</button>
+                  <button type="submit" class="btn btn-primary" name="edited_order">تغيير حالة التوصيل الحالية</button>
 
             </div>
           </form>

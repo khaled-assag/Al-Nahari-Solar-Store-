@@ -47,7 +47,7 @@ if(isset($_SESSION['login']))
 		}
 		else
 		{
-			$msg = "Entered Current passowrd is not matched.....!";
+			$msg = "كلمة المرور الحالية التي أدخلتها غير متطابقة.....!";
 		}		
 	}
 }
@@ -60,11 +60,11 @@ else
 <div class="m-t-130">
 	<div class="login_text">
 		<h4 class="p-b-15 ltext-108 cl2 trans-04 heading_profile" style="font-size: 25px;">
-			EDIT YOUR DETAILS
+			تعديل تفاصيلك
 		</h4>
 
 		<p class="stext-117 cl6">
-			Please using Back-to-manage-profile options to go back with existing details...
+			يرجى استخدام خيار العودة لإدارة الملف الشخصي للرجوع بالتفاصيل الحالية...
 		</p>
 	</div>
 
@@ -80,26 +80,26 @@ else
 									<?php echo $msg; ?>
 								</div>
 								<div class="col-12 p-b-35">
-									<label class="stext-102 cl3" for="name">Name</label>
+									<label class="stext-102 cl3" for="name">الاسم</label>
 									<input type="text" name="name" class="size-111 bor8 stext-102 cl2 p-lr-20" required value="<?php echo @$row['name']; ?>">
 								</div>
 
 								<div class="col-12 p-b-35">
-									<label class="stext-102 cl3" for="email">Email</label>
+									<label class="stext-102 cl3" for="email">البريد الإلكتروني</label>
 									<input type="email" name="email" class="size-111 bor8 stext-102 cl2 p-lr-20" required value="<?php echo @$row['email']; ?>">
 								</div>
 
 								<div class="col-12 p-b-35">
-									<label class="stext-102 cl3" for="mobile">Mobile Number</label>
+									<label class="stext-102 cl3" for="mobile">رقم الجوال</label>
 									<input type="text" name="mobile" class="size-111 bor8 stext-102 cl2 p-lr-20" required value="<?php echo @$row['mobile_number']; ?>">
 								</div>
 
-								<input type="submit" value="Submit" class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-auto" name="edit_data">
+								<input type="submit" value="إرسال" class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-auto" name="edit_data">
 
-								<label class="stext-102 cl3 login_or m-t-60" for="email">--- OR ----</label>
+								<label class="stext-102 cl3 login_or m-t-60" for="email">--- أو ----</label>
 								
 								<div class="login_flex">
-									<a href="my_profile.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-50 register" name="review_submit" id="review_count">Back to Manage Profile</a> 
+									<a href="my_profile.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-50 register" name="review_submit" id="review_count">العودة لإدارة الملف الشخصي</a>
 								</div>				
 						</div>
 					</div>

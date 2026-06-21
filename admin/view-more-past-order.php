@@ -16,12 +16,12 @@ $row = mysqli_fetch_assoc($data);
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>Status of Past Orders</h1>
+            <h1>حالة الطلبات السابقة</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">General Form</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">نموذج عام</li>
             </ol>
           </div>
         </div>
@@ -37,74 +37,82 @@ $row = mysqli_fetch_assoc($data);
             <!-- general form elements -->
             <div class="card card-primary">
               <div class="card-header">
-                <h3 class="card-title">Status of Past Orders</h3>
+                <h3 class="card-title">حالة الطلبات السابقة</h3>
               </div>
               <!-- /.card-header -->
               <!-- form start -->
               <table id="example2" class="table table-bordered">
                   
                   <tr>
-                    <th>Current Delivery Status</th>
-                    <td><?php echo $row['status']; ?></td>
+                    <th>حالة التوصيل الحالية</th>
+                    <td><?php
+                      $status_map = [
+                        'Pending' => 'قيد الانتظار',
+                        'Delivered' => 'تم التوصيل',
+                        'Cancelled-By-Supplier' => 'ملغى من قبل المورد',
+                        'Cancelled-By-Client' => 'ملغى من قبل العميل'
+                      ];
+                      echo isset($status_map[$row['status']]) ? $status_map[$row['status']] : $row['status'];
+                    ?></td>
                   </tr>
                   <tr>
-                    <th>Product ID</th>
+                    <th>معرف المنتج</th>
                     <td><?php echo $row['product_id']; ?></td>
                   </tr>
                   <tr>
-                    <th>Date & Time of Order</th>
+                    <th>تاريخ ووقت الطلب</th>
                     <td><?php echo $row['date_time']; ?></td>
                   </tr>
                   <tr>
-                    <th>Name of Product</th>
+                    <th>اسم المنتج</th>
                     <td><?php echo $row['name']; ?></td>
                   </tr>
                   <tr>
-                    <th>Price of Product per Pic</th>
-                    <td>Rs.<?php echo $row['price']; ?></td>
+                    <th>سعر المنتج للقطعة</th>
+                    <td><?php echo $row['price']; ?> ر.س</td>
                   </tr>
                   <tr>
-                    <th>Number of Product to Deliver</th>
+                    <th>عدد المنتجات المطلوب توصيلها</th>
                     <td><?php echo $row['num_product']; ?></td>
                   </tr>
                   <tr>
-                    <th>Size</th>
+                    <th>المقاس</th>
                     <td><?php echo $row['size']; ?></td>
                   </tr>
                   <tr>
-                    <th>Color</th>
+                    <th>اللون</th>
                     <td><?php echo $row['color']; ?></td>
                   </tr>
                   <tr>
-                    <th>Delivery Address</th>
+                    <th>عنوان التوصيل</th>
                     <td><?php echo $row['address']; ?></td>
                   </tr>
                   <tr>
-                    <th>City</th>
+                    <th>المدينة</th>
                     <td><?php echo $row['city']; ?></td>
                   </tr>
                   <tr>
-                    <th>Pincode</th>
+                    <th>الرمز البريدي</th>
                     <td><?php echo $row['pincode']; ?></td>
                   </tr>
                   <tr>
-                    <th>Customer Name</th>
+                    <th>اسم العميل</th>
                     <td><?php echo $row['cust_name']; ?></td>
                   </tr>
                   <tr>
-                    <th>Customer Mobile Number</th>
+                    <th>رقم جوال العميل</th>
                     <td><?php echo $row['mobile']; ?></td>
                   </tr>
                   <tr>
-                    <th>Customer Email ID</th>
+                    <th>البريد الإلكتروني للعميل</th>
                     <td><?php echo $row['email']; ?></td>
                   </tr>
                   <tr>
-                    <th>Payment Mode</th>
+                    <th>طريقة الدفع</th>
                     <td><?php echo $row['payment']; ?></td>
                   </tr>
                   <tr>
-                    <th>Image-1 (Main)</th>
+                    <th>الصورة الرئيسية</th>
                     <td align="center">
                          <div style="width: 250px; height: 200px;"><img src="image/<?php echo $row['image']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;"></td></div>
                     </td>
@@ -113,10 +121,10 @@ $row = mysqli_fetch_assoc($data);
                   </table>
 
                   <?php if($row['status']=='Delivered' || $row['status']=='Cancelled-By-Supplier') { ?>
-                    <a href="edit-past-order-status.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">Edit Order Status</a>
+                    <a href="edit-past-order-status.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">تعديل حالة الطلب</a>
                   <?php } ?>
                   <br>
-                  <a href="view-all-orders.php" class="btn btn-primary">Back to View Past Orders List</a>
+                  <a href="view-all-orders.php" class="btn btn-primary">العودة لقائمة الطلبات السابقة</a>
  
             </div>
             <!-- /.card -->

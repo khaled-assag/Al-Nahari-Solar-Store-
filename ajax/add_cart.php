@@ -103,7 +103,7 @@ while($row_total = mysqli_fetch_assoc($data_total))
 											<li><b>Color : </b><?php echo $row['color']; ?></li>
 										</ul>	
 									</td>
-									<td class="column-3">Rs.<?php echo $row['price']; ?></td>
+									<td class="column-3"><?php echo $row['price']; ?> ر.س</td>
 									<td class="column-4">
 										<div class="wrap-num-product flex-w m-l-auto m-r-0">
 											<a href="javascript:void(0)" attr_id=<?php echo $row['id']; ?> attr_pro=<?php echo $row['num_product']-1; ?> class="dec_number">
@@ -127,7 +127,7 @@ while($row_total = mysqli_fetch_assoc($data_total))
 											$total_pro = $row['num_product'];
 											$price = $row['price'];
 
-											echo 'Rs.'.$total_pro*$price;
+											echo ($total_pro*$price).' ر.س';
 										 ?>
 									</td>
 									<td>
@@ -171,10 +171,10 @@ while($row_total = mysqli_fetch_assoc($data_total))
 							<div class="size-209">
 								<span class="mtext-110 cl2">
 									<?php if(isset($_SESSION['login'])) { ?>
-										Rs.<?php echo $total_price; ?>
+										<?php echo $total_price; ?> ر.س
 									<?php }
 									else {
-										echo "Rs.0";
+										echo "0 ر.س";
 									} ?>
 								</span>
 							</div>
@@ -189,7 +189,7 @@ while($row_total = mysqli_fetch_assoc($data_total))
 
 							<div class="size-209 p-r-18 p-r-0-sm w-full-ssm">
 								<p class="stext-111 cl6 p-t-2">
-									Rs. 0
+									0 ر.س
 								</p>
 							</div>
 						</div>
@@ -204,10 +204,10 @@ while($row_total = mysqli_fetch_assoc($data_total))
 							<div class="size-209 p-t-1">
 								<span class="mtext-110 cl2">
 									<?php if(isset($_SESSION['login'])) { ?>
-										Rs.<?php echo $total_price; ?>
+										<?php echo $total_price; ?> ر.س
 									<?php }
 									else {
-										echo "Rs.0";
+										echo "0 ر.س";
 									} ?>
 								</span>
 							</div>

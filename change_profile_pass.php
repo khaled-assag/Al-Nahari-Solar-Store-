@@ -23,7 +23,7 @@ if(isset($_SESSION['login']))
 				if($curr_pass==$new_pass2)
 				{
 					$msg2 = "";
-					$msg = "New password is already used before...! Kindly use another password...";
+					$msg = "تم استخدام كلمة المرور الجديدة من قبل بالفعل...! يرجى استخدام كلمة مرور أخرى...";
 				}
 				else
 				{
@@ -31,19 +31,19 @@ if(isset($_SESSION['login']))
 					mysqli_query($conn,$sql_update);
 
 					$msg = "";
-					$msg2 = "Password has been changed sucessfully... Kindly go back to Home or My profile now....";
+					$msg2 = "تم تغيير كلمة المرور بنجاح... يرجى العودة للرئيسية أو ملفي الشخصي الآن....";
 				}				
 			}
 			else
 			{
 				$msg2 = "";
-				$msg = "Re-entered new password is not match...! Kindly enter same password in both field...";
+				$msg = "كلمة المرور الجديدة المعاد إدخالها غير متطابقة...! يرجى إدخال نفس كلمة المرور في كلا الحقلين...";
 			}
 		}
 		else
 		{
 			$msg2 = "";
-			$msg = "Entered Current passowrd is not match...!";
+			$msg = "كلمة المرور الحالية المدخلة غير صحيحة...!";
 		}
 	}
 }
@@ -56,11 +56,11 @@ else
 <div class="m-t-110">
 	<div class="login_text">
 		<h4 class="p-b-15 ltext-108 cl2 trans-04 heading_profile" style="font-size: 25px;">
-			CHANGE YOUR PASSWORD
+			تغيير كلمة المرور
 		</h4>
 
 		<p class="stext-117 cl6">
-			Please using Back-to-manage-profile options to go back with existing details...
+			يرجى استخدام خيار العودة لإدارة الملف الشخصي للرجوع بالتفاصيل الحالية...
 		</p>
 	</div>
 
@@ -80,26 +80,26 @@ else
 								</div>
 
 								<div class="col-12 p-b-25">
-									<label class="stext-102 cl3" for="password1">Enter Your Current Password</label>
+									<label class="stext-102 cl3" for="password1">أدخل كلمة المرور الحالية</label>
 									<input type="password" name="curr_pass" class="size-111 bor8 stext-102 cl2 p-lr-20" minlength="6" maxlength="15" required>
 								</div>
 
 								<div class="col-12 p-b-25">
-									<label class="stext-102 cl3" for="password1">Enter New Password (8 to 15 digits)</label>
+									<label class="stext-102 cl3" for="password1">أدخل كلمة المرور الجديدة (8 إلى 15 رقم/حرف)</label>
 									<input type="password" name="new_pass" class="size-111 bor8 stext-102 cl2 p-lr-20" minlength="8" maxlength="15" required>
 								</div>
 
 								<div class="col-12 p-b-35">
-									<label class="stext-102 cl3" for="password2">Re-enter New Password (8 to 15 digits)</label>
+									<label class="stext-102 cl3" for="password2">أعد إدخال كلمة المرور الجديدة (8 إلى 15 رقم/حرف)</label>
 									<input type="password" name="new_pass2" class="size-111 bor8 stext-102 cl2 p-lr-20" minlength="8" maxlength="15" required>
 								</div>
 
-								<input type="submit" value="Submit" class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-auto" name="change_pass">
+								<input type="submit" value="إرسال" class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-auto" name="change_pass">
 
-								<label class="stext-102 cl3 login_or m-t-60" for="email">--- OR ----</label>
+								<label class="stext-102 cl3 login_or m-t-60" for="email">--- أو ----</label>
 								
 								<div class="login_flex">
-									<a href="my_profile.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-50 register" name="review_submit" id="review_count">Back to Manage Profile</a> 
+									<a href="my_profile.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-50 register" name="review_submit" id="review_count">العودة لإدارة الملف الشخصي</a>
 								</div>				
 						</div>
 					</div>

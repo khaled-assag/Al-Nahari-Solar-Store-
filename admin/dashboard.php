@@ -46,12 +46,12 @@ $order_count_can = mysqli_num_rows($data_order_can);
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1 class="m-0">Dashboard</h1>
+            <h1 class="m-0">لوحة التحكم</h1>
           </div><!-- /.col -->
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">Dashboard</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">لوحة التحكم</li>
             </ol>
           </div><!-- /.col -->
         </div><!-- /.row -->
@@ -74,12 +74,12 @@ $order_count_can = mysqli_num_rows($data_order_can);
                   <?php echo $products_count; ?>
                 </h3>
 
-                <p>Total Products Updated</p>
+                <p>إجمالي المنتجات المحدثة</p>
               </div>
               <div class="icon">
                 <i class="ion ion-stats-bars"></i>
               </div>
-              <a href="view-product.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <a href="view-product.php" class="small-box-footer">مزيد من المعلومات <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
           <!-- ./col -->
@@ -91,12 +91,12 @@ $order_count_can = mysqli_num_rows($data_order_can);
                   <?php echo $products_count_stock; ?>
                 </h3>
 
-                <p>Products In-Stock</p>
+                <p>المنتجات المتوفرة</p>
               </div>
               <div class="icon">
                 <i class="ion ion-person-add"></i>
               </div>
-              <a href="view-product.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <a href="view-product.php" class="small-box-footer">مزيد من المعلومات <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
           <!-- ./col -->
@@ -108,12 +108,12 @@ $order_count_can = mysqli_num_rows($data_order_can);
                   <?php echo $products_count_out; ?>
                 </h3>
 
-                <p>Products Out of Stocks</p>
+                <p>المنتجات غير المتوفرة</p>
               </div>
               <div class="icon">
                 <i class="ion ion-pie-graph"></i>
               </div>
-              <a href="view-product.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <a href="view-product.php" class="small-box-footer">مزيد من المعلومات <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
 
@@ -127,12 +127,12 @@ $order_count_can = mysqli_num_rows($data_order_can);
                   <?php echo $contact_count; ?>
                 </h3>
 
-                <p>People Contacted Us</p>
+                <p>أشخاص تواصلوا معنا</p>
               </div>
               <div class="icon">
                 <i class="ion ion-pie-graph"></i>
               </div>
-              <a href="contacted-us.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <a href="contacted-us.php" class="small-box-footer">مزيد من المعلومات <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
 
@@ -144,12 +144,12 @@ $order_count_can = mysqli_num_rows($data_order_can);
                   <?php echo $order_count ?>
                 </h3>
 
-                <p>New Order Received</p>
+                <p>طلبات جديدة مستلمة</p>
               </div>
               <div class="icon">
                 <i class="ion ion-pie-graph"></i>
               </div>
-              <a href="view-received-order.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <a href="view-received-order.php" class="small-box-footer">مزيد من المعلومات <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
 
@@ -161,12 +161,12 @@ $order_count_can = mysqli_num_rows($data_order_can);
                   <?php echo $order_count_deli ?>
                 </h3>
 
-                <p>Delivered</p>
+                <p>تم التوصيل</p>
               </div>
               <div class="icon">
                 <i class="ion ion-pie-graph"></i>
               </div>
-              <a href="view-all-orders.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <a href="view-all-orders.php" class="small-box-footer">مزيد من المعلومات <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
 
@@ -178,12 +178,12 @@ $order_count_can = mysqli_num_rows($data_order_can);
                   <?php echo $order_count_can ?>
                 </h3>
 
-                <p>Cancelled</p>
+                <p>ملغى</p>
               </div>
               <div class="icon">
                 <i class="ion ion-pie-graph"></i>
               </div>
-              <a href="view-all-orders.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <a href="view-all-orders.php" class="small-box-footer">مزيد من المعلومات <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
 
@@ -195,12 +195,12 @@ $order_count_can = mysqli_num_rows($data_order_can);
                   <?php echo $slider_count; ?>
                 </h3>
 
-                <p>Sliders</p>
+                <p>المنزلقات</p>
               </div>
               <div class="icon">
                 <i class="ion ion-bag"></i>
               </div>
-              <a href="view-slider.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <a href="view-slider.php" class="small-box-footer">مزيد من المعلومات <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
 
@@ -212,12 +212,12 @@ $order_count_can = mysqli_num_rows($data_order_can);
                   <?php echo $blog_count; ?>
                 </h3>
 
-                <p>Blogs</p>
+                <p>المدونات</p>
               </div>
               <div class="icon">
                 <i class="ion ion-pie-graph"></i>
               </div>
-              <a href="view-blog.php" class="small-box-footer">More info <i class="fas fa-arrow-circle-right"></i></a>
+              <a href="view-blog.php" class="small-box-footer">مزيد من المعلومات <i class="fas fa-arrow-circle-right"></i></a>
             </div>
           </div>
           <!-- ./col -->

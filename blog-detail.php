@@ -31,13 +31,13 @@ $data_comment = mysqli_query($conn,$sql_select_comment);
 	<div class="container">
 		<div class="bread-crumb flex-w p-l-25 p-r-15 p-t-30 p-lr-0-lg">
 			<a href="index.php" class="stext-109 cl8 hov-cl1 trans-04">
-				Home
-				<i class="fa fa-angle-right m-l-9 m-r-10" aria-hidden="true"></i>
+				الرئيسية
+				<i class="fa fa-angle-left m-l-9 m-r-10" aria-hidden="true"></i>
 			</a>
 
 			<a href="blog.php" class="stext-109 cl8 hov-cl1 trans-04">
-				Blog
-				<i class="fa fa-angle-right m-l-9 m-r-10" aria-hidden="true"></i>
+				المدونة
+				<i class="fa fa-angle-left m-l-9 m-r-10" aria-hidden="true"></i>
 			</a>
 
 			<span class="stext-109 cl4">
@@ -71,12 +71,12 @@ $data_comment = mysqli_query($conn,$sql_select_comment);
 						<div class="p-t-32">
 							<span class="flex-w flex-m stext-111 cl2 p-b-19">
 								<span>
-									<span class="cl4">By</span> Admin  
+									<span class="cl4">بواسطة</span> المدير
 									<span class="cl12 m-l-4 m-r-6">|</span>
 								</span>
 
 								<span>
-									<?php echo $row['day']; ?> <?php echo $row['month']; ?>, <?php echo $row['year']; ?>
+									<?php echo $row['day']; ?> <?php echo $row['month']; ?>، <?php echo $row['year']; ?>
 									<span class="cl12 m-l-4 m-r-6">|</span>
 								</span>
 
@@ -86,7 +86,7 @@ $data_comment = mysqli_query($conn,$sql_select_comment);
 								</span>
 
 								<span>
-									8 Comments
+									8 تعليقات
 								</span>
 							</span>
 
@@ -105,7 +105,7 @@ $data_comment = mysqli_query($conn,$sql_select_comment);
 
 						<div class="flex-w flex-t p-t-16">
 							<span class="size-216 stext-116 cl8 p-t-4">
-								Tags
+								الوسوم
 							</span>
 
 							<div class="flex-w size-217">
@@ -134,7 +134,7 @@ $data_comment = mysqli_query($conn,$sql_select_comment);
 												<?php echo $row['name']; ?>
 											</span>
 
-											<a href="javascript:void(0)" class="stext-109 cl8 hov-cl1 trans-04 delete_comment" attr_id=<?php echo $row['id']; ?>> Delete Comment </a>
+											<a href="javascript:void(0)" class="stext-109 cl8 hov-cl1 trans-04 delete_comment" attr_id=<?php echo $row['id']; ?>> حذف التعليق </a>
 										</div>
 										<p class="stext-102 cl6">
 											<?php echo $row['comment']; ?>
@@ -148,34 +148,34 @@ $data_comment = mysqli_query($conn,$sql_select_comment);
 						<!-- input comments (form) -->
 						<div class="p-t-40">
 							<h5 class="mtext-113 cl2 p-b-12">
-								Leave a Comment
+								اترك تعليقاً
 							</h5>
 
 							<p class="stext-107 cl6 p-b-40">
-								Your email address will not be published. Required fields are marked *
+								لن يتم نشر عنوان بريدك الإلكتروني. الحقول الإلزامية مشار إليها بـ *
 							</p>
 
 							<form method="post" id="blog_comment">
 								<input type="hidden" name="blog_comment_id" value="<?php echo $detail_id; ?>">
 
 								<div class="bor19 m-b-20">
-									<textarea class="stext-111 cl2 plh3 size-124 p-lr-18 p-tb-15" name="cmt" placeholder="Comment..." required></textarea>
+									<textarea class="stext-111 cl2 plh3 size-124 p-lr-18 p-tb-15" name="cmt" placeholder="التعليق..." required></textarea>
 								</div>
 
 								<div class="bor19 size-218 m-b-20">
-									<input class="stext-111 cl2 plh3 size-116 p-lr-18" type="text" name="name" placeholder="Name *" required>
+									<input class="stext-111 cl2 plh3 size-116 p-lr-18" type="text" name="name" placeholder="الاسم *" required>
 								</div>
 
 								<div class="bor19 size-218 m-b-20">
-									<input class="stext-111 cl2 plh3 size-116 p-lr-18" type="email" name="email" placeholder="Email *" required>
+									<input class="stext-111 cl2 plh3 size-116 p-lr-18" type="email" name="email" placeholder="البريد الإلكتروني *" required>
 								</div>
 
 								<div class="bor19 size-218 m-b-30">
-									<input class="stext-111 cl2 plh3 size-116 p-lr-18" type="text" name="web" placeholder="Website">
+									<input class="stext-111 cl2 plh3 size-116 p-lr-18" type="text" name="web" placeholder="الموقع الإلكتروني">
 								</div>
 
 								<button class="flex-c-m stext-101 cl0 size-125 bg3 bor2 hov-btn3 p-lr-15 trans-04">
-									Post Comment
+									نشر التعليق
 								</button>
 							</form>
 						</div>
@@ -232,7 +232,7 @@ $data_comment = mysqli_query($conn,$sql_select_comment);
 
 						<div class="p-t-65">
 							<h4 class="mtext-112 cl2 p-b-33">
-								Featured Products
+								المنتجات المميزة
 							</h4>
 
 							<ul>
@@ -249,7 +249,7 @@ $data_comment = mysqli_query($conn,$sql_select_comment);
 										</a>
 
 										<span class="stext-116 cl6 p-t-20">
-											Rs.<?php echo $row['price']; ?>
+											<?php echo $row['price']; ?> ر.س
 										</span>
 									</div>
 								</li>
@@ -267,7 +267,7 @@ $data_comment = mysqli_query($conn,$sql_select_comment);
 
 						<div class="p-t-50">
 							<h4 class="mtext-112 cl2 p-b-27">
-								Tags of This Blog
+								وسوم هذه المدونة
 							</h4>
 
 							<div class="flex-w m-r--5">

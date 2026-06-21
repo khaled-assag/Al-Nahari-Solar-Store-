@@ -26,12 +26,12 @@ if(isset($_GET['d_id']))
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>Details of Product</h1>
+            <h1>تفاصيل المنتج</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">General Form</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">نموذج عام</li>
             </ol>
           </div>
         </div>
@@ -47,82 +47,88 @@ if(isset($_GET['d_id']))
             <!-- general form elements -->
             <div class="card card-primary">
               <div class="card-header">
-                <h3 class="card-title">Details of Product</h3>
+                <h3 class="card-title">تفاصيل المنتج</h3>
               </div>
               <!-- /.card-header -->
               <!-- form start -->
               <table id="example2" class="table table-bordered">
                   
                   <tr>
-                    <th>Product ID</th>
+                    <th>معرف المنتج</th>
                     <td><?php echo $row['id']; ?></td>
                   </tr>
                   <tr>
-                    <th>Stock</th>
-                    <td><?php echo $row['stock']; ?></td>
+                    <th>المخزون</th>
+                    <td><?php
+                      $stock_map = ['In Stock' => 'متوفر', 'Out of Stock' => 'غير متوفر'];
+                      echo isset($stock_map[$row['stock']]) ? $stock_map[$row['stock']] : $row['stock'];
+                    ?></td>
                   </tr>
                   <tr>
-                    <th>Name of Product</th>
+                    <th>اسم المنتج</th>
                     <td><?php echo $row['name']; ?></td>
                   </tr>
                   <tr>
-                    <th>Price of Product</th>
-                    <td><?php echo $row['price']; ?></td>
+                    <th>سعر المنتج</th>
+                    <td><?php echo $row['price']; ?> ر.س</td>
                   </tr>
                   <tr>
-                    <th>Category of Product</th>
-                    <td><?php echo $row['category']; ?></td>
+                    <th>فئة المنتج</th>
+                    <td><?php
+                      $cat_map = ['Women' => 'نسائي', 'Men' => 'رجالي', 'Accessories' => 'إكسسوارات'];
+                      echo isset($cat_map[$row['category']]) ? $cat_map[$row['category']] : $row['category'];
+                    ?></td>
                   </tr>
                   <tr>
-                    <th>Tag/Offer of Product</th>
+                    <th>وسم/عرض المنتج</th>
                     <td><?php echo $row['tag']; ?></td>
                   </tr>
                   <tr>
-                    <th>Type of Product</th>
+                    <th>نوع المنتج</th>
                     <td><?php echo $row['type']; ?></td>
                   </tr>
                   <tr>
-                    <th>Sizes of Product</th>
+                    <th>مقاسات المنتج</th>
                     <td><?php echo $row['size']; ?></td>
                   </tr>
                   <tr>
-                    <th>Colors of Product</th>
+                    <th>ألوان المنتج</th>
                     <td><?php echo $row['color']; ?></td>
                   </tr>
                   <tr>
-                    <th>Weight of Product</th>
+                    <th>وزن المنتج</th>
                     <td><?php echo $row['weight']; ?></td>
                   </tr>
                   <tr>
-                    <th>Dimentions of Product</th>
+                    <th>أبعاد المنتج</th>
                     <td><?php echo $row['dimension']; ?></td>
                   </tr>
                   <tr>
-                    <th>Material Type of Product</th>
+                    <th>نوع المادة</th>
                     <td><?php echo $row['material']; ?></td>
                   </tr>
                   <tr>
-                    <th>One line Title of Product</th>
+                    <th>عنوان موجز للمنتج</th>
                     <td><?php echo $row['one_line_title']; ?></td>
                   </tr>
                   <tr>
-                    <th>Description of Product</th>
+                    <th>وصف المنتج</th>
                     <td><?php echo $row['description']; ?></td>
                   </tr>
                   <tr>
-                    <th>Image-1 (Main)</th>
+                    <th>الصورة 1 (الرئيسية)</th>
                     <td align="center">
                          <div style="width: 250px; height: 200px;"><img src="image/<?php echo $row['image1']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;"></td></div>
                     </td>
                   </tr>
                   <tr>
-                    <th>Image-2</th>
+                    <th>الصورة 2</th>
                     <td align="center">
                          <div style="width: 250px; height: 200px;"><img src="image/<?php echo $row['image2']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;"></td></div>
                     </td>
                   </tr>
                   <tr>
-                    <th>Image-3</th>
+                    <th>الصورة 3</th>
                     <td align="center">
                          <div style="width: 250px; height: 200px;"><img src="image/<?php echo $row['image3']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;"></td></div>
                     </td>
@@ -130,11 +136,11 @@ if(isset($_GET['d_id']))
 
                   </table>
 
-                  <a href="edit-product.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">Edit Product Details</a>
+                  <a href="edit-product.php?e_id=<?php echo $row['id']; ?>" class="btn btn-primary">تعديل تفاصيل المنتج</a>
                   <br>
-                  <a href="view-product.php?d_id=<?php echo $row['id']; ?>" class="btn btn-primary">Delete Product</a>
+                  <a href="view-product.php?d_id=<?php echo $row['id']; ?>" class="btn btn-primary">حذف المنتج</a>
                    <br>
-                  <a href="view-product.php" class="btn btn-primary">Back to List of Products</a>
+                  <a href="view-product.php" class="btn btn-primary">العودة لقائمة المنتجات</a>
  
             </div>
             <!-- /.card -->

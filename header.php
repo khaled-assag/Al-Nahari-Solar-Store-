@@ -28,9 +28,9 @@ $data_count = mysqli_num_rows($data_total);
 
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-	<title>Home</title>
+	<title>الرئيسية</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <!--===============================================================================================-->	
@@ -62,6 +62,7 @@ $data_count = mysqli_num_rows($data_total);
 <!--===============================================================================================-->
 	<link rel="stylesheet" type="text/css" href="css/util.css">
 	<link rel="stylesheet" type="text/css" href="css/main_css.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/rtl-style.css">
 <!--===============================================================================================-->
 
 </head>
@@ -75,45 +76,45 @@ $data_count = mysqli_num_rows($data_total);
 			<div class="top-bar">
 				<div class="content-topbar flex-sb-m h-full container">
 					<div class="left-top-bar">
-						Free shipping for standard order over $100
+						شحن مجاني للطلبات القياسية التي تزيد عن 100 دولار
 					</div>
 
 					<div class="right-top-bar flex-w h-full">
 						<a href="#" class="flex-c-m trans-04 p-lr-25">
-							Help & FAQs
+							المساعدة والأسئلة الشائعة
 						</a>
 
 						<a href="#" class="flex-c-m trans-04 p-lr-25">
-							EN
+							عربي
 						</a>
 
 						<a href="#" class="flex-c-m trans-04 p-lr-25">
-							INR
+							ر.س
 						</a>
 
 						<?php if (isset($_SESSION['login']))
 						{ ?>
 							<div class="profile-main-menu">
-							<a href="#" class="flex-c-m trans-04 p-lr-25" style="border-left: 0">My Account</a>
+							<a href="#" class="flex-c-m trans-04 p-lr-25" style="border-left: 0">حسابي</a>
 								<ul class="profile-sub-menu">
 									<li><h5><?php echo $row_login['name']; ?></h5></li>
-									<li><a href="my_profile.php">My Profile</a></li>
-									<li><a href="order-list.php">Order List</a></li>
-									<li><a href="shoping-cart.php">My Cart</a></li>
-									<li><a href="logouts.php">Logout</a></li>
+									<li><a href="my_profile.php">ملفي الشخصي</a></li>
+									<li><a href="order-list.php">قائمة الطلبات</a></li>
+									<li><a href="shoping-cart.php">عربتي</a></li>
+									<li><a href="logouts.php">تسجيل الخروج</a></li>
 								</ul>
 							</div>
 						<?php }
 						else{ ?>
 							<a href="login_home.php" class="flex-c-m trans-04 p-lr-25">
-								Login / Sign-in
+								تسجيل الدخول
 							</a>
 						<?php } ?>
 
 						<?php if (isset($_SESSION['login']))
 						{ ?>
 							<a style="color: #b2b2b2;" class="flex-c-m trans-04 p-lr-25">
-								Hello...<?php echo $row_login['name']; ?>!
+								مرحباً...<?php echo $row_login['name']; ?>!
 							</a>
 						<?php } ?>
 					</div>
@@ -132,32 +133,32 @@ $data_count = mysqli_num_rows($data_total);
 					<div class="menu-desktop">
 						<ul class="main-menu">
 							<li class="active-menu">
-								<a href="index.php">Home</a>
+								<a href="index.php">الرئيسية</a>
 								<!-- <ul class="sub-menu">
-									<li><a href="index.php">Homepage 1</a></li>
-									<li><a href="index.php">Homepage 2</a></li>
-									<li><a href="index.php">Homepage 3</a></li>
+									<li><a href="index.php">الرئيسية 1</a></li>
+									<li><a href="index.php">الرئيسية 2</a></li>
+									<li><a href="index.php">الرئيسية 3</a></li>
 								</ul> -->
 							</li>
 
 							<li>
-								<a href="product.php">Shop</a>
+								<a href="product.php">المتجر</a>
 							</li>
 
-							<li class="label1" data-label1="hot">
-								<a href="shoping-cart.php">Shopping Cart</a>
-							</li>
-
-							<li>
-								<a href="blog.php">Blog</a>
+							<li class="label1" data-label1="حار">
+								<a href="shoping-cart.php">عربة التسوق</a>
 							</li>
 
 							<li>
-								<a href="about.php">About</a>
+								<a href="blog.php">المدونة</a>
 							</li>
 
 							<li>
-								<a href="contact.php">Contact</a>
+								<a href="about.php">من نحن</a>
+							</li>
+
+							<li>
+								<a href="contact.php">اتصل بنا</a>
 							</li>
 						</ul>
 					</div>	
@@ -226,43 +227,43 @@ $data_count = mysqli_num_rows($data_total);
 			<ul class="topbar-mobile">
 				<li>
 					<div class="left-top-bar">
-						Free shipping for standard order over $100
+						شحن مجاني للطلبات القياسية التي تزيد عن 100 دولار
 					</div>
 				</li>
 
 				<li>
 					<div class="right-top-bar flex-w h-full">
 						<a href="#" class="flex-c-m p-lr-13 trans-04">
-							Help & FAQs
+							المساعدة والأسئلة الشائعة
 						</a>
 
 						<a href="#" class="flex-c-m p-lr-13 trans-04">
-							INR
+							ر.س
 						</a>
 
 						<?php if (isset($_SESSION['login']))
 						{ ?>
 							<div class="profile-main-menu-m">
-							<a href="#" class="flex-c-m trans-04 p-lr-25" style="border-left: 0">My Account</a>
+							<a href="#" class="flex-c-m trans-04 p-lr-25" style="border-left: 0">حسابي</a>
 								<ul class="profile-sub-menu-m">
 									<li><h5><?php echo $row_login['name']; ?></h5></li>
-									<li><a href="index.php" class="right-top-bar-2">My Profile</a></li>
-									<li><a href="index.php">Order List</a></li>
-									<li><a href="shoping-cart.php">My Cart</a></li>
-									<li><a href="logout.php">Logout</a></li>
+									<li><a href="index.php" class="right-top-bar-2">ملفي الشخصي</a></li>
+									<li><a href="index.php">قائمة الطلبات</a></li>
+									<li><a href="shoping-cart.php">عربتي</a></li>
+									<li><a href="logout.php">تسجيل الخروج</a></li>
 								</ul>
 							</div>
 						<?php }
 						else{ ?>
 							<a href="login_home.php" class="flex-c-m trans-04 p-lr-25">
-								Login / Sign-in
+								تسجيل الدخول
 							</a>
 						<?php } ?>
 
 						<?php if (isset($_SESSION['login']))
 						{ ?>
 							<a style="color: #b2b2b2;" class="flex-c-m trans-04 p-lr-15">
-								Hello... <?php echo $row_login['name']; ?>!
+								مرحباً... <?php echo $row_login['name']; ?>!
 							</a>
 						<?php } ?>
 					</div>
@@ -271,11 +272,11 @@ $data_count = mysqli_num_rows($data_total);
 
 			<ul class="main-menu-m">
 				<li>
-					<a href="index.php">Home</a>
+					<a href="index.php">الرئيسية</a>
 					<!-- <ul class="sub-menu-m">
-						<li><a href="index.php">Homepage 1</a></li>
-						<li><a href="home-02.php">Homepage 2</a></li>
-						<li><a href="home-03.php">Homepage 3</a></li>
+						<li><a href="index.php">الرئيسية 1</a></li>
+						<li><a href="home-02.php">الرئيسية 2</a></li>
+						<li><a href="home-03.php">الرئيسية 3</a></li>
 					</ul> -->
 					<span class="arrow-main-menu-m">
 						<i class="fa fa-angle-right" aria-hidden="true"></i>
@@ -283,23 +284,23 @@ $data_count = mysqli_num_rows($data_total);
 				</li>
 
 				<li>
-					<a href="product.php">Shop</a>
+					<a href="product.php">المتجر</a>
 				</li>
 
 				<li>
-					<a href="shoping-cart.php" class="label1 rs1" data-label1="hot">Shopping Cart</a>
+					<a href="shoping-cart.php" class="label1 rs1" data-label1="حار">عربة التسوق</a>
 				</li>
 
 				<li>
-					<a href="blog.php">Blog</a>
+					<a href="blog.php">المدونة</a>
 				</li>
 
 				<li>
-					<a href="about.php">About</a>
+					<a href="about.php">من نحن</a>
 				</li>
 
 				<li>
-					<a href="contact.php">Contact</a>
+					<a href="contact.php">اتصل بنا</a>
 				</li>
 			</ul>
 		</div>
@@ -315,7 +316,7 @@ $data_count = mysqli_num_rows($data_total);
 					<button class="flex-c-m trans-04">
 						<i class="zmdi zmdi-search"></i>
 					</button>
-					<input class="plh3" type="text" name="search" placeholder="Search...">
+					<input class="plh3" type="text" name="search" placeholder="بحث...">
 				</form>
 			</div>
 		</div>
@@ -328,7 +329,7 @@ $data_count = mysqli_num_rows($data_total);
 		<div class="header-cart flex-col-l p-l-65 p-r-25">
 			<div class="header-cart-title flex-w flex-sb-m p-b-8">
 				<span class="mtext-103 cl2">
-					Your Cart
+					عربتك
 				</span>
 
 				<div class="fs-35 lh-10 cl2 p-lr-5 pointer hov-cl1 trans-04 js-hide-cart">
@@ -351,7 +352,7 @@ $data_count = mysqli_num_rows($data_total);
 							</a>
 
 							<span class="header-cart-item-info">
-								<?php echo $row['num_product']; ?> x Rs.<?php echo $row['price']; ?>
+								<?php echo $row['num_product']; ?> x <?php echo $row['price']; ?> ر.س
 							</span>
 						</div>
 					</li>
@@ -360,16 +361,16 @@ $data_count = mysqli_num_rows($data_total);
 				
 				<div class="w-full">
 					<!-- <div class="header-cart-total w-full p-tb-40">
-						Total: Rs.<?php echo $total_price; ?>
+						الإجمالي: <?php echo $total_price; ?> ر.س
 					</div> -->
 
 					<div class="header-cart-buttons flex-w w-full">
 						<a href="shoping-cart.php" class="flex-c-m stext-101 cl0 size-107 bg3 bor2 hov-btn3 p-lr-15 trans-04 m-r-8 m-b-10">
-							Manage Cart
+							إدارة العربة
 						</a>
 
 						<a href="order-now.php" class="flex-c-m stext-101 cl0 size-107 bg3 bor2 hov-btn3 p-lr-15 trans-04 m-b-10">
-							Buy Now
+							اشتري الآن
 						</a>
 					</div>
 				</div>

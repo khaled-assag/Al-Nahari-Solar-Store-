@@ -98,12 +98,12 @@ if (isset($_POST['edited_product']))
       <div class="container-fluid">
         <div class="row mb-2">
           <div class="col-sm-6">
-            <h1>Add New Product</h1>
+            <h1>إضافة منتج جديد</h1>
           </div>
           <div class="col-sm-6">
             <ol class="breadcrumb float-sm-right">
-              <li class="breadcrumb-item"><a href="dashboard.php">Home</a></li>
-              <li class="breadcrumb-item active">General Form</li>
+              <li class="breadcrumb-item"><a href="dashboard.php">الرئيسية</a></li>
+              <li class="breadcrumb-item active">نموذج عام</li>
             </ol>
           </div>
         </div>
@@ -119,43 +119,43 @@ if (isset($_POST['edited_product']))
             <!-- general form elements -->
             <div class="card card-primary">
               <div class="card-header">
-                <h3 class="card-title">Edit This Product</h3>
+                <h3 class="card-title">تعديل هذا المنتج</h3>
               </div>
               <!-- /.card-header -->
               <!-- form start -->
               <form method="post" enctype="multipart/form-data">
                 <div class="card-body">
                   <div class="form-group">
-                    <label for="exampleInputPassword1">Stock</label>
+                    <label for="exampleInputPassword1">المخزون</label>
                     <select class="form-control" name="stock" required>
-                      <option selected disabled>-Select Avilability of Product-</option>
-                      <option <?php if($row['stock']=="In Stock"){echo "selected";} ?>>In Stock</option>
-                      <option <?php if($row['stock']=="Out of Stock"){echo "selected";} ?>>Out of Stock</option>
+                      <option selected disabled>-اختر حالة توفر المنتج-</option>
+                      <option value="In Stock" <?php if($row['stock']=="In Stock"){echo "selected";} ?>>متوفر</option>
+                      <option value="Out of Stock" <?php if($row['stock']=="Out of Stock"){echo "selected";} ?>>غير متوفر</option>
                     </select>
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputEmail1">Name/Title of Product</label>
-                    <input type="text" class="form-control" id="exampleInputEmail1" placeholder="Enter Title of New Photo" name="name" maxlength="40" required value="<?php echo @$row['name']; ?>">
+                    <label for="exampleInputEmail1">اسم/عنوان المنتج</label>
+                    <input type="text" class="form-control" id="exampleInputEmail1" placeholder="أدخل عنوان الصورة الجديدة" name="name" maxlength="40" required value="<?php echo @$row['name']; ?>">
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputPassword1">Price</label>
-                    <input type="text" class="form-control" id="exampleInputPassword1" maxlength="50" placeholder="Enter Some Details of New Photo" name="price" maxlength="50" required value="<?php echo @$row['price']; ?>">
+                    <label for="exampleInputPassword1">السعر</label>
+                    <input type="text" class="form-control" id="exampleInputPassword1" maxlength="50" placeholder="أدخل تفاصيل السعر" name="price" maxlength="50" required value="<?php echo @$row['price']; ?>">
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputPassword1">Category of Product</label>
+                    <label for="exampleInputPassword1">فئة المنتج</label>
                     <select class="form-control" name="category" required>
-                      <option selected disabled>-Select Category of Product-</option>
-                      <option <?php if($row['category']=="Women"){echo "selected";} ?>>Women</option>
-                      <option <?php if($row['category']=="Men"){echo "selected";} ?>>Men</option>
-                      <option <?php if($row['category']=="Accessories"){echo "selected";} ?>>Accessories</option>
+                      <option selected disabled>-اختر فئة المنتج-</option>
+                      <option value="Women" <?php if($row['category']=="Women"){echo "selected";} ?>>نسائي</option>
+                      <option value="Men" <?php if($row['category']=="Men"){echo "selected";} ?>>رجالي</option>
+                      <option value="Accessories" <?php if($row['category']=="Accessories"){echo "selected";} ?>>إكسسوارات</option>
                     </select>
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputFile">Tag of Product (As per the offer)</label>
+                    <label for="exampleInputFile">وسم المنتج (حسب العرض)</label>
                       <div>
                         <input type="checkbox" name="tag[]" value="Best-seller" 
                         <?php 
@@ -164,7 +164,7 @@ if (isset($_POST['edited_product']))
                             if($tag[$i]=="Best-seller")
                               {echo "checked";}
                           } 
-                        ?>> Best-seller <br>
+                        ?>> الأكثر مبيعاً <br>
                         <input type="checkbox" name="tag[]" value="Featured"
                         <?php 
                         for($i=0; $i<$tag_length; $i++)
@@ -172,7 +172,7 @@ if (isset($_POST['edited_product']))
                             if($tag[$i]=="Featured")
                               {echo "checked";}
                           } 
-                        ?>> Featured <br>
+                        ?>> مميز <br>
                         <input type="checkbox" name="tag[]" value="Sale"
                         <?php 
                         for($i=0; $i<$tag_length; $i++)
@@ -180,7 +180,7 @@ if (isset($_POST['edited_product']))
                             if($tag[$i]=="Sale")
                               {echo "checked";}
                           } 
-                        ?>> Sale <br>
+                        ?>> تخفيضات <br>
                         <input type="checkbox" name="tag[]" value="Top-rate"
                         <?php 
                         for($i=0; $i<$tag_length; $i++)
@@ -188,35 +188,35 @@ if (isset($_POST['edited_product']))
                             if($tag[$i]=="Top-rate")
                               {echo "checked";}
                           } 
-                        ?>> Top-rate <br>
+                        ?>> الأعلى تقييماً <br>
                      </div>
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputPassword1">Type of Product</label>
+                    <label for="exampleInputPassword1">نوع المنتج</label>
                     <select class="form-control" name="type" required>
-                      <option selected disabled>-Select Type of Product-</option>
-                      <option <?php if($row['type']=="Shirt"){echo "selected";} ?>>Shirt</option>
-                      <option <?php if($row['type']=="T-shirt"){echo "selected";} ?>>T-shirt</option>
-                      <option <?php if($row['type']=="Jeans"){echo "selected";} ?>>Jeans</option>
-                      <option <?php if($row['type']=="Cotton-pent"){echo "selected";} ?>>Cotton-pent</option>
-                      <option <?php if($row['type']=="Top"){echo "selected";} ?>>Top</option>
-                      <option <?php if($row['type']=="Kurti"){echo "selected";} ?>>Kurti</option>
-                      <option <?php if($row['type']=="Sarwar"){echo "selected";} ?>>Sarwar</option>
-                      <option <?php if($row['type']=="Capri"){echo "selected";} ?>>Capri</option>
-                      <option <?php if($row['type']=="Belt"){echo "selected";} ?>>Belt</option>
-                      <option <?php if($row['type']=="Gogles"){echo "selected";} ?>>Gogles</option>
-                      <option <?php if($row['type']=="Purse"){echo "selected";} ?>>Purse</option>
-                      <option <?php if($row['type']=="Cap"){echo "selected";} ?>>Cap</option>
-                      <option <?php if($row['type']=="Shoes"){echo "selected";} ?>>Shoes</option>
-                      <option <?php if($row['type']=="Socks"){echo "selected";} ?>>Socks</option>
-                      <option <?php if($row['type']=="Watch"){echo "selected";} ?>>Watch</option>
-                      <option <?php if($row['type']=="Bag"){echo "selected";} ?>>Bag</option>
+                      <option selected disabled>-اختر نوع المنتج-</option>
+                      <option value="Shirt" <?php if($row['type']=="Shirt"){echo "selected";} ?>>قميص</option>
+                      <option value="T-shirt" <?php if($row['type']=="T-shirt"){echo "selected";} ?>>تيشيرت</option>
+                      <option value="Jeans" <?php if($row['type']=="Jeans"){echo "selected";} ?>>جينز</option>
+                      <option value="Cotton-pent" <?php if($row['type']=="Cotton-pent"){echo "selected";} ?>>بنطلون قطن</option>
+                      <option value="Top" <?php if($row['type']=="Top"){echo "selected";} ?>>توب</option>
+                      <option value="Kurti" <?php if($row['type']=="Kurti"){echo "selected";} ?>>كورتي</option>
+                      <option value="Sarwar" <?php if($row['type']=="Sarwar"){echo "selected";} ?>>سروال</option>
+                      <option value="Capri" <?php if($row['type']=="Capri"){echo "selected";} ?>>كابري</option>
+                      <option value="Belt" <?php if($row['type']=="Belt"){echo "selected";} ?>>حزام</option>
+                      <option value="Gogles" <?php if($row['type']=="Gogles"){echo "selected";} ?>>نظارات</option>
+                      <option value="Purse" <?php if($row['type']=="Purse"){echo "selected";} ?>>حقيبة يد</option>
+                      <option value="Cap" <?php if($row['type']=="Cap"){echo "selected";} ?>>كاب</option>
+                      <option value="Shoes" <?php if($row['type']=="Shoes"){echo "selected";} ?>>أحذية</option>
+                      <option value="Socks" <?php if($row['type']=="Socks"){echo "selected";} ?>>جوارب</option>
+                      <option value="Watch" <?php if($row['type']=="Watch"){echo "selected";} ?>>ساعة</option>
+                      <option value="Bag" <?php if($row['type']=="Bag"){echo "selected";} ?>>حقيبة</option>
                     </select>
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputFile">Select Avilable Size of Product</label>
+                    <label for="exampleInputFile">اختر المقاسات المتاحة</label>
                       <div>
                         <input type="checkbox" name="size[]" value="S - Small"
                         <?php 
@@ -225,7 +225,7 @@ if (isset($_POST['edited_product']))
                             if($size[$i]=="S - Small")
                               {echo "checked";}
                           } 
-                        ?>> S - Small <br>
+                        ?>> S - صغير <br>
                         <input type="checkbox" name="size[]" value="M - Medium"
                         <?php 
                         for($i=0; $i<$size_length; $i++)
@@ -233,7 +233,7 @@ if (isset($_POST['edited_product']))
                             if($size[$i]=="M - Medium")
                               {echo "checked";}
                           } 
-                        ?>> M - Medium <br>
+                        ?>> M - متوسط <br>
                         <input type="checkbox" name="size[]" value="L - Large"
                         <?php 
                         for($i=0; $i<$size_length; $i++)
@@ -241,7 +241,7 @@ if (isset($_POST['edited_product']))
                             if($size[$i]=="L - Large")
                               {echo "checked";}
                           } 
-                        ?>> L - Large <br>
+                        ?>> L - كبير <br>
                         <input type="checkbox" name="size[]" value="XL - Extra Large"
                         <?php 
                         for($i=0; $i<$size_length; $i++)
@@ -249,7 +249,7 @@ if (isset($_POST['edited_product']))
                             if($size[$i]=="XL - Extra Large")
                               {echo "checked";}
                           } 
-                        ?>> XL - Extra Large <br>
+                        ?>> XL - كبير جداً <br>
                         <input type="checkbox" name="size[]" value="XXL - Extra Extra Large"
                         <?php 
                         for($i=0; $i<$size_length; $i++)
@@ -257,12 +257,12 @@ if (isset($_POST['edited_product']))
                             if($size[$i]=="XXL - Extra Extra Large")
                               {echo "checked";}
                           } 
-                        ?>> XXL - Extra Extra Large <br>
+                        ?>> XXL - كبير جداً جداً <br>
                      </div>
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputFile">Select Available Color of Product</label>
+                    <label for="exampleInputFile">اختر الألوان المتاحة</label>
                       <div>
                         <input type="checkbox" name="color[]" value="Black"
                         <?php 
@@ -271,7 +271,7 @@ if (isset($_POST['edited_product']))
                             if($color[$i]=="Black")
                               {echo "checked";}
                           } 
-                        ?>> Black <br>
+                        ?>> أسود <br>
                         <input type="checkbox" name="color[]" value="Blue"
                         <?php 
                         for($i=0; $i<$color_length; $i++)
@@ -279,7 +279,7 @@ if (isset($_POST['edited_product']))
                             if($color[$i]=="Blue")
                               {echo "checked";}
                           } 
-                        ?>> Blue <br>
+                        ?>> أزرق <br>
                         <input type="checkbox" name="color[]" value="Gray"
                         <?php 
                         for($i=0; $i<$color_length; $i++)
@@ -287,7 +287,7 @@ if (isset($_POST['edited_product']))
                             if($color[$i]=="Gray")
                               {echo "checked";}
                           } 
-                        ?>> Gray <br>
+                        ?>> رمادي <br>
                         <input type="checkbox" name="color[]" value="Green"
                         <?php 
                         for($i=0; $i<$color_length; $i++)
@@ -295,7 +295,7 @@ if (isset($_POST['edited_product']))
                             if($color[$i]=="Green")
                               {echo "checked";}
                           } 
-                        ?>> Green <br>
+                        ?>> أخضر <br>
                         <input type="checkbox" name="color[]" value="Red"
                         <?php 
                         for($i=0; $i<$color_length; $i++)
@@ -303,7 +303,7 @@ if (isset($_POST['edited_product']))
                             if($color[$i]=="Red")
                               {echo "checked";}
                           } 
-                        ?>> Red <br>
+                        ?>> أحمر <br>
                         <input type="checkbox" name="color[]" value="White"
                         <?php 
                         for($i=0; $i<$color_length; $i++)
@@ -311,74 +311,74 @@ if (isset($_POST['edited_product']))
                             if($color[$i]=="White")
                               {echo "checked";}
                           } 
-                        ?>> White <br>
+                        ?>> أبيض <br>
                      </div>
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputPassword1">One Line Title of Product</label>
-                    <textarea type="text" class="form-control" id="exampleInputPassword1" placeholder="Enter One Line Title of Product" name="one_line_title" maxlength="100" required><?php echo $row['one_line_title']; ?></textarea>
+                    <label for="exampleInputPassword1">عنوان موجز للمنتج</label>
+                    <textarea type="text" class="form-control" id="exampleInputPassword1" placeholder="أدخل عنواناً موجزاً للمنتج" name="one_line_title" maxlength="100" required><?php echo $row['one_line_title']; ?></textarea>
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputPassword1">Description of Product</label>
-                    <textarea rows="10" type="text" class="form-control" id="exampleInputPassword1" placeholder="Enter Description of Product" name="description" maxlength="500" required><?php echo $row['description']; ?></textarea>
+                    <label for="exampleInputPassword1">وصف المنتج</label>
+                    <textarea rows="10" type="text" class="form-control" id="exampleInputPassword1" placeholder="أدخل وصفاً للمنتج" name="description" maxlength="500" required><?php echo $row['description']; ?></textarea>
                   </div>
 
                    <div class="form-group">
-                    <label for="exampleInputPassword1">Weight of Product (in KG)</label>
-                    <input type="text" class="form-control" id="exampleInputPassword1" placeholder="Enter Weight of Product" name="weight" maxlength="10" required value="<?php echo $row['weight']; ?>">
+                    <label for="exampleInputPassword1">وزن المنتج (بالكيلوجرام)</label>
+                    <input type="text" class="form-control" id="exampleInputPassword1" placeholder="أدخل وزن المنتج" name="weight" maxlength="10" required value="<?php echo $row['weight']; ?>">
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputPassword1">Dimensions of Product (in CM)</label>
-                    <input type="text" class="form-control" id="exampleInputPassword1" placeholder="Enter Dimensions of Product" name="dimension" maxlength="20" required value="<?php echo $row['dimension']; ?>">
+                    <label for="exampleInputPassword1">أبعاد المنتج (بالسنتيمتر)</label>
+                    <input type="text" class="form-control" id="exampleInputPassword1" placeholder="أدخل أبعاد المنتج" name="dimension" maxlength="20" required value="<?php echo $row['dimension']; ?>">
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputPassword1">Type of Material used in Product</label>
-                    <input type="text" class="form-control" id="exampleInputPassword1" placeholder="Enter type of materail used in product" name="material" maxlength="50" required value="<?php echo $row['material']; ?>">
+                    <label for="exampleInputPassword1">نوع المادة المستخدمة</label>
+                    <input type="text" class="form-control" id="exampleInputPassword1" placeholder="أدخل نوع المادة المستخدمة" name="material" maxlength="50" required value="<?php echo $row['material']; ?>">
                   </div>
 
                   <div class="form-group">
-                    <label for="exampleInputFile">Image 1 (Main Image)</label>
+                    <label for="exampleInputFile">الصورة 1 (الرئيسية)</label>
                     <div class="input-group">
                       <div class="custom-file">
                         <input type="file" class="custom-file-input" id="exampleInputFile" name="image1">
-                        <label class="custom-file-label" for="exampleInputFile">Choose image</label></div>
+                        <label class="custom-file-label" for="exampleInputFile">اختر الصورة</label></div>
                     </div> 
                   </div>
-                   <label for="exampleInputFile">Current Image-1 (Main Image) of Product</label>
+                   <label for="exampleInputFile">الصورة 1 الحالية (الرئيسية) للمنتج</label>
                         <div style="width: 200px; height: 200px;">
                             <img src="image/<?php echo $row['image1']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;">
                         </div>
                   <br>  
 
                   <div class="form-group">
-                    <label for="exampleInputFile">Image 2</label>
+                    <label for="exampleInputFile">الصورة 2</label>
                     <div class="input-group">
                       <div class="custom-file">
                         <input type="file" class="custom-file-input" id="exampleInputFile" name="image2">
-                        <label class="custom-file-label" for="exampleInputFile">Choose image</label>
+                        <label class="custom-file-label" for="exampleInputFile">اختر الصورة</label>
                       </div>
                     </div> 
                   </div>
-                  <label for="exampleInputFile">Current Image-2 of Product</label>
+                  <label for="exampleInputFile">الصورة 2 الحالية للمنتج</label>
                         <div style="width: 200px; height: 200px;">
                             <img src="image/<?php echo $row['image2']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;">
                         </div>
                   <br>
 
                   <div class="form-group">
-                    <label for="exampleInputFile">Image 3</label>
+                    <label for="exampleInputFile">الصورة 3</label>
                     <div class="input-group">
                       <div class="custom-file">
                         <input type="file" class="custom-file-input" id="exampleInputFile" name="image3">
-                        <label class="custom-file-label" for="exampleInputFile">Choose image</label>
+                        <label class="custom-file-label" for="exampleInputFile">اختر الصورة</label>
                       </div>
                     </div> 
                   </div>
-                  <label for="exampleInputFile">Current Image-3 of Product</label>
+                  <label for="exampleInputFile">الصورة 3 الحالية للمنتج</label>
                   <div style="width: 200px; height: 200px;">
                       <img src="image/<?php echo $row['image3']; ?>" style="height: 100%; width: 100%; object-fit: cover; object-position: top;">
                   </div>
@@ -386,7 +386,7 @@ if (isset($_POST['edited_product']))
                 <!-- /.card-body -->
            
                 <div class="card-footer">
-                  <button type="submit" class="btn btn-primary" name="edited_product">Submit</button>
+                  <button type="submit" class="btn btn-primary" name="edited_product">إرسال</button>
                 </div>
 
               </div>

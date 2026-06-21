@@ -31,26 +31,26 @@ if (isset($_POST['register']))
 				}
 				else
 				{ ?>
-					<div style="text-align: center; color: red; padding-top:10px;">"Entered Mobile Number is already exist.... Please enter correct Mobile number or user Forgot Password option...."</div>
+					<div style="text-align: center; color: red; padding-top:10px;">"رقم الجوال المدخل موجود بالفعل.... يرجى إدخال رقم جوال صحيح أو استخدام خيار نسيت كلمة المرور...."</div>
 				<?php }
 			}
 			else
 			{ ?>
-				<div style="text-align: center; color: red; padding-top:10px;">"Entered Email ID is already exist.... Please enter correct email or user Forgot Password option...."</div>
+				<div style="text-align: center; color: red; padding-top:10px;">"عنوان البريد الإلكتروني المدخل موجود بالفعل.... يرجى إدخال بريد إلكتروني صحيح أو استخدام خيار نسيت كلمة المرور...."</div>
 			<?php }
 	}
 	else
 	{ ?>
-		<div style="text-align: center; color: red; padding-top:10px;">"Re-entered password is not match.. Kindly enter same password in both tab...."</div>
+		<div style="text-align: center; color: red; padding-top:10px;">"كلمة المرور المعاد إدخالها غير متطابقة.. يرجى إدخال نفس كلمة المرور في كلا الحقلين...."</div>
 	<?php }
 }
 
 ?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-	<title>Home</title>
+	<title>إنشاء حساب</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <!--===============================================================================================-->	
@@ -82,6 +82,7 @@ if (isset($_POST['register']))
 <!--===============================================================================================-->
 	<link rel="stylesheet" type="text/css" href="css/util.css">
 	<link rel="stylesheet" type="text/css" href="css/main_css.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/rtl-style.css">
 <!--===============================================================================================-->
 
 
@@ -99,11 +100,11 @@ if (isset($_POST['register']))
 
 	<div class="login_text">
 		<h4 class="p-b-15 ltext-108 cl2 trans-04">
-			REGISTER NOW
+			سجل الآن
 		</h4>
 
 		<p class="stext-117 cl6">
-			Enjoy a personalised shopping experience
+			استمتع بتجربة تسوق مخصصة
 		</p>
 	</div>					
 								
@@ -117,41 +118,41 @@ if (isset($_POST['register']))
 				<div class="col-lg-5 col-md-6 col-sm-10 m-lr-auto">			
 					
 						<div class="col-12 p-b-5">
-							<label class="stext-102 cl3" for="name">Name</label>
+							<label class="stext-102 cl3" for="name">الاسم</label>
 							<input type="text" name="name" class="size-111 bor8 stext-102 cl2 p-lr-20" required>
 						</div>
 
 						<div class="col-12 p-b-5">
-							<label class="stext-102 cl3" for="email">Email</label>
+							<label class="stext-102 cl3" for="email">البريد الإلكتروني</label>
 							<input type="email" name="email" class="size-111 bor8 stext-102 cl2 p-lr-20" required>
 						</div>
 
 						<div class="col-12 p-b-5">
-							<label class="stext-102 cl3" for="mobile">Mobile Number</label>
+							<label class="stext-102 cl3" for="mobile">رقم الجوال</label>
 							<input type="text" name="mobile" class="size-111 bor8 stext-102 cl2 p-lr-20" required>
 						</div>
 
 						<div class="col-12 p-b-5">
-							<label class="stext-102 cl3" for="password1">Password</label>
+							<label class="stext-102 cl3" for="password1">كلمة المرور</label>
 							<input type="password" name="password1" class="size-111 bor8 stext-102 cl2 p-lr-20" minlength="6" maxlength="10" required>
 						</div>
 
 						<div class="col-12 p-b-5">
-							<label class="stext-102 cl3" for="password2">Re-Enter Password</label>
+							<label class="stext-102 cl3" for="password2">إعادة إدخال كلمة المرور</label>
 							<input type="password" name="password2" class="size-111 bor8 stext-102 cl2 p-lr-20" minlength="6" maxlength="10" required>
 						</div>
 											
 						<br>
 
 						<button class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-b-10" name="register">
-							Submit
+							إرسال
 						</button>	
 
-						<label class="stext-102 cl3 login_or" for="email">--- OR ----</label>
+						<label class="stext-102 cl3 login_or" for="email">--- أو ----</label>
 						
 						<div class="login_flex">
-							<small style="font-size: 13px">Wants to back to login ? </small>
-							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">Back to Login</a> 
+							<small style="font-size: 13px">تريد العودة لتسجيل الدخول؟ </small>
+							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">العودة لتسجيل الدخول</a>
 						</div>				
 				</div>
 			</div>

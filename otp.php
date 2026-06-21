@@ -14,16 +14,16 @@ if (isset($_POST['verify_otp']))
 	}
 	else
 	{ ?>
-		<div style="text-align: center; color: red; padding-top:10px;">"Enter OTP is not match..! Kindly enter OTP which is sent to your registered mail ID...."</div>
+		<div style="text-align: center; color: red; padding-top:10px;">"رمز التحقق المدخل غير متطابق..! يرجى إدخال الرمز الذي تم إرساله إلى بريدك الإلكتروني المسجل...."</div>
 	<?php }
 }
 
  ?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-	<title>Home</title>
+	<title>التحقق من الرمز</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <!--===============================================================================================-->	
@@ -55,6 +55,7 @@ if (isset($_POST['verify_otp']))
 <!--===============================================================================================-->
 	<link rel="stylesheet" type="text/css" href="css/util.css">
 	<link rel="stylesheet" type="text/css" href="css/main_css.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/rtl-style.css">
 <!--===============================================================================================-->
 
 </head>
@@ -70,11 +71,11 @@ if (isset($_POST['verify_otp']))
 
 	<div class="login_text">
 		<h4 class="p-b-15 ltext-108 cl2 trans-04">
-			VERIFY OTP
+			التحقق من رمز OTP
 		</h4>
 
 		<p class="stext-117 cl6">
-			Enjoy a personalised shopping experience
+			استمتع بتجربة تسوق مخصصة
 		</p>
 	</div>					
 								
@@ -87,21 +88,21 @@ if (isset($_POST['verify_otp']))
 				<div class="col-lg-5 col-md-6 col-sm-10 m-lr-auto">
 
 						<div class="col-12 p-b-35">
-							<label class="stext-102 cl3" for="otp">Enter 6 Digit OTP (which is sent on your registered mail)</label>
+							<label class="stext-102 cl3" for="otp">أدخل رمز OTP المكون من 6 أرقام (الذي تم إرساله إلى بريدك المسجل)</label>
 							<input class="size-111 bor8 stext-102 cl2 p-lr-20" id="name" type="text" name="enter_opt" maxlength="6" minlength="6" required>
 						</div>
 
 						<div class="col-sm-12 p-b-5 button_login_flex">
 							<button class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-b-10" name="verify_otp">
-								Verify OTP
+								تحقق من الرمز
 							</button>
 						</div>
 
-						<label class="stext-102 cl3 login_or" for="email">--- OR ----</label>
+						<label class="stext-102 cl3 login_or" for="email">--- أو ----</label>
 						
 						<div class="login_flex">
-							<small style="font-size: 13px">Wants to back to login ? </small>
-							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">Back to Login</a> 
+							<small style="font-size: 13px">هل تريد العودة لتسجيل الدخول؟ </small>
+							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">العودة لتسجيل الدخول</a>
 						</div>	
 
 

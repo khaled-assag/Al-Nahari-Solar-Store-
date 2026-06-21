@@ -99,21 +99,21 @@ if (isset($_POST['cart_submit']))
 	<div class="container">
 		<div class="bread-crumb flex-w p-l-25 p-r-15 p-t-30 p-lr-0-lg">
 			<a href="index.php" class="stext-109 cl8 hov-cl1 trans-04">
-				Home
-				<i class="fa fa-angle-right m-l-9 m-r-10" aria-hidden="true"></i>
+				الرئيسية
+				<i class="fa fa-angle-left m-l-9 m-r-10" aria-hidden="true"></i>
 			</a>
 
 			<?php if ($row['category']=='Accessories') { ?>
 				<a href="<?php echo $row['category']; ?>-product.php" class="stext-109 cl8 hov-cl1 trans-04">
-					Fashion <?php echo $row['category']; ?>
-					<i class="fa fa-angle-right m-l-9 m-r-10" aria-hidden="true"></i>
+					إكسسوارات <?php echo $row['category']; ?>
+					<i class="fa fa-angle-left m-l-9 m-r-10" aria-hidden="true"></i>
 				</a>
 			<?php }
 			else
 			{ ?>
 				<a href="<?php echo $row['category']; ?>-product.php" class="stext-109 cl8 hov-cl1 trans-04">
-					<?php echo $row['category']; ?>-Products
-					<i class="fa fa-angle-right m-l-9 m-r-10" aria-hidden="true"></i>
+					منتجات-<?php echo $row['category']; ?>
+					<i class="fa fa-angle-left m-l-9 m-r-10" aria-hidden="true"></i>
 				</a>
 			<?php } ?>
 
@@ -176,7 +176,7 @@ if (isset($_POST['cart_submit']))
 						</h4>
 
 						<span class="mtext-106 cl2">
-							Rs.<?php echo $row['price']; ?>
+							<?php echo $row['price']; ?> ر.س
 						</span>
 
 						<p class="stext-102 cl3 p-t-23">
@@ -188,13 +188,13 @@ if (isset($_POST['cart_submit']))
 						<div class="p-t-33">
 							<div class="flex-w flex-r-m p-b-10">
 								<div class="size-203 flex-c-m respon6">
-									Size
+									المقاس
 								</div>
 
 								<div class="size-204 respon6-next">
 									<div class="rs1-select2 bor8 bg0">
 										<select class="js-select2" name="size_select" required>
-											<option value="">Choose an option</option>
+											<option value="">اختر خياراً</option>
 
 												<?php 
 													$size = explode(',',$row['size']);
@@ -211,13 +211,13 @@ if (isset($_POST['cart_submit']))
 
 							<div class="flex-w flex-r-m p-b-10">
 								<div class="size-203 flex-c-m respon6">
-									Color
+									اللون
 								</div>
 
 								<div class="size-204 respon6-next">
 									<div class="rs1-select2 bor8 bg0">
 										<select class="js-select2" name="color_select" required>
-											<option value="">Choose an option</option>
+											<option value="">اختر خياراً</option>
 
 												<?php 
 													$color = explode(',',$row['color']);
@@ -249,7 +249,7 @@ if (isset($_POST['cart_submit']))
 									</div>
 
 									<button class="flex-c-m stext-101 cl0 size-101 bg1 bor1 hov-btn1 p-lr-15 trans-04 js-addcart-detail cart_submit" name="cart_submit">
-										Add to Cart
+										إضافة إلى العربة
 									</button>
 								</div>
 							</div>
@@ -259,20 +259,20 @@ if (isset($_POST['cart_submit']))
 						<!--  -->
 						<div class="flex-w flex-m p-l-100 p-t-40 respon7">
 							<div class="flex-m bor9 p-r-10 m-r-11">
-								<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 js-addwish-detail tooltip100" data-tooltip="Add to Wishlist">
+								<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 js-addwish-detail tooltip100" data-tooltip="أضف إلى قائمة الأمنيات">
 									<i class="zmdi zmdi-favorite"></i>
 								</a>
 							</div>
 
-							<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 m-r-8 tooltip100" data-tooltip="Facebook">
+							<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 m-r-8 tooltip100" data-tooltip="فيسبوك">
 								<i class="fa fa-facebook"></i>
 							</a>
 
-							<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 m-r-8 tooltip100" data-tooltip="Twitter">
+							<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 m-r-8 tooltip100" data-tooltip="تويتر">
 								<i class="fa fa-twitter"></i>
 							</a>
 
-							<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 m-r-8 tooltip100" data-tooltip="Google Plus">
+							<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 m-r-8 tooltip100" data-tooltip="جوجل بلس">
 								<i class="fa fa-google-plus"></i>
 							</a>
 						</div>
@@ -287,15 +287,15 @@ if (isset($_POST['cart_submit']))
 					<!-- Nav tabs -->
 					<ul class="nav nav-tabs" role="tablist">
 						<li class="nav-item p-b-10">
-							<a class="nav-link active" data-toggle="tab" href="#description" role="tab">Description</a>
+							<a class="nav-link active" data-toggle="tab" href="#description" role="tab">الوصف</a>
 						</li>
 
 						<li class="nav-item p-b-10">
-							<a class="nav-link" data-toggle="tab" href="#information" role="tab">Additional information</a>
+							<a class="nav-link" data-toggle="tab" href="#information" role="tab">معلومات إضافية</a>
 						</li>
 
 						<li class="nav-item p-b-10">
-							<a class="nav-link" data-toggle="tab" href="#reviews" role="tab" id="comment_count">Reviews (<?php echo $comment_count; ?>)</a>
+							<a class="nav-link" data-toggle="tab" href="#reviews" role="tab" id="comment_count">التقييمات (<?php echo $comment_count; ?>)</a>
 						</li>
 					</ul>
 
@@ -317,7 +317,7 @@ if (isset($_POST['cart_submit']))
 									<ul class="p-lr-28 p-lr-15-sm">
 										<li class="flex-w flex-t p-b-7">
 											<span class="stext-102 cl3 size-205">
-												Weight
+												الوزن
 											</span>
 
 											<span class="stext-102 cl6 size-206">
@@ -327,7 +327,7 @@ if (isset($_POST['cart_submit']))
 
 										<li class="flex-w flex-t p-b-7">
 											<span class="stext-102 cl3 size-205">
-												Dimensions
+												الأبعاد
 											</span>
 
 											<span class="stext-102 cl6 size-206">
@@ -337,7 +337,7 @@ if (isset($_POST['cart_submit']))
 
 										<li class="flex-w flex-t p-b-7">
 											<span class="stext-102 cl3 size-205">
-												Materials
+												المواد
 											</span>
 
 											<span class="stext-102 cl6 size-206">
@@ -347,7 +347,7 @@ if (isset($_POST['cart_submit']))
 
 										<li class="flex-w flex-t p-b-7">
 											<span class="stext-102 cl3 size-205">
-												Color
+												اللون
 											</span>
 
 											<span class="stext-102 cl6 size-206">
@@ -357,7 +357,7 @@ if (isset($_POST['cart_submit']))
 
 										<li class="flex-w flex-t p-b-7">
 											<span class="stext-102 cl3 size-205">
-												Size
+												المقاس
 											</span>
 
 											<span class="stext-102 cl6 size-206">
@@ -408,7 +408,7 @@ if (isset($_POST['cart_submit']))
 												</p>
 
 													<span class="fs-18 cl11">
-														<a href="javascript:void(0)" class="stext-109 cl8 hov-cl1 trans-04 delete_review" attr_id=<?php echo $row_comment['id']; ?>> Delete Review </a>
+														<a href="javascript:void(0)" class="stext-109 cl8 hov-cl1 trans-04 delete_review" attr_id=<?php echo $row_comment['id']; ?>> حذف التقييم </a>
 													</span>
 											</div>
 										</div>
@@ -422,16 +422,16 @@ if (isset($_POST['cart_submit']))
 											<input type="hidden" name="user_id" id="detail_id" value="<?php echo $detail_id; ?>">
 
 											<h5 class="mtext-108 cl2 p-b-7">
-												Add a review
+												إضافة تقييم
 											</h5>
 
 											<p class="stext-102 cl6">
-												Your email address will not be published. Required fields are marked *
+												لن يتم نشر عنوان بريدك الإلكتروني. الحقول الإلزامية مشار إليها بـ *
 											</p>
 
 											<div class="flex-w flex-m p-t-50 p-b-23">
 												<span class="stext-102 cl3 m-r-16">
-													Your Rating
+													تقييمك
 												</span>
 
 												<span class="wrap-rating fs-18 cl11 pointer">
@@ -446,23 +446,23 @@ if (isset($_POST['cart_submit']))
 
 											<div class="row p-b-25">
 												<div class="col-12 p-b-5">
-													<label class="stext-102 cl3" for="review">Your review</label>
+													<label class="stext-102 cl3" for="review">تقييمك</label>
 													<textarea class="size-110 bor8 stext-102 cl2 p-lr-20 p-tb-10" id="review" name="review"></textarea>
 												</div>
 
 												<div class="col-sm-6 p-b-5">
-													<label class="stext-102 cl3" for="name">Name</label>
+													<label class="stext-102 cl3" for="name">الاسم</label>
 													<input class="size-111 bor8 stext-102 cl2 p-lr-20" id="name" type="text" name="name">
 												</div>
 
 												<div class="col-sm-6 p-b-5">
-													<label class="stext-102 cl3" for="email">Email</label>
+													<label class="stext-102 cl3" for="email">البريد الإلكتروني</label>
 													<input class="size-111 bor8 stext-102 cl2 p-lr-20" id="email" type="text" name="email">
 												</div>
 											</div>
 
 											<button class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-b-10" name="review_submit" id="review_count">
-												Submit
+												إرسال
 											</button>
 										</form>
 									</div>
@@ -476,11 +476,11 @@ if (isset($_POST['cart_submit']))
 
 		<div class="bg6 flex-c-m flex-w size-302 m-t-73 p-tb-15">
 			<span class="stext-107 cl6 p-lr-25">
-				SKU: JAK-01
+				رمز المنتج: JAK-01
 			</span>
 
 			<span class="stext-107 cl6 p-lr-25">
-				Categories: <?php echo $row['category'].", ".$row['type']; ?>
+				الفئات: <?php echo $row['category']."، ".$row['type']; ?>
 			</span>
 		</div>
 	</section>
@@ -520,7 +520,7 @@ if (isset($_POST['cart_submit']))
 									</a>
 
 									<span class="stext-105 cl3">
-										Rs.<?php echo $row['price']; ?>
+							<?php echo $row['price']; ?> ر.س
 									</span>
 								</div>
 

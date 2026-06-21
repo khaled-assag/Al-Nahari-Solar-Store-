@@ -22,28 +22,28 @@ if (isset($_POST['submit']))
 			mysqli_query($conn,$sql_update);
 
 			{ ?>
-				<div style="text-align: center; color: green; padding-top:10px;">"Password has been changed sucessfully, Kindly <b>Back to Login</b> now...."</div>
+				<div style="text-align: center; color: green; padding-top:10px;">"تم تغيير كلمة المرور بنجاح، يرجى <b>العودة لتسجيل الدخول</b> الآن...."</div>
 			<?php }
 		}
 		else
 		{
 			{ ?>
-				<div style="text-align: center; color: red; padding-top:10px;">"Entered password is already used before..! Kindly use another password...."</div>
+				<div style="text-align: center; color: red; padding-top:10px;">"كلمة المرور المدخلة تم استخدامها من قبل بالفعل..! يرجى استخدام كلمة مرور أخرى...."</div>
 			<?php }
 		}
 	}
 	else
 	{ ?>
-		<div style="text-align: center; color: red; padding-top:10px;">"Re-enter password is not match..! Kindly enter same passwored in both field...."</div>
+		<div style="text-align: center; color: red; padding-top:10px;">"كلمة المرور المعاد إدخالها غير متطابقة..! يرجى إدخال نفس كلمة المرور في كلا الحقلين...."</div>
 	<?php }
 }
 
  ?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-	<title>Home</title>
+	<title>تغيير كلمة المرور</title>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <!--===============================================================================================-->	
@@ -75,6 +75,7 @@ if (isset($_POST['submit']))
 <!--===============================================================================================-->
 	<link rel="stylesheet" type="text/css" href="css/util.css">
 	<link rel="stylesheet" type="text/css" href="css/main_css.css">
+	<link rel="stylesheet" type="text/css" href="assets/css/rtl-style.css">
 <!--===============================================================================================-->
 
 </head>
@@ -90,11 +91,11 @@ if (isset($_POST['submit']))
 
 	<div class="login_text">
 		<h4 class="p-b-15 ltext-108 cl2 trans-04">
-			PASSWORD CHANGE
+			تغيير كلمة المرور
 		</h4>
 
 		<p class="stext-117 cl6">
-			Enjoy a personalised shopping experience
+			استمتع بتجربة تسوق مخصصة
 		</p>
 	</div>					
 								
@@ -107,26 +108,26 @@ if (isset($_POST['submit']))
 				<div class="col-lg-5 col-md-6 col-sm-10 m-lr-auto">
 
 						<div class="col-12 p-b-30">
-							<label class="stext-102 cl3" for="password">Password</label>
+							<label class="stext-102 cl3" for="password">كلمة المرور</label>
 							<input class="size-111 bor8 stext-102 cl2 p-lr-20" id="email" type="password" name="password" required>
 						</div>
 
 						<div class="col-12 p-b-30">
-							<label class="stext-102 cl3" for="password2">Re-enter Password</label>
+							<label class="stext-102 cl3" for="password2">إعادة إدخال كلمة المرور</label>
 							<input class="size-111 bor8 stext-102 cl2 p-lr-20" id="email" type="password" name="password2" required>
 						</div>
 
 						<div class="col-sm-12 p-b-5 button_login_flex">
 							<button class="flex-c-m stext-101 cl0 size-112 bg7 bor11 hov-btn3 p-lr-15 trans-04 m-b-10" name="submit">
-								Change Password Submit
+								تأكيد تغيير كلمة المرور
 							</button>
 						</div>
 
-						<label class="stext-102 cl3 login_or" for="email">--- OR ----</label>
+						<label class="stext-102 cl3 login_or" for="email">--- أو ----</label>
 						
 						<div class="login_flex">
-							<small style="font-size: 13px">Password has been changed ? </small>
-							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">Back to Login</a> 
+							<small style="font-size: 13px">تم تغيير كلمة المرور؟ </small>
+							<a href="login_home.php" class="flex-c-m cl0 size-112 bg7 bor11 p-lr-15 trans-04 m-b-2 register" name="review_submit" id="review_count">العودة لتسجيل الدخول</a>
 						</div>
 				</div>
 			</div>
